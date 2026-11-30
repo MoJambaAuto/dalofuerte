@@ -4,6 +4,7 @@ import os, shutil, json, html
 
 OUT = os.path.join(os.path.dirname(__file__), 'site')
 FONTS = '/home/claude/fontpkg/package/files'
+REPO_FONTS = os.path.join(os.path.dirname(__file__), '..', 'fonts')
 SITE = 'https://dalofuerte.de'
 STAND = '30. November 2026'
 
@@ -20,7 +21,7 @@ T = {
   'dalo_say': ['Psst! Ich hab was versteckt.', 'Scroll runter, da hab ich was versteckt!', 'Echte Hörnchen bitte nicht füttern. Ich lebe von deinen Tipps.', 'Oben auf dem Berg liegt noch was. Findest du es?'],
   'dalo_label': 'Dalo, das Inselhörnchen. Antippen, dann sagt er was.',
   'nuts_h': 'Dalo hat drei Geheimnisse versteckt.',
-  'nuts_p': 'Tipp drauf. Jedes verrät ein Stück der App.',
+  'crack': 'Knack mich!',
   'counter': '{n} von {m} entdeckt',
   'nut_label': 'Geheimnis {i} aufdecken',
   'nuts': [
@@ -42,7 +43,7 @@ T = {
   'fact_p': 'Die Hörnchen auf Fuerteventura stammen aus Nordafrika. 1965 kam ein Pärchen als Haustiere auf die Insel, heute leben sie fast überall. Dalo ist eins von ihnen, nur gesprächiger.',
   'fact_note': 'Echte Hörnchen bitte nicht füttern.',
   'soon_h': 'Bald bei Google Play',
-  'soon_p': 'Die App ist auf Deutsch, Englisch und Spanisch geplant. Sobald sie da ist, steht der Link hier.',
+  'soon_p': 'Auf Deutsch, Englisch und Spanisch.',
   'share': 'Sag’s weiter',
   'share_text': 'DaloFuerte – bald kommt Dalo, das Inselhörnchen für Fuerteventura:',
   'copied': 'Link kopiert',
@@ -61,7 +62,7 @@ T = {
   'dalo_say': ['Psst! I’ve hidden something.', 'Scroll down, I’ve hidden something!', 'Please don’t feed real squirrels. I live on your tips.', 'There’s something on top of the mountain. Can you find it?'],
   'dalo_label': 'Dalo, the island squirrel. Tap him and he’ll say something.',
   'nuts_h': 'Dalo has hidden three secrets.',
-  'nuts_p': 'Tap them. Each one reveals a piece of the app.',
+  'crack': 'Crack me!',
   'counter': '{n} of {m} found',
   'nut_label': 'Reveal secret {i}',
   'nuts': [
@@ -83,7 +84,7 @@ T = {
   'fact_p': 'The squirrels on Fuerteventura come from North Africa. In 1965 a pair was brought to the island as pets, and today they live almost everywhere. Dalo is one of them, just chattier.',
   'fact_note': 'Please don’t feed real squirrels.',
   'soon_h': 'Coming soon to Google Play',
-  'soon_p': 'The app is planned in English, German and Spanish. As soon as it’s out, the link will be here.',
+  'soon_p': 'In English, German and Spanish.',
   'share': 'Tell a friend',
   'share_text': 'DaloFuerte – Dalo, the island squirrel for Fuerteventura, is coming soon:',
   'copied': 'Link copied',
@@ -102,7 +103,7 @@ T = {
   'dalo_say': ['¡Psst! He escondido algo.', '¡Baja, que he escondido algo!', 'Por favor, no des de comer a las ardillas de verdad. Yo vivo de tus consejos.', 'En lo alto de la montaña hay algo más. ¿Lo encuentras?'],
   'dalo_label': 'Dalo, la ardilla de la isla. Tócala y te dirá algo.',
   'nuts_h': 'Dalo ha escondido tres secretos.',
-  'nuts_p': 'Tócalos. Cada uno desvela una parte de la app.',
+  'crack': '¡Ábreme!',
   'counter': '{n} de {m} descubiertos',
   'nut_label': 'Descubrir el secreto {i}',
   'nuts': [
@@ -124,7 +125,7 @@ T = {
   'fact_p': 'Las ardillas de Fuerteventura vienen del norte de África. En 1965 llegó una pareja a la isla como mascotas y hoy viven casi por todas partes. Dalo es una de ellas, solo que más habladora.',
   'fact_note': 'Por favor, no des de comer a las ardillas.',
   'soon_h': 'Muy pronto en Google Play',
-  'soon_p': 'La app estará en español, inglés y alemán. En cuanto salga, pondremos aquí el enlace.',
+  'soon_p': 'En español, inglés y alemán.',
   'share': 'Compártelo',
   'share_text': 'DaloFuerte – muy pronto llega Dalo, la ardilla de Fuerteventura:',
   'copied': 'Enlace copiado',
@@ -260,7 +261,7 @@ def home(lang):
     for i, (h, p) in enumerate(t['nuts'], 1):
         nuts += f'''
   <li class="nut-card" data-i="{i}">
-   <button class="nut" type="button" aria-expanded="false" aria-controls="nut-{i}" aria-label="{e(t['nut_label'].format(i=i))}">{NUT}<span class="nut-num" aria-hidden="true">{i}</span></button>
+   <button class="nut" type="button" aria-expanded="false" aria-controls="nut-{i}" aria-label="{e(t['nut_label'].format(i=i))}"><span class="nut-pic">{NUT}<span class="nut-num" aria-hidden="true">{i}</span></span><span class="crack" aria-hidden="true">{e(t['crack'])}</span></button>
    <div class="reveal" id="nut-{i}" hidden><h3>{e(h)}</h3><p>{e(p)}</p></div>
   </li>'''
     names = ''.join(f'<div class="name-item"><span class="word">{e(w)}</span><p>{e(p)}</p></div>' for w, p in t['name_items'])
@@ -284,10 +285,9 @@ def home(lang):
 <main id="main">
  <section class="nuts-sec" id="entdecken" aria-labelledby="nuts-h">
   <h2 id="nuts-h">{e(t['nuts_h'])}</h2>
-  <p class="sub">{e(t['nuts_p'])}</p>
   <ul class="nuts">{nuts}
   </ul>
-  <p class="counter" id="counter" aria-live="polite">{e(t['counter'].format(n=0, m=3))}</p>
+  <p class="counter" id="counter" aria-live="polite"></p>
  </section>
  <section class="name-sec" aria-labelledby="name-h">
   <h2 id="name-h">{e(t['name_h'])}</h2>
@@ -363,11 +363,14 @@ def main():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sm += ''.join(f' <url><loc>{SITE}{u}</loc><lastmod>2026-11-30</lastmod></url>\n' for u in urls) + '</urlset>\n'
     write('sitemap.xml', sm)
-    os.makedirs(os.path.join(OUT, 'fonts'))
-    for w in ('500', '700', '800'):
-        shutil.copy(f'{FONTS}/atkinson-hyperlegible-next-latin-{w}-normal.woff2', f'{OUT}/fonts/ahn-latin-{w}.woff2')
-        shutil.copy(f'{FONTS}/atkinson-hyperlegible-next-latin-ext-{w}-normal.woff2', f'{OUT}/fonts/ahn-latin-ext-{w}.woff2')
-    shutil.copy('/home/claude/fontpkg/package/LICENSE', f'{OUT}/fonts/OFL.txt')
+    if os.path.isdir(FONTS):
+        os.makedirs(os.path.join(OUT, 'fonts'))
+        for w in ('500', '700', '800'):
+            shutil.copy(f'{FONTS}/atkinson-hyperlegible-next-latin-{w}-normal.woff2', f'{OUT}/fonts/ahn-latin-{w}.woff2')
+            shutil.copy(f'{FONTS}/atkinson-hyperlegible-next-latin-ext-{w}-normal.woff2', f'{OUT}/fonts/ahn-latin-ext-{w}.woff2')
+        shutil.copy('/home/claude/fontpkg/package/LICENSE', f'{OUT}/fonts/OFL.txt')
+    else:
+        shutil.copytree(REPO_FONTS, os.path.join(OUT, 'fonts'))
     for f in ('favicon.svg', 'og.png', 'apple-touch-icon.png'):
         shutil.copy(os.path.join(os.path.dirname(__file__), 'assets', f), os.path.join(OUT, f))
     print('ok', OUT)
