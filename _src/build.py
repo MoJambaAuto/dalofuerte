@@ -21,7 +21,7 @@ T = {
   'dalo_say': ['Psst! Ich hab was versteckt.', 'Scroll runter, da hab ich was versteckt!', 'Echte Hörnchen bitte nicht füttern. Ich lebe von deinen Tipps.', 'Oben auf dem Berg liegt noch was. Findest du es?'],
   'dalo_label': 'Dalo, das Inselhörnchen. Antippen, dann sagt er was.',
   'nuts_h': 'Dalo hat drei Geheimnisse versteckt.',
-  'crack': 'Knack mich!',
+  'crack': 'Aufdecken',
   'counter': '{n} von {m} entdeckt',
   'nut_label': 'Geheimnis {i} aufdecken',
   'nuts': [
@@ -62,7 +62,7 @@ T = {
   'dalo_say': ['Psst! I’ve hidden something.', 'Scroll down, I’ve hidden something!', 'Please don’t feed real squirrels. I live on your tips.', 'There’s something on top of the mountain. Can you find it?'],
   'dalo_label': 'Dalo, the island squirrel. Tap him and he’ll say something.',
   'nuts_h': 'Dalo has hidden three secrets.',
-  'crack': 'Crack me!',
+  'crack': 'Reveal',
   'counter': '{n} of {m} found',
   'nut_label': 'Reveal secret {i}',
   'nuts': [
@@ -103,7 +103,7 @@ T = {
   'dalo_say': ['¡Psst! He escondido algo.', '¡Baja, que he escondido algo!', 'Por favor, no des de comer a las ardillas de verdad. Yo vivo de tus consejos.', 'En lo alto de la montaña hay algo más. ¿Lo encuentras?'],
   'dalo_label': 'Dalo, la ardilla de la isla. Tócala y te dirá algo.',
   'nuts_h': 'Dalo ha escondido tres secretos.',
-  'crack': '¡Ábreme!',
+  'crack': 'Descubrir',
   'counter': '{n} de {m} descubiertos',
   'nut_label': 'Descubrir el secreto {i}',
   'nuts': [
