@@ -25,7 +25,7 @@ a:hover{color:var(--ink)}
 .small{font-size:1rem}
 
 /* ---------- Hero */
-.hero{position:relative;min-height:max(100svh,640px);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:clamp(3.5rem,9vh,7rem) 1.25rem 0;background:linear-gradient(#ffd8b0 0%,#ffe9cf 38%,#faf6ea 70%)}
+.hero{position:relative;min-height:max(100svh,820px);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:clamp(3.5rem,9vh,7rem) 1.25rem 0;background:linear-gradient(#ffd8b0 0%,#ffe9cf 38%,#faf6ea 70%)}
 .sky{position:absolute;inset:0}
 .sun{position:absolute;top:12%;right:12%;width:clamp(110px,16vw,210px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ffd08a,var(--sun));box-shadow:0 0 0 22px rgba(255,190,120,.25),0 0 0 48px rgba(255,190,120,.13);animation:pulse 6s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 30px rgba(255,190,120,.3),0 0 0 64px rgba(255,190,120,.1)}}
