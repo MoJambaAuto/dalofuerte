@@ -16,21 +16,21 @@ T = {
   'skip': 'Zum Inhalt springen',
   'kicker': 'Bald auf Fuerteventura',
   'lead': 'Dalo kennt die Insel. Bald teilt er alles mit dir.',
-  'cta': 'Knack Dalos Nüsse',
-  'dalo_say': ['Psst! Ich hab was versteckt.', 'Weiter unten liegen meine Nüsse!', 'Echte Hörnchen bitte nicht füttern – ich nehme nur digitale Nüsse.', 'Hast du meine Geheimnuss schon gefunden?'],
+  'cta': 'Was versteckt Dalo?',
+  'dalo_say': ['Psst! Ich hab was versteckt.', 'Scroll runter, da hab ich was versteckt!', 'Echte Hörnchen bitte nicht füttern. Ich lebe von deinen Tipps.', 'Oben auf dem Berg liegt noch was. Findest du es?'],
   'dalo_label': 'Dalo, das Inselhörnchen. Antippen, dann sagt er was.',
-  'nuts_h': 'Dalo hat drei Nüsse versteckt.',
-  'nuts_p': 'Tipp sie an. Was drinsteckt, ist ein Stück der App.',
-  'counter': '{n} von {m} Nüssen geknackt',
-  'nut_label': 'Nuss {i} knacken',
+  'nuts_h': 'Dalo hat drei Geheimnisse versteckt.',
+  'nuts_p': 'Tipp drauf. Jedes verrät ein Stück der App.',
+  'counter': '{n} von {m} entdeckt',
+  'nut_label': 'Geheimnis {i} aufdecken',
   'nuts': [
     ('Dein Insel-Spickzettel', 'Wie kommst du vom Flughafen mit dem Bus weg? Wie stark weht es heute an deinem Strand? Was brauchst du für einen Ausflug nach Lobos? Dalo erklärt es kurz und führt dich direkt zu den offiziellen Quellen.'),
     ('Frag die Insel', 'Du hast eine Frage, die kein Reiseführer beantwortet? Stell sie den Leuten vor Ort und teil selbst, was du weißt.'),
     ('Gib’s weiter', 'Am Ende des Urlaubs bleibt das Buch zu viel oder die Strandmuschel übrig? Gib sie kostenlos an jemanden weiter, der sie braucht. Getroffen wird sich nur an geprüften, öffentlichen Treffpunkten. Los geht es in Caleta de Fuste.'),
   ],
-  'all_open': 'Alle drei geknackt! Eine Nuss fehlt dir aber noch: Sie liegt irgendwo ganz oben auf der Insel.',
-  'secret_label': 'Versteckte Nuss',
-  'secret_h': 'Geheimnuss gefunden!',
+  'all_open': 'Alle drei entdeckt! Eins fehlt dir aber noch: Es liegt ganz oben auf der Insel.',
+  'secret_label': 'Geheimversteck',
+  'secret_h': 'Geheimversteck gefunden!',
   'secret_p': 'Du hast scharfe Augen. Genau solche Leute sucht Dalo: Menschen, die Fuerteventura kennen und ihr Wissen gern teilen.',
   'close': 'Schließen',
   'name_h': 'Warum Dalo?',
@@ -57,21 +57,21 @@ T = {
   'skip': 'Skip to content',
   'kicker': 'Coming soon to Fuerteventura',
   'lead': 'Dalo knows the island. Soon he’ll share it all with you.',
-  'cta': 'Crack Dalo’s nuts',
-  'dalo_say': ['Psst! I’ve hidden something.', 'My nuts are further down!', 'Please don’t feed real squirrels – I only eat digital nuts.', 'Found my secret nut yet?'],
+  'cta': 'What’s Dalo hiding?',
+  'dalo_say': ['Psst! I’ve hidden something.', 'Scroll down, I’ve hidden something!', 'Please don’t feed real squirrels. I live on your tips.', 'There’s something on top of the mountain. Can you find it?'],
   'dalo_label': 'Dalo, the island squirrel. Tap him and he’ll say something.',
-  'nuts_h': 'Dalo has hidden three nuts.',
-  'nuts_p': 'Tap them. Each one holds a piece of the app.',
-  'counter': '{n} of {m} nuts cracked',
-  'nut_label': 'Crack nut {i}',
+  'nuts_h': 'Dalo has hidden three secrets.',
+  'nuts_p': 'Tap them. Each one reveals a piece of the app.',
+  'counter': '{n} of {m} found',
+  'nut_label': 'Reveal secret {i}',
   'nuts': [
     ('Your island cheat sheet', 'How do you get from the airport by bus? How windy is your beach today? What do you need for a trip to Lobos? Dalo keeps it short and takes you straight to the official sources.'),
     ('Ask the island', 'Got a question no guidebook answers? Ask the people who are there and share what you know.'),
     ('Pass it on', 'Is there a book or a beach shelter left over at the end of your holiday? Give it away for free to someone who needs it. You only meet at checked, public meeting points. It all starts in Caleta de Fuste.'),
   ],
-  'all_open': 'All three cracked! One nut is still missing, though: it’s hidden somewhere at the very top of the island.',
-  'secret_label': 'Hidden nut',
-  'secret_h': 'You found the secret nut!',
+  'all_open': 'All three found! One is still missing, though: it’s at the very top of the island.',
+  'secret_label': 'Secret hideout',
+  'secret_h': 'You found the secret hideout!',
   'secret_p': 'Sharp eyes. That’s exactly who Dalo is looking for: people who know Fuerteventura and love to share what they know.',
   'close': 'Close',
   'name_h': 'Why Dalo?',
@@ -98,21 +98,21 @@ T = {
   'skip': 'Ir al contenido',
   'kicker': 'Muy pronto en Fuerteventura',
   'lead': 'Dalo conoce la isla. Muy pronto te lo contará todo.',
-  'cta': 'Abre las nueces de Dalo',
-  'dalo_say': ['¡Psst! He escondido algo.', '¡Mis nueces están más abajo!', 'Por favor, no des de comer a las ardillas de verdad. Yo solo como nueces digitales.', '¿Ya has encontrado mi nuez secreta?'],
+  'cta': '¿Qué esconde Dalo?',
+  'dalo_say': ['¡Psst! He escondido algo.', '¡Baja, que he escondido algo!', 'Por favor, no des de comer a las ardillas de verdad. Yo vivo de tus consejos.', 'En lo alto de la montaña hay algo más. ¿Lo encuentras?'],
   'dalo_label': 'Dalo, la ardilla de la isla. Tócala y te dirá algo.',
-  'nuts_h': 'Dalo ha escondido tres nueces.',
-  'nuts_p': 'Tócalas. Cada una guarda una parte de la app.',
-  'counter': '{n} de {m} nueces abiertas',
-  'nut_label': 'Abrir la nuez {i}',
+  'nuts_h': 'Dalo ha escondido tres secretos.',
+  'nuts_p': 'Tócalos. Cada uno desvela una parte de la app.',
+  'counter': '{n} de {m} descubiertos',
+  'nut_label': 'Descubrir el secreto {i}',
   'nuts': [
     ('Tu chuleta de la isla', '¿Cómo llegas en guagua desde el aeropuerto? ¿Cuánto viento hace hoy en tu playa? ¿Qué necesitas para visitar Lobos? Dalo te lo explica en pocas palabras y te lleva directamente a las fuentes oficiales.'),
     ('Pregunta a la isla', '¿Tienes una pregunta que ninguna guía responde? Pregunta a la gente de aquí y comparte lo que sabes.'),
     ('Dalo', '¿Al final de las vacaciones te sobra un libro o una sombrilla de playa? Regálalos a alguien que los necesite. Las entregas solo se hacen en puntos de encuentro públicos y revisados. Empezamos en Caleta de Fuste.'),
   ],
-  'all_open': '¡Las tres abiertas! Pero aún te falta una nuez: está escondida en lo más alto de la isla.',
-  'secret_label': 'Nuez escondida',
-  'secret_h': '¡Has encontrado la nuez secreta!',
+  'all_open': '¡Los tres descubiertos! Pero aún te falta uno: está en lo más alto de la isla.',
+  'secret_label': 'Escondite secreto',
+  'secret_h': '¡Has encontrado el escondite secreto!',
   'secret_p': 'Tienes buen ojo. Justo a gente así busca Dalo: personas que conocen Fuerteventura y comparten lo que saben.',
   'close': 'Cerrar',
   'name_h': '¿Por qué Dalo?',
@@ -276,13 +276,13 @@ def home(lang):
   <p class="kicker">{e(t['kicker'])}</p>
   <h1 class="brand">Dalo<span>Fuerte</span></h1>
   <p class="lead">{e(t['lead'])}</p>
-  <a class="btn" href="#nuesse">{e(t['cta'])} <span aria-hidden="true">↓</span></a>
+  <a class="btn" href="#entdecken">{e(t['cta'])} <span aria-hidden="true">↓</span></a>
  </div>
  <button class="dalo" type="button" id="dalo" aria-label="{e(t['dalo_label'])}">{SQUIRREL}</button>
  <p class="bubble" id="bubble" role="status" aria-live="polite">{e(t['dalo_say'][0])}</p>
 </header>
 <main id="main">
- <section class="nuts-sec" id="nuesse" aria-labelledby="nuts-h">
+ <section class="nuts-sec" id="entdecken" aria-labelledby="nuts-h">
   <h2 id="nuts-h">{e(t['nuts_h'])}</h2>
   <p class="sub">{e(t['nuts_p'])}</p>
   <ul class="nuts">{nuts}
