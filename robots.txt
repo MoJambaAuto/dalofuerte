@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dalofuerte.de/sitemap.xml
