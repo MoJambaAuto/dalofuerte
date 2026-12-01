@@ -358,6 +358,7 @@ def main():
           '<h1>Hier ist nur Sand.</h1><p>Diese Seite gibt es nicht. <a href="/">Zur Startseite</a> · <a href="/en/">English</a> · <a href="/es/">Español</a></p>', '/'))
     write('CNAME', 'dalofuerte.de\n')
     write('.nojekyll', '')
+    write('google76853d7b22753e07.html', 'google-site-verification: google76853d7b22753e07.html')  # Search Console, nicht entfernen
     write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
     urls = ['/', '/en/', '/es/', '/impressum/', '/datenschutz/', '/en/privacy/', '/es/privacidad/']
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
