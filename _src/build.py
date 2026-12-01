@@ -193,7 +193,7 @@ ISLAND = '''
  </g>
  <path d="M0 500 C 300 440, 520 470, 760 500 C 1000 530, 1200 470, 1440 480 L 1440 560 L 0 560 Z" fill="url(#dune)"/>
  </g>
- <g class="secret" id="secret" role="button" tabindex="0" aria-label="__SECRET__"><rect x="736" y="150" width="48" height="56" fill="transparent"/><g transform="translate(746 162) scale(.24)">__NUT__</g></g>
+ <g class="secret-pos"><g class="secret" id="secret" role="button" tabindex="0" aria-label="__SECRET__"><rect x="700" y="96" width="120" height="116" fill="transparent"/><circle class="glow" cx="760" cy="164" r="44" fill="#fffdf7" opacity=".55"/><g class="sparks" stroke="#fffdf7" stroke-width="5" stroke-linecap="round"><path d="M760 104 v-14"/><path d="M714 124 l-10 -10"/><path d="M806 124 l10 -10"/><path d="M700 166 h-14"/><path d="M820 166 h14"/></g><g transform="translate(730 128) scale(.5)">__NUT__</g></g></g>
 </svg>'''
 
 WIND = '''<svg class="wind" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
