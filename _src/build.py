@@ -47,7 +47,7 @@ T = {
   'share': 'Sag’s weiter',
   'share_text': 'DaloFuerte – bald kommt Dalo, das Inselhörnchen für Fuerteventura:',
   'copied': 'Link kopiert',
-  'music': 'Musik von Mo The Machine auf Spotify', 'imprint': 'Impressum', 'privacy': 'Datenschutz', 'privacy_path': '/datenschutz/',
+  'music': 'Musik von Mo The Machine auf Spotify', 'more_apps': 'Weitere Apps von Mo', 'sf_tag': 'die App für Paare', 'imprint': 'Impressum', 'privacy': 'Datenschutz', 'privacy_path': '/datenschutz/',
   'lang_label': 'Sprache',
   'home': 'Zur Startseite',
  },
@@ -88,7 +88,7 @@ T = {
   'share': 'Tell a friend',
   'share_text': 'DaloFuerte – Dalo, the island squirrel for Fuerteventura, is coming soon:',
   'copied': 'Link copied',
-  'music': 'Music by Mo The Machine on Spotify', 'imprint': 'Legal notice', 'privacy': 'Privacy', 'privacy_path': '/en/privacy/',
+  'music': 'Music by Mo The Machine on Spotify', 'more_apps': 'More apps by Mo', 'sf_tag': 'the app for couples', 'imprint': 'Legal notice', 'privacy': 'Privacy', 'privacy_path': '/en/privacy/',
   'lang_label': 'Language',
   'home': 'Back to home',
  },
@@ -129,7 +129,7 @@ T = {
   'share': 'Compártelo',
   'share_text': 'DaloFuerte – muy pronto llega Dalo, la ardilla de Fuerteventura:',
   'copied': 'Enlace copiado',
-  'music': 'Música de Mo The Machine en Spotify', 'imprint': 'Aviso legal', 'privacy': 'Privacidad', 'privacy_path': '/es/privacidad/',
+  'music': 'Música de Mo The Machine en Spotify', 'more_apps': 'Más apps de Mo', 'sf_tag': 'la app para parejas', 'imprint': 'Aviso legal', 'privacy': 'Privacidad', 'privacy_path': '/es/privacidad/',
   'lang_label': 'Idioma',
   'home': 'Volver al inicio',
  },
@@ -253,6 +253,7 @@ def footer(lang):
  <nav aria-label="{e(t['lang_label'])}" class="langs">{langs}</nav>
  <p class="legal"><a href="/impressum/">{e(t['imprint'])}</a> · <a href="{t['privacy_path']}">{e(t['privacy'])}</a></p>
  <p class="legal"><a href="https://open.spotify.com/artist/18TROzXEy2jdsyHmMEInzo" target="_blank" rel="noopener">🎧 {e(t['music'])}</a></p>
+ <p class="legal">{e(t['more_apps'])}: <a href="https://schmetterlingsfutter.de/" target="_blank" rel="noopener">🦋 Schmetterlingsfutter – {e(t['sf_tag'])}</a></p>
  <p class="small">© 2026 DaloFuerte · Stefan Wilhelm Münch, Alfter</p>
 </footer>'''
 
