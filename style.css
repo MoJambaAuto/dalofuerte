@@ -150,3 +150,6 @@ dialog h2{font-size:2rem;color:var(--teal)}
  *,*::before,*::after{animation:none!important;transition:none!important}
  html{scroll-behavior:auto}
 }
+.guide-list{list-style:none;padding:0;margin:1.5rem auto 0;max-width:36rem;display:grid;gap:.75rem;text-align:left}
+.guide-list a{display:block;padding:1rem 1.25rem;border-radius:18px;background:#fff;color:inherit;font-weight:700;text-decoration:none;border:1px solid rgba(0,0,0,.08)}
+.guide-list a:hover,.guide-list a:focus-visible{text-decoration:underline}

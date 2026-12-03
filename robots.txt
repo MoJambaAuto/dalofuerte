@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://dalofuerte.de/sitemap.xml
+# Index for AI assistants: https://dalofuerte.de/llms.txt
