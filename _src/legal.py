@@ -145,3 +145,27 @@ Más información en la <a href="https://docs.github.com/es/site-policy/privacy-
 <h2>8. Cambios</h2>
 <p>Actualizamos esta política cuando cambian la web o la ley. Se aplica la versión publicada aquí.</p>
 '''
+
+# Klickzähler für Partnerlinks (Mo 03.12.2026: Ja). Erst auf True setzen, wenn der Zähler
+# bei Supabase in der EU läuft und der Auftragsverarbeitungsvertrag mit Supabase geschlossen ist.
+COUNTER_LIVE = False
+
+COUNTER_DE = '''<h2>4a. Zählung von Links zu Betrieben auf der Insel</h2>
+<p>Einige Links zu Betrieben (Anruf, Route, Website, Angebot) laufen über eine kurze Weiterleitung. Dabei zählen wir nur, wie oft welcher Link an welchem Tag genutzt wurde. So können wir unseren Partnern zeigen, was DaloFuerte ihnen bringt. Wir speichern dafür weder deine IP-Adresse noch Cookies oder sonst etwas, das dich erkennbar macht, sondern nur die Tageszahl.</p>
+<p>Die Weiterleitung läuft über unseren Datenbankdienst Supabase (Supabase Inc., USA) auf Servern in der EU. Supabase verarbeitet dabei technisch bedingt Verbindungsdaten in unserem Auftrag; wie lange Supabase diese Protokolle aufbewahrt, legt Supabase fest. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (unser Interesse, die Wirkung unserer Empfehlungen nachzuweisen). Wenn du das nicht möchtest, öffne die Website oder Nummer des Betriebs direkt.</p>
+
+'''
+COUNTER_EN = '''<h2>4a. Counting links to businesses on the island</h2>
+<p>Some links to businesses (call, route, website, offer) go through a short redirect. We only count how often each link was used on each day, so we can show our partners what DaloFuerte brings them. We do not store your IP address, cookies or anything else that identifies you, only the daily count.</p>
+<p>The redirect runs on our database service Supabase (Supabase Inc., USA) on servers in the EU. Supabase processes connection data on our behalf for technical reasons; Supabase decides how long it keeps these logs. The legal basis is Art. 6(1)(f) GDPR (our interest in showing the effect of our recommendations). If you prefer, open the business’s website or number directly.</p>
+
+'''
+COUNTER_ES = '''<h2>4a. Recuento de enlaces a negocios de la isla</h2>
+<p>Algunos enlaces a negocios (llamada, ruta, web, oferta) pasan por una breve redirección. Solo contamos cuántas veces se usó cada enlace cada día, para poder mostrar a nuestros socios lo que DaloFuerte les aporta. No guardamos tu dirección IP, cookies ni nada que te identifique, solo el número diario.</p>
+<p>La redirección funciona en nuestro servicio de base de datos Supabase (Supabase Inc., EE. UU.) con servidores en la UE. Supabase trata por motivos técnicos datos de conexión por encargo nuestro; Supabase decide cuánto tiempo conserva estos registros. La base jurídica es el art. 6.1.f RGPD (nuestro interés en demostrar el efecto de nuestras recomendaciones). Si lo prefieres, abre directamente la web o el número del negocio.</p>
+
+'''
+if COUNTER_LIVE:
+    PRIVACY_DE = PRIVACY_DE.replace('<h2>5. ', COUNTER_DE + '<h2>5. ', 1)
+    PRIVACY_EN = PRIVACY_EN.replace('<h2>5. ', COUNTER_EN + '<h2>5. ', 1)
+    PRIVACY_ES = PRIVACY_ES.replace('<h2>5. ', COUNTER_ES + '<h2>5. ', 1)
