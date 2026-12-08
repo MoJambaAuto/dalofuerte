@@ -3,34 +3,49 @@
 > Practical, source-checked help for Fuerteventura in German, Spanish and English. Each guide names its official sources and the date it was last checked.
 
 ## de-DE
-- [Mit dem Bus vom Flughafen](https://dalofuerte.de/de/hilfe/flughafen-bus): Nach Caleta de Fuste fährt die Linie 3. Nach Corralejo fährst du über Puerto del Rosario und steigst in Linie 6 um.
-- [Wind am Strand einschätzen](https://dalofuerte.de/de/hilfe/wind-strand): Ruf die AEMET-Prognose für deinen Strand auf. Achte auf Windrichtung, Stärke und Seegang.
-- [Deinen Besuch auf Lobos planen](https://dalofuerte.de/de/hilfe/lobos): Prüfe die Zugangsgenehmigung und die Fährfahrt getrennt.
-- [Ohne Auto über die Insel](https://dalofuerte.de/de/hilfe/ohne-auto): Die Linienbusse auf Fuerteventura fährt Tiadhe. Vom Flughafen fahren die Linien 3, 10 und 16.
-- [Nach Cofete ohne böse Überraschung](https://dalofuerte.de/de/hilfe/cofete): Nach Cofete fährt die Buslinie 111 ab Morro Jable. Prüfe die Rückfahrt, bevor du einsteigst.
-- [Krank im Urlaub](https://dalofuerte.de/de/hilfe/krank-im-urlaub): Im Notfall wählst du 112. Das Krankenhaus der Insel steht in Puerto del Rosario.
-- [Der letzte Tag vor dem Abflug](https://dalofuerte.de/de/hilfe/letzter-tag): Am Flughafen Fuerteventura nennt Aena keine Gepäckaufbewahrung. Klär früh, wo dein Koffer bleibt.
-- [Strandflaggen richtig lesen](https://dalofuerte.de/de/hilfe/strandflaggen): Grün heißt Baden erlaubt, Gelb heißt Vorsicht, Rot heißt Badeverbot.
-- [Inselregeln für Gäste](https://dalofuerte.de/de/hilfe/inselregeln): Füttere keine Tiere, auch nicht die Hörnchen. Nimm keine Steine, keinen Sand und keine Kalkalgen mit.
+- [Mit dem Bus vom Flughafen](https://dalofuerte.de/de/hilfe/flughafen-bus/): Nach Caleta de Fuste fährt die Linie 3. Nach Corralejo fährst du über Puerto del Rosario und steigst in Linie 6 um.
+- [Wind am Strand einschätzen](https://dalofuerte.de/de/hilfe/wind-strand/): Ruf die AEMET-Prognose für deinen Strand auf. Achte auf Windrichtung, Stärke und Seegang.
+- [Deinen Besuch auf Lobos planen](https://dalofuerte.de/de/hilfe/lobos/): Prüfe die Zugangsgenehmigung und die Fährfahrt getrennt.
+- [Ohne Auto über die Insel](https://dalofuerte.de/de/hilfe/ohne-auto/): Die Linienbusse auf Fuerteventura fährt Tiadhe. Am Flughafen hält die Linie 3.
+- [Nach Cofete ohne böse Überraschung](https://dalofuerte.de/de/hilfe/cofete/): Nach Cofete fährt die Buslinie 111 ab Morro Jable. Prüfe die Rückfahrt, bevor du einsteigst.
+- [Krank im Urlaub](https://dalofuerte.de/de/hilfe/krank-im-urlaub/): Im Notfall wählst du 112. Das Krankenhaus der Insel steht in Puerto del Rosario.
+- [Der letzte Tag vor dem Abflug](https://dalofuerte.de/de/hilfe/letzter-tag/): Am Flughafen Fuerteventura nennt Aena keine Gepäckaufbewahrung. Klär früh, wo dein Koffer bleibt.
+- [Strandflaggen richtig lesen](https://dalofuerte.de/de/hilfe/strandflaggen/): Grün heißt Baden erlaubt, Gelb heißt Vorsicht, Rot heißt Badeverbot.
+- [Inselregeln für Gäste](https://dalofuerte.de/de/hilfe/inselregeln/): Füttere keine Tiere, auch nicht die Hörnchen. Nimm keine Steine, keinen Sand und keine Kalkalgen mit.
+- [Taxipreise auf Fuerteventura](https://dalofuerte.de/de/hilfe/taxi-preise/): Fahrten zwischen zwei Gemeinden kosten tagsüber 1,35 € pro Kilometer, nachts, sonntags und an Feiertagen 1,55 €. Ab oder bis Flughafen und Hafen kommen 2,10 € dazu.
+- [Im Inselbus bezahlen](https://dalofuerte.de/de/hilfe/bus-bezahlen/): Du zahlst bar beim Fahrer und bekommst einen Fahrschein. Große Scheine nimmt der Fahrer nicht: höchstens 50 € und höchstens das Fünffache des Fahrpreises.
+- [Apotheke mit Notdienst finden](https://dalofuerte.de/de/hilfe/apotheke-notdienst/): Die Apothekerkammer Las Palmas ist auch für Fuerteventura zuständig. In ihrer Apothekensuche siehst du, welche Apotheke an einem bestimmten Tag Dienst hat.
+- [Wetter auf Fuerteventura nach Monat](https://dalofuerte.de/de/hilfe/wetter-nach-monat/): Im Winter liegen die Tageshöchstwerte im Schnitt um 21 °C, nachts um 15 °C. Im Sommer sind es tagsüber rund 27 °C.
+- [Welcher Ort passt zu mir?](https://dalofuerte.de/de/hilfe/welcher-ort/): Wähl den Ort nach dem, was du vorhast: Corralejo im Norden liegt an den Dünen und nah an Lobos, Caleta de Fuste in der Mitte nah am Flughafen, Jandía im Süden nah an Cofete.
 
 ## es-ES
-- [Autobús desde el aeropuerto](https://dalofuerte.de/es/ayuda/autobus-aeropuerto): La línea 3 va a Caleta de Fuste. Para Corralejo, cambia a la línea 6 en Puerto del Rosario.
-- [Consulta el viento en la playa](https://dalofuerte.de/es/ayuda/viento-playa): Abre la previsión de AEMET para tu playa. Revisa la dirección, la fuerza del viento y el oleaje.
-- [Prepara tu visita a Lobos](https://dalofuerte.de/es/ayuda/lobos): Consulta por separado el permiso de acceso y el trayecto en barco.
-- [Por la isla sin coche](https://dalofuerte.de/es/ayuda/sin-coche): Las guaguas regulares de Fuerteventura son de Tiadhe. Desde el aeropuerto salen las líneas 3, 10 y 16.
-- [A Cofete sin sorpresas](https://dalofuerte.de/es/ayuda/cofete): La línea 111 va a Cofete desde Morro Jable. Comprueba la vuelta antes de subir.
-- [Enfermo en vacaciones](https://dalofuerte.de/es/ayuda/enfermo-en-vacaciones): En una emergencia, llama al 112. El hospital de la isla está en Puerto del Rosario.
-- [El último día antes del vuelo](https://dalofuerte.de/es/ayuda/ultimo-dia): Aena no indica consigna en el aeropuerto de Fuerteventura. Decide pronto dónde dejar la maleta.
-- [Entiende las banderas de la playa](https://dalofuerte.de/es/ayuda/banderas-playa): Verde: baño permitido. Amarilla: precaución. Roja: baño prohibido.
-- [Normas de la isla para visitantes](https://dalofuerte.de/es/ayuda/normas-de-la-isla): No des de comer a los animales, tampoco a las ardillas. No te lleves piedras, arena ni rodolitos.
+- [Autobús desde el aeropuerto](https://dalofuerte.de/es/ayuda/autobus-aeropuerto/): La línea 3 va a Caleta de Fuste. Para Corralejo, cambia a la línea 6 en Puerto del Rosario.
+- [Consulta el viento en la playa](https://dalofuerte.de/es/ayuda/viento-playa/): Abre la previsión de AEMET para tu playa. Revisa la dirección, la fuerza del viento y el oleaje.
+- [Prepara tu visita a Lobos](https://dalofuerte.de/es/ayuda/lobos/): Consulta por separado el permiso de acceso y el trayecto en barco.
+- [Por la isla sin coche](https://dalofuerte.de/es/ayuda/sin-coche/): Las guaguas regulares de Fuerteventura son de Tiadhe. La línea 3 para en el aeropuerto.
+- [A Cofete sin sorpresas](https://dalofuerte.de/es/ayuda/cofete/): La línea 111 va a Cofete desde Morro Jable. Comprueba la vuelta antes de subir.
+- [Enfermo en vacaciones](https://dalofuerte.de/es/ayuda/enfermo-en-vacaciones/): En una emergencia, llama al 112. El hospital de la isla está en Puerto del Rosario.
+- [El último día antes del vuelo](https://dalofuerte.de/es/ayuda/ultimo-dia/): Aena no indica consigna en el aeropuerto de Fuerteventura. Decide pronto dónde dejar la maleta.
+- [Entiende las banderas de la playa](https://dalofuerte.de/es/ayuda/banderas-playa/): Verde: baño permitido. Amarilla: precaución. Roja: baño prohibido.
+- [Normas de la isla para visitantes](https://dalofuerte.de/es/ayuda/normas-de-la-isla/): No des de comer a los animales, tampoco a las ardillas. No te lleves piedras, arena ni rodolitos.
+- [Tarifas de taxi en Fuerteventura](https://dalofuerte.de/es/ayuda/tarifas-taxi/): Los trayectos entre municipios cuestan 1,35 € por kilómetro de día y 1,55 € de noche, domingos y festivos. Con origen o destino en el aeropuerto o el puerto se suman 2,10 €.
+- [Pagar en la guagua](https://dalofuerte.de/es/ayuda/pagar-la-guagua/): Pagas en efectivo al conductor y recibes un billete. No se aceptan billetes grandes: como máximo 50 € y no más de cinco veces el precio del trayecto.
+- [Encuentra una farmacia de guardia](https://dalofuerte.de/es/ayuda/farmacia-de-guardia/): El Colegio de Farmacéuticos de Las Palmas también cubre Fuerteventura. En su buscador ves qué farmacia está de guardia cada día.
+- [El tiempo en Fuerteventura mes a mes](https://dalofuerte.de/es/ayuda/tiempo-por-meses/): En invierno las máximas rondan los 21 °C de media y las mínimas los 15 °C. En verano las máximas rondan los 27 °C.
+- [¿Qué zona me conviene?](https://dalofuerte.de/es/ayuda/donde-alojarse/): Elige según lo que quieras hacer: Corralejo, en el norte, está junto a las dunas y cerca de Lobos; Caleta de Fuste, en el centro, cerca del aeropuerto; Jandía, en el sur, cerca de Cofete.
 
 ## en-GB
-- [Bus from the airport](https://dalofuerte.de/en/help/airport-bus): Route 3 goes to Caleta de Fuste. For Corralejo, change to route 6 in Puerto del Rosario.
-- [Check the wind at the beach](https://dalofuerte.de/en/help/beach-wind): Open the AEMET forecast for your beach and check wind direction, wind strength and sea conditions.
-- [Plan your visit to Lobos](https://dalofuerte.de/en/help/lobos): Check the access permit and ferry trip separately.
-- [Around the island without a car](https://dalofuerte.de/en/help/without-a-car): Tiadhe runs the regular buses on Fuerteventura. Routes 3, 10 and 16 serve the airport.
-- [To Cofete without nasty surprises](https://dalofuerte.de/en/help/cofete): Bus route 111 goes to Cofete from Morro Jable. Check your return before you board.
-- [Sick on holiday](https://dalofuerte.de/en/help/sick-on-holiday): In an emergency call 112. The island hospital is in Puerto del Rosario.
-- [The last day before your flight](https://dalofuerte.de/en/help/last-day): Aena lists no left-luggage service at Fuerteventura Airport. Decide early where your bags will stay.
-- [Read the beach flags](https://dalofuerte.de/en/help/beach-flags): Green means swimming allowed, yellow means caution, red means no swimming.
-- [Island rules for visitors](https://dalofuerte.de/en/help/island-rules): Do not feed animals, squirrels included. Do not take stones, sand or rhodoliths.
+- [Bus from the airport](https://dalofuerte.de/en/help/airport-bus/): Route 3 goes to Caleta de Fuste. For Corralejo, change to route 6 in Puerto del Rosario.
+- [Check the wind at the beach](https://dalofuerte.de/en/help/beach-wind/): Open the AEMET forecast for your beach and check wind direction, wind strength and sea conditions.
+- [Plan your visit to Lobos](https://dalofuerte.de/en/help/lobos/): Check the access permit and ferry trip separately.
+- [Around the island without a car](https://dalofuerte.de/en/help/without-a-car/): Tiadhe runs the regular buses on Fuerteventura. Route 3 stops at the airport.
+- [To Cofete without nasty surprises](https://dalofuerte.de/en/help/cofete/): Bus route 111 goes to Cofete from Morro Jable. Check your return before you board.
+- [Sick on holiday](https://dalofuerte.de/en/help/sick-on-holiday/): In an emergency call 112. The island hospital is in Puerto del Rosario.
+- [The last day before your flight](https://dalofuerte.de/en/help/last-day/): Aena lists no left-luggage service at Fuerteventura Airport. Decide early where your bags will stay.
+- [Read the beach flags](https://dalofuerte.de/en/help/beach-flags/): Green means swimming allowed, yellow means caution, red means no swimming.
+- [Island rules for visitors](https://dalofuerte.de/en/help/island-rules/): Do not feed animals, squirrels included. Do not take stones, sand or rhodoliths.
+- [Taxi fares on Fuerteventura](https://dalofuerte.de/en/help/taxi-fares/): Trips between two municipalities cost €1.35 per kilometre by day and €1.55 at night, on Sundays and on public holidays. Trips to or from the airport or port add €2.10.
+- [Paying on the island bus](https://dalofuerte.de/en/help/paying-on-the-bus/): You pay the driver in cash and get a ticket. Large notes are not accepted: at most €50 and no more than five times the fare.
+- [Find a pharmacy on duty](https://dalofuerte.de/en/help/pharmacy-on-duty/): The Las Palmas pharmacists’ association also covers Fuerteventura. Its pharmacy finder shows which pharmacy is on duty on a given day.
+- [Fuerteventura weather by month](https://dalofuerte.de/en/help/weather-by-month/): In winter daytime highs average around 21 °C and night-time lows around 15 °C. In summer highs are around 27 °C.
+- [Which area suits me?](https://dalofuerte.de/en/help/where-to-stay/): Choose by what you want to do: Corralejo in the north is next to the dunes and close to Lobos, Caleta de Fuste in the middle is near the airport, Jandía in the south is close to Cofete.

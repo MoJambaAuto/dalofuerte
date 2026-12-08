@@ -18,6 +18,7 @@
   var cards = document.querySelectorAll('.nut-card');
   var counter = document.getElementById('counter');
   var opened = 0;
+  document.documentElement.classList.add('js');
   cards.forEach(function (card) {
     var btn = card.querySelector('.nut');
     btn.addEventListener('click', function () {
@@ -55,7 +56,7 @@
     if (navigator.share) {
       navigator.share({ title: 'DaloFuerte', text: cfg.shareText, url: cfg.url }).catch(function () {});
     } else if (navigator.clipboard) {
-      navigator.clipboard.writeText(cfg.shareText + ' ' + cfg.url).then(function () { msg.textContent = cfg.copied; });
+      navigator.clipboard.writeText(cfg.shareText + ' ' + cfg.url).then(function () { msg.textContent = cfg.copied; }, function () { msg.textContent = cfg.url; });
     } else {
       msg.textContent = cfg.url;
     }
