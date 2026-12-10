@@ -72,7 +72,7 @@ function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
-  addMarkers(); zoomClass(); declutter();
+  addMarkers(); addLife(); zoomClass(); declutter();
   /* Aufruf von einer Ort-Seite (?o=<id>) öffnet gleich diesen Ort */
   const want=PLACES.find(p=>p.id===new URLSearchParams(location.search).get('o'));
   if(want) setTimeout(()=>select(want),350); else setTimeout(()=>overview(2800),350);
@@ -127,7 +127,13 @@ function placeTowns(){
         for(const q of named.filter(q=>hits(r,q.r,3))){ q.l.classList.add('none'); named.splice(named.indexOf(q),1); }
         named.push({r,l});ok=true;l.classList.toggle('land',overLand(r));break; }
       if(ok) break; }
-    if(!ok) l.classList.add('none'); } }
+    if(!ok) l.classList.add('none'); }
+  /* Die Zierde im Meer nimmt die erste ihrer Lagen, die weder Namen noch Punkte noch andere Zierde berührt; sonst bleibt sie aus */
+  const c0=map.getContainer().getBoundingClientRect(), set=[];
+  for(const w of life){ let free=null, fr=null;
+    for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
+      if(rs.some(r=>r.left<4||r.right>innerWidth-4||r.top<4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
+    w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
 /* Markierungen und Ortsnamen */
@@ -150,8 +156,18 @@ function addMarkers(){
     marks.set(p.id,{el,m:new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([p.lon,p.lat]).addTo(map)});
   }
 }
+/* Wellen vor den Surfstränden, reine Zierde und nicht antippbar (Quelle: visitfuerteventura.com, Lagen der Strände: OpenStreetMap).
+   Jede Stelle hat mehrere Lagen im Meer; placeTowns nimmt die erste, die weder Namen noch Punkte berührt. */
+const LIFE={ wv:[{a:0,at:[[28.762,-13.995],[28.77,-13.9514],[28.765,-14.02],[28.775,-13.93],[28.78,-13.99]]},{a:-90,at:[[28.7,-14.04],[28.7,-14.06],[28.652,-14.032],[28.68,-14.06],[28.62,-14.045],[28.72,-14.03]]},{a:-70,at:[[28.2165,-14.241],[28.24,-14.225]]}] };
+const LIFEBOX={wv:[[-13,-10,13,10]]};
+const LIFEHTML={
+  wv:'<svg class="wv" viewBox="0 0 32 24"><path d="M4 6q4-3 8 0t8 0 8 0"/><path d="M2 12q4.500-3 9 0t9 0 9 0"/><path d="M5 18q4-3 8 0t8 0 6 0"/></svg>' };
+const life=[];
+function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=document.createElement('div'); el.className='life lf-'+k; el.setAttribute('aria-hidden','true'); el.innerHTML=LIFEHTML[k];
+    const m=new maplibregl.Marker({element:el,anchor:'center',opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})}).setLngLat([at[0][1],at[0][0]]).addTo(map);
+    life.push({el,m,at,box:LIFEBOX[k]}); } }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist */
-function applyFilter(){ for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:p.k==='shop')); declutter(); }
+function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:p.k==='shop')); declutter(); }
 
 /* Ortskarte */
 const $=id=>document.getElementById(id);
