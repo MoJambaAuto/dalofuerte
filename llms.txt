@@ -89,6 +89,18 @@
 - [Faro de Punta Jandía](https://dalofuerte.de/de/orte/faro-jandia/): Der Leuchtturm an der Südspitze ging 1864 in Betrieb und ist einer der ältesten der Kanaren.
 - [Cueva del Llano](https://dalofuerte.de/de/orte/cueva-llano/): Die Lavaröhre bei Villaverde ist eine Million Jahre alt und 650 Meter lang. Hier lebt ein blindes Spinnentier, das es nur hier gibt.
 - [Casa Alta de Tindaya](https://dalofuerte.de/de/orte/casa-alta-tindaya/): Das Herrenhaus im Dorf Tindaya erklärt den heiligen Berg der Ureinwohner mit seinen Hunderten Felsgravuren.
+- [Naturpark Corralejo](https://dalofuerte.de/de/orte/pn-corralejo/): Das große Dünenfeld im Norden ist als Naturpark geschützt. Hier leben Pflanzen und Tiere, die Salz und Trockenheit aushalten.
+- [Naturpark Insel Lobos](https://dalofuerte.de/de/orte/pn-lobos/): Die kleine Insel vor Corralejo ist als Naturpark geschützt. Ihre Lebensräume sind sehr gut erhalten.
+- [Naturpark Jandía](https://dalofuerte.de/de/orte/pn-jandia/): Der Süden der Insel ist als Naturpark geschützt: eine fast unberührte Landschaft mit vielen seltenen Arten.
+- [Landschaftspark Betancuria](https://dalofuerte.de/de/orte/pr-betancuria/): Rund um Betancuria gehören alte Landwirtschaft und Natur zusammen: Schluchten, Bergrücken, Stauseen und Felsen mit seltenen Pflanzen.
+- [Malpaís de La Arena](https://dalofuerte.de/de/orte/mn-malpais-arena/): Der Vulkan La Arena und sein Lavafeld im Norden sind ein Naturdenkmal, das die Landschaft weithin prägt.
+- [Montaña de Tindaya](https://dalofuerte.de/de/orte/mn-tindaya/): Der Berg im Norden fällt durch Form und Farbe von weitem auf. An ihm finden sich fußförmige Felsritzungen der Ureinwohner.
+- [Caldera de Gairía](https://dalofuerte.de/de/orte/mn-gairia/): Der Vulkankegel in der Inselmitte ist ein Naturdenkmal. Er stammt aus einem geologisch jungen Ausbruch.
+- [Cuchillos de Vigán](https://dalofuerte.de/de/orte/mn-vigan/): Die scharfen Bergrücken im Südosten sind Rückzugsort für Schmutzgeier, Fischadler und Wüstenfalke.
+- [Montaña Cardón](https://dalofuerte.de/de/orte/mn-cardon/): Das schroffe Bergmassiv im Süden erhebt sich aus einer flachen Ebene und ist als Naturdenkmal geschützt.
+- [Naturdenkmal Ajuy](https://dalofuerte.de/de/orte/mn-ajuy/): An der Westküste bei Ajuy liegt das älteste Gestein der Kanaren offen. Die Steilküste ist ein Naturdenkmal.
+- [Vallebrón](https://dalofuerte.de/de/orte/pp-vallebron/): Das Tal im Norden liegt zwischen scharfen Bergrücken. Terrassenfelder, Gavias und Quellen prägen die geschützte Landschaft.
+- [Saladar de Jandía](https://dalofuerte.de/de/orte/saladar-jandia/): Die Salzwiese am Strand von El Matorral ist ein international geschütztes Feuchtgebiet. Solche Flächen werden auf den Kanaren immer seltener.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Una playa urbana para descansar en Corralejo.
@@ -129,6 +141,18 @@
 - [Faro de Punta Jandía](https://dalofuerte.de/es/lugares/faro-jandia/): El faro del extremo sur se inauguró en 1864 y es uno de los más antiguos de Canarias.
 - [Cueva del Llano](https://dalofuerte.de/es/lugares/cueva-llano/): Este tubo de lava junto a Villaverde tiene un millón de años y 650 metros. Aquí vive un arácnido ciego único en el mundo.
 - [Casa Alta de Tindaya](https://dalofuerte.de/es/lugares/casa-alta-tindaya/): La casa señorial del pueblo de Tindaya explica la montaña sagrada de los aborígenes y sus cientos de grabados.
+- [Parque Natural de Corralejo](https://dalofuerte.de/es/lugares/pn-corralejo/): El gran campo de dunas del norte está protegido como parque natural. Aquí viven plantas y animales adaptados a la sal y la aridez.
+- [Parque Natural del Islote de Lobos](https://dalofuerte.de/es/lugares/pn-lobos/): El islote frente a Corralejo está protegido como parque natural. Sus hábitats se conservan en muy buen estado.
+- [Parque Natural de Jandía](https://dalofuerte.de/es/lugares/pn-jandia/): El sur de la isla está protegido como parque natural: un paisaje casi intacto con muchas especies raras.
+- [Parque Rural de Betancuria](https://dalofuerte.de/es/lugares/pr-betancuria/): En torno a Betancuria conviven los usos tradicionales y la naturaleza: barrancos, lomos, presas y riscos con plantas raras.
+- [Malpaís de La Arena](https://dalofuerte.de/es/lugares/mn-malpais-arena/): El volcán de La Arena y sus lavas, en el norte, forman un monumento natural que identifica el paisaje.
+- [Montaña de Tindaya](https://dalofuerte.de/es/lugares/mn-tindaya/): La montaña del norte se reconoce de lejos por su forma y su color. Conserva grabados aborígenes con forma de pie.
+- [Caldera de Gairía](https://dalofuerte.de/es/lugares/mn-gairia/): Este cono volcánico del centro de la isla es monumento natural. Procede de una erupción geológicamente reciente.
+- [Cuchillos de Vigán](https://dalofuerte.de/es/lugares/mn-vigan/): Estas crestas afiladas del sureste son refugio del guirre, el águila pescadora y el halcón de Berbería.
+- [Montaña Cardón](https://dalofuerte.de/es/lugares/mn-cardon/): Este macizo escarpado del sur se levanta sobre una llanura y está protegido como monumento natural.
+- [Monumento Natural de Ajuy](https://dalofuerte.de/es/lugares/mn-ajuy/): En la costa oeste, junto a Ajuy, afloran los materiales más antiguos de Canarias. El acantilado es monumento natural.
+- [Vallebrón](https://dalofuerte.de/es/lugares/pp-vallebron/): Este valle del norte se abre entre cuchillos. Las cadenas de cultivo, las gavias y las fuentes marcan el paisaje protegido.
+- [Saladar de Jandía](https://dalofuerte.de/es/lugares/saladar-jandia/): El saladar de la playa del Matorral es un humedal protegido a escala internacional. Este hábitat retrocede en toda Canarias.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): A town beach for a break in Corralejo.
@@ -169,3 +193,41 @@
 - [Punta Jandía lighthouse](https://dalofuerte.de/en/places/faro-jandia/): The lighthouse at the southern tip was first lit in 1864 and is one of the oldest in the Canaries.
 - [Cueva del Llano](https://dalofuerte.de/en/places/cueva-llano/): This lava tube near Villaverde is a million years old and 650 metres long. A blind arachnid found nowhere else lives here.
 - [Casa Alta, Tindaya](https://dalofuerte.de/en/places/casa-alta-tindaya/): The manor house in Tindaya village explains the first inhabitants’ sacred mountain and its hundreds of rock engravings.
+- [Corralejo Natural Park](https://dalofuerte.de/en/places/pn-corralejo/): The great dune field in the north is protected as a natural park. Plants and animals adapted to salt and drought live here.
+- [Lobos Islet Natural Park](https://dalofuerte.de/en/places/pn-lobos/): The islet off Corralejo is protected as a natural park. Its habitats are in very good condition.
+- [Jandía Natural Park](https://dalofuerte.de/en/places/pn-jandia/): The south of the island is protected as a natural park: an almost untouched landscape with many rare species.
+- [Betancuria Rural Park](https://dalofuerte.de/en/places/pr-betancuria/): Around Betancuria traditional farming and nature go together: ravines, ridges, reservoirs and crags with rare plants.
+- [Malpaís de La Arena](https://dalofuerte.de/en/places/mn-malpais-arena/): The La Arena volcano and its lava field in the north form a natural monument that defines the landscape.
+- [Tindaya Mountain](https://dalofuerte.de/en/places/mn-tindaya/): The mountain in the north stands out from afar by its shape and colour. It bears foot-shaped rock engravings.
+- [Caldera de Gairía](https://dalofuerte.de/en/places/mn-gairia/): This volcanic cone in the centre of the island is a natural monument. It comes from a geologically recent eruption.
+- [Cuchillos de Vigán](https://dalofuerte.de/en/places/mn-vigan/): These sharp ridges in the south-east shelter the Egyptian vulture, the osprey and the Barbary falcon.
+- [Montaña Cardón](https://dalofuerte.de/en/places/mn-cardon/): This rugged massif in the south rises from a flat plain and is protected as a natural monument.
+- [Ajuy Natural Monument](https://dalofuerte.de/en/places/mn-ajuy/): On the west coast at Ajuy the oldest rocks of the Canaries lie exposed. The cliffs are a natural monument.
+- [Vallebrón](https://dalofuerte.de/en/places/pp-vallebron/): This northern valley lies between sharp ridges. Terraced fields, gavias and springs shape the protected landscape.
+- [Saladar de Jandía](https://dalofuerte.de/en/places/saladar-jandia/): The salt marsh at El Matorral beach is an internationally protected wetland. This habitat is shrinking across the Canaries.
+
+## Tiere und Pflanzen auf Fuerteventura (de-DE)
+- [Atlashörnchen (Atlantoxerus getulus)](https://dalofuerte.de/de/natur/art-atlashoernchen/): Das Erdhörnchen stammt aus Nordwestafrika und lebt seit 1965 auf Fuerteventura. Amtlich gilt es als invasive Art.
+- [Kanarenschmätzer (Saxicola dacotiae)](https://dalofuerte.de/de/natur/art-kanarenschmaetzer/): Diesen kleinen Singvogel gibt es auf der ganzen Welt nur auf Fuerteventura. Er lebt in Barrancos und an steinigen Hängen.
+- [Kragentrappe (Chlamydotis undulata fuerteventurae)](https://dalofuerte.de/de/natur/art-kragentrappe/): Der große, sandfarbene Laufvogel ist das Tiersymbol Fuerteventuras. Die kanarische Unterart lebt nur auf den östlichen Kanaren.
+- [Schmutzgeier (Guirre) (Neophron percnopterus majorensis)](https://dalofuerte.de/de/natur/art-schmutzgeier/): Der Guirre ist der einzige Geier der Kanaren. Die kanarische Unterart gibt es nur hier, 2018 wurden 74 Paare gezählt.
+
+## Fauna y flora de Fuerteventura (es-ES)
+- [Ardilla moruna (Atlantoxerus getulus)](https://dalofuerte.de/es/naturaleza/art-atlashoernchen/): Esta ardilla terrestre procede del noroeste de África y vive en Fuerteventura desde 1965. Es especie invasora.
+- [Tarabilla canaria (Saxicola dacotiae)](https://dalofuerte.de/es/naturaleza/art-kanarenschmaetzer/): Este pequeño pájaro solo vive en Fuerteventura, en ningún otro lugar del mundo. Habita barrancos y laderas pedregosas.
+- [Hubara canaria (Chlamydotis undulata fuerteventurae)](https://dalofuerte.de/es/naturaleza/art-kragentrappe/): Esta gran ave esteparia de color arena es el símbolo animal de Fuerteventura. La subespecie canaria solo vive en las islas orientales.
+- [Guirre (alimoche canario) (Neophron percnopterus majorensis)](https://dalofuerte.de/es/naturaleza/art-schmutzgeier/): El guirre es el único buitre de Canarias. La subespecie canaria solo vive aquí. En 2018 se contaron 74 parejas.
+
+## Wildlife and plants of Fuerteventura (en-GB)
+- [Barbary ground squirrel (Atlantoxerus getulus)](https://dalofuerte.de/en/nature/art-atlashoernchen/): This ground squirrel comes from north-west Africa and has lived on Fuerteventura since 1965. It is an invasive species.
+- [Canary Islands stonechat (Saxicola dacotiae)](https://dalofuerte.de/en/nature/art-kanarenschmaetzer/): This small songbird lives on Fuerteventura and nowhere else in the world. It keeps to ravines and stony slopes.
+- [Canarian houbara bustard (Chlamydotis undulata fuerteventurae)](https://dalofuerte.de/en/nature/art-kragentrappe/): This large, sand-coloured ground bird is Fuerteventura’s animal symbol. The Canarian subspecies lives only on the eastern islands.
+- [Canarian Egyptian vulture (Neophron percnopterus majorensis)](https://dalofuerte.de/en/nature/art-schmutzgeier/): The guirre is the only vulture of the Canary Islands. The Canarian subspecies lives only here. In 2018 there were 74 pairs.
+
+## DaloFuerte
+- [Die Insel schützen](https://dalofuerte.de/de/insel-schuetzen/): Fuerteventura ist Biosphärenreservat. Hier siehst du, was geschützt ist, wer hier lebt und wie Gäste helfen.
+- [Über DaloFuerte](https://dalofuerte.de/de/ueber-dalofuerte/): DaloFuerte begleitet dich auf Fuerteventura: im Urlaub, im Alltag auf der Insel und beim Ankommen.
+- [Proteger la isla](https://dalofuerte.de/es/proteger-la-isla/): Fuerteventura es Reserva de la Biosfera. Aquí ves qué está protegido, quién vive aquí y cómo ayudan los visitantes.
+- [Sobre DaloFuerte](https://dalofuerte.de/es/sobre-dalofuerte/): DaloFuerte te acompaña en Fuerteventura: de vacaciones, en el día a día en la isla y al llegar para quedarte.
+- [Protect the island](https://dalofuerte.de/en/protect-the-island/): Fuerteventura is a Biosphere Reserve. See what is protected, who lives here and how visitors help.
+- [About DaloFuerte](https://dalofuerte.de/en/about/): DaloFuerte is your companion on Fuerteventura: on holiday, in everyday island life and when you move here.
