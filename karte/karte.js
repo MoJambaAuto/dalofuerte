@@ -72,29 +72,76 @@ function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
-  addMarkers(); zoomClass();
+  addMarkers(); zoomClass(); declutter();
   /* Aufruf von einer Ort-Seite (?o=<id>) öffnet gleich diesen Ort */
   const want=PLACES.find(p=>p.id===new URLSearchParams(location.search).get('o'));
   if(want) setTimeout(()=>select(want),350); else setTimeout(()=>overview(2800),350);
 });
 map.on('zoom',zoomClass);
+/* Namen neu setzen, wenn sich die Karte bewegt oder Höhendaten nachgeladen sind (gedrosselt) */
+let tidy=0; const later=()=>{ if(!tidy) tidy=setTimeout(()=>{tidy=0;declutter();},160); };
+map.on('move',later); map.on('data',later); map.on('idle',later);
 map.on('rotate',()=>{$('north').firstElementChild.style.transform='rotate('+(-map.getBearing())+'deg)';});
 map.on('moveend',e=>{ if(e.originalEvent) root.classList.add('moved'); declutter(); });
 function declutter(){ /* Namen, die sich überdecken würden, bleiben aus; der gewählte Ort gewinnt */
   const taken=[]; const list=[...marks.values()].sort((a,b)=>b.el.classList.contains('on')-a.el.classList.contains('on'));
   for(const {el} of list){ const l=el.querySelector('.mk-l'); el.classList.remove('hid'); if(el.classList.contains('off'))continue;
     const r=l.getBoundingClientRect(); const hit=taken.some(q=>r.left<q.right+6&&r.right>q.left-6&&r.top<q.bottom+4&&r.bottom>q.top-4);
-    if(hit) el.classList.add('hid'); else taken.push(r); } }
+    if(hit) el.classList.add('hid'); else taken.push(r); }
+  placeTowns(); }
+/* Ortsnamen stehen frei und dicht am Ort. Die beiden Standorte der App (Caleta de Fuste, Corralejo) fallen nie aus:
+   sie wählen zuerst und dürfen dafür zweizeilig werden oder etwas abrücken. Über Land dunkle Schrift, über Meer helle. */
+const towns=[];
+const NEAR=['r','e','f','b','t','l','g','h'];
+/* Landmaske aus den vier groben Höhenkacheln (Stufe 8): unabhängig von Zoom und Ladezustand des Geländes */
+let mask=null;
+Promise.all([[117,106],[117,107],[118,106],[118,107]].map(([x,y])=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok([i,x,y]);i.onerror=no;i.src='/karte/t/8/'+x+'/'+y+'.png';})))
+  .then(ts=>{const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d',{willReadFrequently:true});
+    for(const [i,x,y] of ts) g.drawImage(i,(x-117)*256,(y-106)*256); mask=g.getImageData(0,0,512,512).data; declutter(); }).catch(()=>{});
+function isLand(ll){ if(!mask) return false;
+  const x=Math.floor(((ll.lng+180)/360*256-117)*256), s=Math.sin(ll.lat*Math.PI/180), y=Math.floor(((0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*256-106)*256);
+  if(x<0||y<0||x>511||y>511) return false; const i=(y*512+x)*4; return mask[i]*256+mask[i+1]+mask[i+2]/256-32768>1; }
+function overLand(r){ try{ const c=map.getContainer().getBoundingClientRect();
+    return [0.2,0.5,0.8].some(v=>[0.03,0.25,0.5,0.75,0.97].some(f=>isLand(map.unproject([r.left-c.left+f*(r.right-r.left),r.top-c.top+v*(r.bottom-r.top)])))); }catch(e){ return false; } }
+function placeTowns(){
+  const hits=(r,q,g)=>r.left<q.right+g&&r.right>q.left-g&&r.top<q.bottom+g&&r.bottom>q.top-g;
+  const busy=[...document.querySelectorAll('.chips,.pill,#sheet')].map(e=>({r:e.getBoundingClientRect()})).filter(q=>q.r.width>0);
+  const labels=root.classList.contains('close');
+  for(const {el} of marks.values()){ el.classList.remove('cov'); if(el.classList.contains('off'))continue;
+    const sea=el.classList.contains('sea')&&!el.classList.contains('on');
+    busy.push({r:el.querySelector('.mk-d').getBoundingClientRect(),sea:sea?el:null});
+    if((labels||el.classList.contains('on'))&&!el.classList.contains('hid')) busy.push({r:el.querySelector('.mk-l').getBoundingClientRect(),sea:sea?el:null}); }
+  const named=[];
+  for(const t of towns){ const l=t.label; l.classList.remove('none');
+    if(t.el.offsetParent===null) continue;
+    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>innerWidth||a.top<0||a.top>innerHeight){l.classList.add('none');continue;}
+    const tries=[]; for(const far of t.key?[0,1,2]:[0,1]) for(const two of t.two?[0,1]:[0]) for(const s of t.sides) tries.push([s,two,far]);
+    let ok=false;
+    /* Die Standorte bekommen weitere Durchgänge: erst weicht ein Meer-Zeichen (es kommt beim Hineinzoomen wieder), dann ein anderer Ortsname */
+    for(const pass of t.key?[0,1,2]:[0]){
+      for(const [s,two,far] of tries){ l.className='town s-'+s+(two?' two':'')+(far?' far'+far:''); l.textContent=two?t.two:t.name; const r=l.getBoundingClientRect();
+        if(r.left<6||r.right>innerWidth-6||r.top<6||r.bottom>innerHeight-6) continue;
+        if(busy.some(q=>!q.gone&&hits(r,q.r,2)&&!(pass&&q.sea))) continue;
+        if(pass<2&&named.some(q=>hits(r,q.r,3))) continue;
+        for(const q of busy) if(q.sea&&!q.gone&&hits(r,q.r,3)){ q.sea.classList.add('cov'); for(const o of busy) if(o.sea===q.sea) o.gone=true; }
+        for(const q of named.filter(q=>hits(r,q.r,3))){ q.l.classList.add('none'); named.splice(named.indexOf(q),1); }
+        named.push({r,l});ok=true;l.classList.toggle('land',overLand(r));break; }
+      if(ok) break; }
+    if(!ok) l.classList.add('none'); } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
 /* Markierungen und Ortsnamen */
 const marks=new Map(); let current=null, filter=null;
 function addMarkers(){
   for(const [name,lat,lon,side,far] of TOWNS){
-    const el=document.createElement('div'); el.className='town'+(side==='in'?' in':'')+(far?' far':''); el.textContent=name;
-    const o={r:['left',[10,0]],l:['right',[-10,0]],b:['top',[0,8]],in:['bottom',[0,-6]]}[side];
-    new maplibregl.Marker({element:el,anchor:o[0],offset:o[1]}).setLngLat([lon,lat]).addTo(map);
+    const el=document.createElement('div'); el.className='town-a'+(far?' far':'');
+    const label=document.createElement('span'); label.className='town s-r'; label.textContent=name; el.append(label);
+    const key=name==='Caleta de Fuste'||name==='Corralejo', mid=name.indexOf(' ',name.length/2-2);
+    towns.push({el,label,name,key,two:mid>0?name.slice(0,mid)+'\n'+name.slice(mid+1):null,rank:name==='Puerto del Rosario'?0:key?1:far?3:2,
+      sides:[...new Set([{r:'r',l:'l',b:'b',in:'t'}[side],...NEAR])]});
+    new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([lon,lat]).addTo(map);
   }
+  towns.sort((a,b)=>a.rank-b.rank);
   for(const p of PLACES){
     const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':'')+(p.k==='shop'?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
     el.innerHTML='<button class="mk-b" type="button" aria-label="'+p.t.replace(/"/g,'')+', '+KINDS[p.k][1]+(p.b==='calm'?', '+S.calm:p.b==='danger'?', '+S.danger:'')+'"><span class="mk-d">'+svg(bathIcon(p))+'</span></button><span class="mk-l"></span>';
@@ -104,7 +151,7 @@ function addMarkers(){
   }
 }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist */
-function applyFilter(){ for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:p.k==='shop')); }
+function applyFilter(){ for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:p.k==='shop')); declutter(); }
 
 /* Ortskarte */
 const $=id=>document.getElementById(id);
