@@ -12,9 +12,10 @@ const RAY='<path d="M12 3.500l8.500 7.500-8.500 4.500L3.500 11z"/><path d="M12 1
 const SWIM='<circle cx="17.500" cy="6.500" r="2"/><path d="M4 13.500l5-3.500 4 3.500 4.500-1.500"/><path d="M3 18.500c2.200 0 2.200 1.500 4.500 1.500s2.300-1.500 4.500-1.500 2.200 1.500 4.500 1.500 2.300-1.500 4.500-1.500"/>';
 const NOSWIM=SWIM+'<path d="M4.500 3.500l15 17" stroke-width="2.400"/>';
 const bathIcon=p=>p.b==='calm'?SWIM:p.b==='danger'?NOSWIM:p.ray?RAY:KINDS[p.k][2];
-const TOWNS=[['Corralejo',28.752,-13.838,'r'],['El Cotillo',28.683,-14.012,'l'],['Puerto del Rosario',28.500,-13.858,'r'],['Caleta de Fuste',28.397,-13.855,'r'],
-  ['Gran Tarajal',28.200,-14.005,'r'],['Costa Calma',28.150,-14.210,'r'],['Morro Jable',28.050,-14.350,'b'],['Isla de Lobos',28.752,-13.818,'r',1],
-  ['Betancuria',28.425,-14.057,'in',1],['La Oliva',28.611,-13.927,'in',1],['Antigua',28.423,-14.012,'in',1],['Pájara',28.350,-14.107,'in',1],['Tuineje',28.324,-14.047,'in',1],['La Lajita',28.184,-14.151,'b',1]];
+/* Lage der Ortsnamen: Ortspunkte aus OpenStreetMap, Abruf 10.12.2026 */
+const TOWNS=[['Corralejo',28.740,-13.869,'r'],['El Cotillo',28.683,-14.012,'l'],['Puerto del Rosario',28.500,-13.858,'r'],['Caleta de Fuste',28.397,-13.855,'r'],
+  ['Gran Tarajal',28.213,-14.022,'r'],['Costa Calma',28.161,-14.230,'r'],['Morro Jable',28.050,-14.350,'b'],['Isla de Lobos',28.751,-13.823,'r',1],
+  ['Betancuria',28.425,-14.057,'in',1],['La Oliva',28.611,-13.927,'in',1],['Antigua',28.423,-14.012,'in',1],['Pájara',28.350,-14.107,'in',1],['Tuineje',28.324,-14.047,'in',1],['La Lajita',28.184,-14.151,'b',1],['Las Playitas',28.229,-13.984,'r',1]];
 const svg=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const root=document.body;
