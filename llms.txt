@@ -206,6 +206,11 @@
 - [Vallebrón](https://dalofuerte.de/en/places/pp-vallebron/): This northern valley lies between sharp ridges. Terraced fields, gavias and springs shape the protected landscape.
 - [Saladar de Jandía](https://dalofuerte.de/en/places/saladar-jandia/): The salt marsh at El Matorral beach is an internationally protected wetland. This habitat is shrinking across the Canaries.
 
+## Map of Fuerteventura
+- [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
+- [Mapa de Fuerteventura](https://dalofuerte.de/es/mapa/): Fuerteventura en un mapa en relieve: playas, miradores, naturaleza, cultura, mercados, fauna marina y supermercados. Toca un lugar y abre la ruta en Google Maps.
+- [Map of Fuerteventura](https://dalofuerte.de/en/map/): Fuerteventura as a relief map: beaches, viewpoints, nature, culture, markets, sea life and supermarkets. Tap a place and open the route in Google Maps.
+
 ## Tiere und Pflanzen auf Fuerteventura (de-DE)
 - [Atlashörnchen (Atlantoxerus getulus)](https://dalofuerte.de/de/natur/art-atlashoernchen/): Das Erdhörnchen stammt aus Nordwestafrika und lebt seit 1965 auf Fuerteventura. Amtlich gilt es als invasive Art.
 - [Kanarenschmätzer (Saxicola dacotiae)](https://dalofuerte.de/de/natur/art-kanarenschmaetzer/): Diesen kleinen Singvogel gibt es auf der ganzen Welt nur auf Fuerteventura. Er lebt in Barrancos und an steinigen Hängen.
