@@ -3,6 +3,7 @@
 > Practical, source-checked help for Fuerteventura in German, Spanish and English. Each guide names its official sources and the date it was last checked.
 
 ## de-DE
+- [Wer fliegt nach Fuerteventura?](https://dalofuerte.de/de/hilfe/fluege-nach-fuerteventura/): 41 Airlines fliegen den Flughafen Fuerteventura (FUE) an. Aus Deutschland sind es unter anderem Condor, Eurowings, TUIfly, Discover, Corendon, Marabu, Sundair, easyJet und Ryanair.
 - [Mit dem Bus vom Flughafen](https://dalofuerte.de/de/hilfe/flughafen-bus/): Nach Caleta de Fuste fährt die Linie 3. Nach Corralejo fährst du über Puerto del Rosario und steigst in Linie 6 um.
 - [Wind am Strand einschätzen](https://dalofuerte.de/de/hilfe/wind-strand/): Ruf die AEMET-Prognose für deinen Strand auf. Achte auf Windrichtung, Stärke und Seegang.
 - [Deinen Besuch auf Lobos planen](https://dalofuerte.de/de/hilfe/lobos/): Prüfe die Zugangsgenehmigung und die Fährfahrt getrennt.
@@ -19,6 +20,7 @@
 - [Welcher Ort passt zu mir?](https://dalofuerte.de/de/hilfe/welcher-ort/): Wähl den Ort nach dem, was du vorhast: Corralejo im Norden liegt an den Dünen und nah an Lobos, Caleta de Fuste in der Mitte nah am Flughafen, Jandía im Süden nah an Cofete.
 
 ## es-ES
+- [¿Quién vuela a Fuerteventura?](https://dalofuerte.de/es/ayuda/vuelos-a-fuerteventura/): 41 aerolíneas operan en el aeropuerto de Fuerteventura (FUE). Desde la Península vuelan, entre otras, Iberia, Vueling y Ryanair, y a las islas vecinas Binter y Canaryfly.
 - [Autobús desde el aeropuerto](https://dalofuerte.de/es/ayuda/autobus-aeropuerto/): La línea 3 va a Caleta de Fuste. Para Corralejo, cambia a la línea 6 en Puerto del Rosario.
 - [Consulta el viento en la playa](https://dalofuerte.de/es/ayuda/viento-playa/): Abre la previsión de AEMET para tu playa. Revisa la dirección, la fuerza del viento y el oleaje.
 - [Prepara tu visita a Lobos](https://dalofuerte.de/es/ayuda/lobos/): Consulta por separado el permiso de acceso y el trayecto en barco.
@@ -35,6 +37,7 @@
 - [¿Qué zona me conviene?](https://dalofuerte.de/es/ayuda/donde-alojarse/): Elige según lo que quieras hacer: Corralejo, en el norte, está junto a las dunas y cerca de Lobos; Caleta de Fuste, en el centro, cerca del aeropuerto; Jandía, en el sur, cerca de Cofete.
 
 ## en-GB
+- [Who flies to Fuerteventura?](https://dalofuerte.de/en/help/flights-to-fuerteventura/): 41 airlines serve Fuerteventura Airport (FUE). From the UK and Ireland they include easyJet, Jet2, Ryanair, TUI, British Airways and Aer Lingus.
 - [Bus from the airport](https://dalofuerte.de/en/help/airport-bus/): Route 3 goes to Caleta de Fuste. For Corralejo, change to route 6 in Puerto del Rosario.
 - [Check the wind at the beach](https://dalofuerte.de/en/help/beach-wind/): Open the AEMET forecast for your beach and check wind direction, wind strength and sea conditions.
 - [Plan your visit to Lobos](https://dalofuerte.de/en/help/lobos/): Check the access permit and ferry trip separately.
