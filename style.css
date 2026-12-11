@@ -209,7 +209,30 @@ main .fact-sec{background:var(--aqua)}
 /* Dalo sitzt neben der Ratgeber-Überschrift und schaut zu ihr hin */
 .guide-head{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.6rem,3vw,2rem);max-width:58rem;margin:0 auto}
 .guide-head h2{margin:0;min-width:0}
-.guide-dalo{display:block;flex:none;width:clamp(13rem,24vw,17.5rem);height:auto;margin-bottom:-.3rem;filter:drop-shadow(0 10px 8px rgba(6,40,61,.28))}
+.guide-dalo{display:block;position:relative;flex:none;width:clamp(13rem,24vw,17.5rem);margin-bottom:-.3rem;filter:drop-shadow(0 10px 8px rgba(6,40,61,.28));transform-origin:58% 100%}
+.guide-dalo img{display:block;width:100%;height:auto}
+/* Dalo lebt: leises Atmen und ab und zu ein Lidschlag, nur per CSS */
+.guide-dalo::after{content:"";position:absolute;left:15.278%;top:10.072%;width:8.333%;height:13.429%;background:url(/fotos/dalo-lid.webp) 0 0/100% 100% no-repeat;opacity:0;clip-path:inset(0 0 100% 0)}
+@media (prefers-reduced-motion:no-preference){
+ .guide-dalo{animation:dalo-atem 3.8s ease-in-out infinite alternate}
+ .guide-dalo::after{animation:dalo-lid 9s linear infinite}
+}
+@keyframes dalo-atem{from{transform:scale(1,1)}to{transform:scale(1.008,1.02)}}
+@keyframes dalo-lid{
+ 0%,30%{opacity:0;clip-path:inset(0 0 100% 0)}
+ 30.1%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 31%,32.2%{opacity:1;clip-path:inset(0)}
+ 33.4%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 33.5%,74%{opacity:0;clip-path:inset(0 0 100% 0)}
+ 74.1%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 75%,76%{opacity:1;clip-path:inset(0)}
+ 77.1%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 77.2%,78.4%{opacity:0;clip-path:inset(0 0 100% 0)}
+ 78.5%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 79.4%,80.4%{opacity:1;clip-path:inset(0)}
+ 81.5%{opacity:1;clip-path:inset(0 0 100% 0)}
+ 81.6%,100%{opacity:0;clip-path:inset(0 0 100% 0)}
+}
 @media (max-width:43.99rem){
  .guide-head{flex-direction:column-reverse;align-items:center;gap:.1rem}
  .guide-dalo{width:clamp(9.5rem,46vw,11.5rem);margin-bottom:0}
