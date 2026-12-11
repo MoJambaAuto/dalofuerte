@@ -119,14 +119,13 @@ dialog h2{font-size:2rem;color:var(--teal)}
 .dlg-nut svg{overflow:visible}
 
 /* ---------- Seitenende: Barraquito, dann Abend am Meer */
-.page-end{display:flex;justify-content:center;padding:1.5rem 0 0;background:var(--sand)}
-.endmark{width:2.9rem;height:auto}
 .sunset{display:block;width:100%;height:clamp(13rem,24vw,17rem);background:var(--sand)}
-.foot{background:var(--sea);color:var(--white);text-align:center;padding:1.2rem 1.25rem 2.8rem}
-.foot a{color:var(--white)}
+@media (max-width:22.5rem){.sunset{height:11rem}}
+.foot{background:var(--sand);color:var(--ink);text-align:center;padding:.9rem 1.25rem 2.4rem}
+.foot a{color:var(--teal)}
 .langs{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;margin-bottom:1rem}
 .langs a{font-size:1.15rem;padding:.3em .2em}
-.langs a[aria-current]{text-decoration:none;border-bottom:3px solid #ffc277}
+.langs a[aria-current]{text-decoration:none;color:var(--ink);border-bottom:3px solid var(--rust)}
 .legal{margin:0 0 .6rem}
 .foot .small{margin:0}
 
