@@ -24,8 +24,12 @@ a:hover{color:var(--ink)}
 .btn-light:hover{color:var(--teal);box-shadow:0 8px 0 #b9d6c8}
 .small{font-size:1rem}
 
+/* ---------- Menü: eine Zeile über dem Startbild, dieselben vier Einträge wie auf allen Unterseiten */
+.site-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.6rem;padding:0 1rem;font-size:1.1875rem;border-bottom:1px solid #d9cfb4}
+.site-menu a{display:inline-flex;align-items:center;min-height:3.4375rem;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent}
+.site-menu a:hover{border-color:var(--teal)}
 /* ---------- Hero */
-.hero{position:relative;min-height:max(100svh,820px);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:clamp(3.5rem,9vh,7rem) 1.25rem 0;background:linear-gradient(#ffd8b0 0%,#ffe9cf 38%,#faf6ea 70%)}
+.hero{position:relative;min-height:max(calc(100svh - 9.5rem),820px);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:clamp(3.5rem,9vh,7rem) 1.25rem 0;background:linear-gradient(#ffd8b0 0%,#ffe9cf 38%,#faf6ea 70%)}
 .sky{position:absolute;inset:0}
 .sun{position:absolute;top:12%;right:12%;width:clamp(110px,16vw,210px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ffd08a,var(--sun));box-shadow:0 0 0 22px rgba(255,190,120,.25),0 0 0 48px rgba(255,190,120,.13);animation:pulse 6s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 30px rgba(255,190,120,.3),0 0 0 64px rgba(255,190,120,.1)}}
@@ -141,17 +145,27 @@ dialog h2{font-size:2rem;color:var(--teal)}
 
 @media (min-width:1000px){.secret-pos{transform:translate(320px,-30px)}}
 @media (max-width:700px){
- .hero{padding-top:3rem}
+ .site-menu{gap:0 .875rem;font-size:1.0625rem}
+ .hero{min-height:0;padding:1.75rem 1.25rem 424px}
+ .island{height:476px}
  .sun{top:3%;right:-8%;width:120px}
  .dalo{left:2px;bottom:28px;width:140px}
  .bubble{left:12px;bottom:158px;font-size:1.1rem;max-width:80vw}
  .nut-card{padding:1.3rem 1.2rem 1.5rem}
  .nut-pic{width:104px;height:121px}
 }
+@media (max-width:21.25rem){.site-menu{gap:0 .75rem;font-size:1rem}}
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
  html{scroll-behavior:auto}
 }
-.guide-list{list-style:none;padding:0;margin:1.5rem auto 0;max-width:36rem;display:grid;gap:.75rem;text-align:left}
-.guide-list a{display:block;padding:1rem 1.25rem;border-radius:18px;background:#fff;color:inherit;font-weight:700;text-decoration:none;border:1px solid rgba(0,0,0,.08)}
-.guide-list a:hover,.guide-list a:focus-visible{text-decoration:underline}
+/* ---------- Ratgeber: direkt nach dem Startbild, in Gruppen, mit Linien statt Kästen */
+main .guide-sec{padding-top:clamp(1.6rem,4vw,3.5rem)}
+.guide-groups{display:grid;gap:2.2rem 3rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));max-width:70rem;margin:1.8rem auto 0;text-align:left}
+.guide-group h3{font-size:1.05rem;letter-spacing:.05em;text-transform:uppercase;color:var(--rust);margin:0}
+.guide-list{list-style:none;padding:0;margin:0}
+.guide-list li{border-bottom:1px solid #d9cfb4}
+.guide-list li:last-child{border-bottom:0}
+.guide-list a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.5rem 0;color:var(--ink);text-decoration:none}
+.guide-list a::after{content:"";flex:none;width:.6rem;height:.6rem;margin-right:.3rem;border-top:3px solid var(--teal);border-right:3px solid var(--teal);transform:rotate(45deg)}
+.guide-list a:hover,.guide-list a:focus-visible{color:var(--teal)}
