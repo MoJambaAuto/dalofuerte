@@ -63,6 +63,7 @@ const style={version:8,sources:{
  sky:{'sky-color':'#a9cfd0','horizon-color':'#e7efe4','fog-color':'#9fc4c6','sky-horizon-blend':0.700,'horizon-fog-blend':0.800,'fog-ground-blend':0.550,'atmosphere-blend':0}};
 
 const ISLAND=[[-14.510,28.045],[-13.810,28.770]];
+const T0=()=>$('map').getBoundingClientRect().top;
 const pad=()=>innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
 const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
   maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,dragRotate:true,pitchWithRotate:true,fadeDuration:200});
@@ -114,13 +115,13 @@ function placeTowns(){
   const named=[];
   for(const t of towns){ const l=t.label; l.classList.remove('none');
     if(t.el.offsetParent===null) continue;
-    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>innerWidth||a.top<0||a.top>innerHeight){l.classList.add('none');continue;}
+    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>innerWidth||a.top<T0()||a.top>innerHeight){l.classList.add('none');continue;}
     const tries=[]; for(const far of t.key?[0,1,2]:[0,1]) for(const two of t.two?[0,1]:[0]) for(const s of t.sides) tries.push([s,two,far]);
     let ok=false;
     /* Die Standorte bekommen weitere Durchgänge: erst weicht ein Meer-Zeichen (es kommt beim Hineinzoomen wieder), dann ein anderer Ortsname */
     for(const pass of t.key?[0,1,2]:[0]){
       for(const [s,two,far] of tries){ l.className='town s-'+s+(two?' two':'')+(far?' far'+far:''); l.textContent=two?t.two:t.name; const r=l.getBoundingClientRect();
-        if(r.left<6||r.right>innerWidth-6||r.top<6||r.bottom>innerHeight-6) continue;
+        if(r.left<6||r.right>innerWidth-6||r.top<T0()+6||r.bottom>innerHeight-6) continue;
         if(busy.some(q=>!q.gone&&hits(r,q.r,2)&&!(pass&&q.sea))) continue;
         if(pass<2&&named.some(q=>hits(r,q.r,3))) continue;
         for(const q of busy) if(q.sea&&!q.gone&&hits(r,q.r,3)){ q.sea.classList.add('cov'); for(const o of busy) if(o.sea===q.sea) o.gone=true; }
@@ -132,7 +133,7 @@ function placeTowns(){
   const c0=map.getContainer().getBoundingClientRect(), set=[];
   for(const w of life){ let free=null, fr=null;
     for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
-      if(rs.some(r=>r.left<4||r.right>innerWidth-4||r.top<4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
+      if(rs.some(r=>r.left<4||r.right>innerWidth-4||r.top<T0()+4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
     w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
