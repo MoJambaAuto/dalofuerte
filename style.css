@@ -4,14 +4,13 @@
 @font-face{font-family:"AHN";src:url(/fonts/ahn-latin-ext-500.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"AHN";src:url(/fonts/ahn-latin-ext-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"AHN";src:url(/fonts/ahn-latin-ext-800.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Fraunces";src:url(/fonts/fraunces-latin-soft-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Fraunces";src:url(/fonts/fraunces-latin-soft-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Bricolage";src:url(/fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 /* Das Licht der Insel: Kalk, Düne, Vulkanerde, Lava, Atlantik, Abendglut. Die alten Namen bleiben, damit alle Seiten mitziehen. */
-:root{--ink:#0b3b46;--teal:#0a5c6a;--sand:#fffaf0;--card:#f6e3bd;--mint:#eaf3ee;--apricot:#ffe9c0;--sun:#f2805a;--rust:#8f3416;--white:#ffffff;--line:#efd9ae;--lava:#2a2422;--sea:#2c3566;--serif:"Fraunces",Georgia,"Times New Roman",serif}
+:root{--ink:#06283d;--teal:#00606a;--sand:#ffffff;--card:#e6f7f8;--mint:#e6f7f8;--apricot:#fff3c4;--sun:#ffd23f;--aqua:#18c8cc;--rust:#00606a;--white:#ffffff;--line:#bfe6ea;--lava:#2a2422;--sea:#2c3566;--serif:"Bricolage",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"AHN",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:500;font-size:clamp(1.1875rem,1.1rem + .4vw,1.3rem);line-height:1.6;color:var(--ink);background:var(--sand);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100;line-height:1.1;margin:0 0 .5em;font-weight:600;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0 0 .5em;font-weight:800;letter-spacing:-.025em}
 h2{font-size:clamp(2rem,1.5rem + 2.2vw,3.2rem)}
 h3{font-size:1.45rem}
 p{margin:0 0 1em}
@@ -32,15 +31,15 @@ a:hover{color:var(--ink)}
 .site-menu a{display:inline-flex;align-items:center;min-height:3.4375rem;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent}
 .site-menu a:hover{border-color:var(--teal)}
 /* ---------- Startbild: Mos Sonnenaufgang, Schrift unten auf dem dunklen Meer */
-.hero{position:relative;min-height:min(78svh,46rem);display:flex;align-items:flex-end;overflow:hidden;background:#1b1a3a}
-.hero-pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,40,0) 38%,rgba(14,12,34,.62) 100%)}
+.hero{position:relative;min-height:min(78svh,46rem);display:flex;align-items:flex-end;overflow:hidden;background:#06283d}
+.hero-pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 88%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,61,0) 34%,rgba(6,40,61,.66) 100%)}
 .hero-text{position:relative;z-index:2;width:100%;max-width:70rem;margin:0 auto;padding:6rem clamp(1.25rem,4vw,3rem) clamp(4.2rem,9vw,6rem);color:#fff}
-.kicker{display:inline-block;background:var(--sand);color:var(--rust);font-weight:800;padding:.35em 1em;border-radius:999px;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 1rem}
+.kicker{display:inline-block;background:var(--aqua);color:var(--ink);font-weight:800;padding:.35em 1em;border-radius:999px;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 1rem}
 .brand{font-size:clamp(2.9rem,1rem + 10vw,7.5rem);font-weight:700;margin:0 0 .12em;color:#fff;line-height:.98;text-shadow:0 2px 16px rgba(10,10,30,.5)}
 .brand span{color:#fff}
-.lead{font-family:var(--serif);font-style:italic;font-variation-settings:"SOFT" 100;font-weight:500;font-size:clamp(1.45rem,1.2rem + 1.2vw,2.1rem);line-height:1.3;max-width:24em;margin:0 0 1.3em;text-shadow:0 1px 10px rgba(10,10,30,.6)}
-.hero .btn{background:var(--sand);color:var(--ink)}
+.lead{font-family:var(--serif);font-weight:600;font-size:clamp(1.45rem,1.2rem + 1.2vw,2.1rem);line-height:1.3;max-width:24em;margin:0 0 1.3em;text-shadow:0 1px 10px rgba(10,10,30,.6)}
+.hero .btn{background:var(--sun);color:var(--ink)}
 /* ---------- Blatt: der Inhalt ragt mit runder Kante ins Startbild */
 .sheet{position:relative;z-index:3;background:var(--sand);border-radius:1.75rem 1.75rem 0 0;margin-top:-1.9rem}
 .sprig{position:absolute;right:0;top:0;width:clamp(4.4rem,9vw,8.5rem);height:auto;border-top-right-radius:1.75rem;pointer-events:none}
@@ -96,13 +95,13 @@ main section{padding:clamp(3.5rem,8vw,6.5rem) 1.25rem;text-align:center}
 .name-sec h2{color:var(--white)}
 .names{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));max-width:60rem;margin:2rem auto 0}
 .name-item{background:rgba(255,250,240,.08);border:1.5px solid rgba(246,227,189,.5);border-radius:22px;padding:1.6rem}
-.word{display:block;font-family:var(--serif);font-style:italic;font-variation-settings:"SOFT" 100;font-size:clamp(2.6rem,2rem + 2vw,3.6rem);font-weight:600;color:#ffd27a;line-height:1;margin-bottom:.4em}
+.word{display:block;font-family:var(--serif);font-size:clamp(2.6rem,2rem + 2vw,3.6rem);font-weight:600;color:var(--sun);line-height:1;margin-bottom:.4em}
 .name-item p{margin:0;font-size:1.2rem}
 
 /* ---------- Fakt */
-.fact{max-width:44rem;margin:0 auto;background:var(--white);border:1.5px solid var(--line);border-left:5px solid #ecc98a;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);text-align:left}
+.fact{max-width:44rem;margin:0 auto;background:var(--white);border:1.5px solid var(--line);border-left:5px solid var(--aqua);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);text-align:left}
 .fact h2{font-size:clamp(1.8rem,1.4rem + 1.6vw,2.6rem);color:var(--rust)}
-.note{font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.25rem;color:var(--rust);margin:0}
+.note{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--rust);margin:0}
 
 /* ---------- Bald */
 main .soon-sec{background:var(--sand);padding-bottom:1rem}
@@ -131,7 +130,7 @@ dialog h2{font-size:2rem;color:var(--teal)}
 
 /* ---------- Rechtstexte */
 .legal-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.2rem clamp(1.25rem,4vw,3rem);background:var(--sand);border-bottom:1.5px solid var(--line)}
-.brand-small{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-size:1.8rem;font-weight:700;color:var(--ink);text-decoration:none}
+.brand-small{font-family:var(--serif);font-size:1.8rem;font-weight:700;color:var(--ink);text-decoration:none}
 .brand-small span{color:var(--rust)}
 .back{font-size:1.05rem}
 .prose{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
@@ -155,15 +154,14 @@ dialog h2{font-size:2rem;color:var(--teal)}
  html{scroll-behavior:auto}
 }
 /* ---------- Ratgeber: direkt nach dem Startbild, jede Gruppe als Karte unter einem eigenen Inselfoto */
-main .guide-sec{padding-top:clamp(5.9rem,7vw,6.2rem)}
-@media (min-width:48rem){main .guide-sec{padding-top:4.2rem}}
+main .guide-sec{padding-top:clamp(3rem,6vw,4.2rem)}
 .guide-sec h2{display:grid;gap:.12em}
 .guide-name{color:var(--ink)}
-.guide-t2{font-style:italic;font-weight:600;color:var(--rust)}
+.guide-t2{color:#007f8a}
 .guide-groups{display:grid;gap:1rem;max-width:58rem;margin:1.8rem auto 0;text-align:left}
 @media (min-width:44rem){.guide-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}}
-.guide-group{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;align-content:start;column-gap:.9rem;background:var(--white);border:1.5px solid var(--line);border-radius:22px;padding:1rem 1.1rem .3rem}
-.guide-pic{position:relative;margin:0;width:4.4rem;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--card);border:3px solid var(--sand);box-shadow:0 0 0 1.5px #ecc98a}
+.guide-group{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;align-content:start;column-gap:.9rem;background:var(--white);box-shadow:0 14px 34px -18px rgba(0,96,106,.55),0 0 0 1px var(--line);border-radius:22px;padding:1rem 1.1rem .3rem}
+.guide-pic{position:relative;margin:0;width:4.4rem;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--card);border:3px solid var(--sand);box-shadow:0 0 0 3px var(--aqua)}
 .guide-pic img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
 .guide-pic figcaption{display:none}
 .guide-group h3{font-size:1.5rem;margin:0}
@@ -176,6 +174,31 @@ main .guide-sec{padding-top:clamp(5.9rem,7vw,6.2rem)}
 .guide-more-h{font-family:var(--serif);font-size:1.75rem;font-weight:600;color:var(--ink);margin:2.6rem 0 1rem}
 .guide-more{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;max-width:58rem;padding:0;margin:0 auto;text-align:left}
 @media (min-width:44rem){.guide-more{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.guide-more a{display:flex;align-items:flex-end;min-height:6.5rem;height:100%;padding:.9rem 1rem;border-radius:20px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:600;font-size:1.1875rem;line-height:1.15;text-decoration:none;hyphens:auto}
+.guide-more a{display:flex;align-items:flex-end;min-height:6.5rem;height:100%;padding:.9rem 1rem;border-radius:20px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);font-family:var(--serif);font-weight:600;font-size:1.1875rem;line-height:1.15;text-decoration:none;hyphens:auto}
 .guide-more a:hover,.guide-more a:focus-visible{border-color:var(--ink)}
 .guide-credit{font-size:1rem;margin:1.6rem 0 0;color:#2b333d}
+
+/* Atlantik: kräftige Kacheln und ein sonniger Grund für Dalos Geheimnisse */
+.guide-more a{border:0;box-shadow:0 6px 18px rgba(6,40,61,.12)}
+.guide-more li:nth-child(4n+1) a{background:var(--ink);color:#fff}
+.guide-more li:nth-child(4n+2) a{background:var(--aqua);color:var(--ink)}
+.guide-more li:nth-child(4n+3) a{background:var(--sun);color:var(--ink)}
+.guide-more li:nth-child(4n) a{background:var(--teal);color:#fff}
+.guide-more a:hover,.guide-more a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+main .nuts-sec{background:var(--apricot)}
+.nut-card{border:0;box-shadow:0 6px 18px rgba(6,40,61,.10)}
+/* Atlantik, kräftiger: Meer als Fläche, Sonne als Akzent */
+.site-menu{background:var(--ink)}
+.site-menu a{color:#fff}
+.site-menu a:hover,.site-menu a:focus-visible{border-color:var(--sun);color:#fff}
+.sheet{background:var(--aqua)}
+main .guide-sec{background:var(--aqua);border-radius:1.75rem 1.75rem 0 0}
+.guide-t2{color:var(--ink);justify-self:center;background:linear-gradient(transparent 62%,var(--sun) 62%);padding:0 .18em}
+.guide-group{box-shadow:0 16px 30px -18px rgba(6,40,61,.6)}
+.guide-pic{box-shadow:0 0 0 3px var(--sun)}
+.guide-more li:nth-child(4n+2) a{background:#fff;color:var(--ink)}
+.guide-credit{color:var(--ink)}
+main .fact-sec{background:var(--aqua)}
+.fact{border:0;border-left:8px solid var(--sun);box-shadow:0 16px 30px -18px rgba(6,40,61,.6)}
+.fact h2{color:var(--ink)}
+.soon-sec .btn-light{background:var(--sun);color:var(--ink);box-shadow:0 10px 24px -12px rgba(6,40,61,.6)}
