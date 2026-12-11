@@ -216,3 +216,10 @@ main .fact-sec{background:var(--aqua)}
  .guide-head .guide-t1,.guide-head .guide-t2{white-space:nowrap}
  .guide-dalo{width:4.8rem}
 }
+/* Was die App bringt: drei offene Fotokarten statt des Aufdecken-Spiels */
+.app-cards{list-style:none;margin:2rem auto 0;padding:0;display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));max-width:70rem;text-align:left}
+.app-card{background:var(--white);border-radius:22px;overflow:hidden;box-shadow:0 6px 18px rgba(6,40,61,.10)}
+.app-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.app-card div{padding:1.1rem 1.3rem 1.4rem}
+.app-card h3{margin:0 0 .4rem;font-size:1.45rem}
+.app-card p{margin:0}

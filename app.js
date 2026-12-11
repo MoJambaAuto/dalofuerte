@@ -6,7 +6,7 @@
   var dalo = document.getElementById('dalo');
   var bubble = document.getElementById('bubble');
   var said = 0;
-  dalo.addEventListener('click', function () {
+  if (dalo) dalo.addEventListener('click', function () {
     said = (said + 1) % cfg.say.length;
     bubble.textContent = cfg.say[said];
     dalo.classList.remove('hop');
