@@ -69,7 +69,18 @@ const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptio
   maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,dragRotate:true,pitchWithRotate:true,fadeDuration:200});
 map.touchZoomRotate.enable(); map.keyboard.enable();
 const pose=()=>innerWidth<760?{pitch:38,bearing:36}:{pitch:48,bearing:-8};
-function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(),bearing:P.bearing}); if(!c)return; if(innerWidth<760){c.center=[-14.020,28.385];c.zoom+=0.560;}else c.zoom+=0.350; map.easeTo({...c,...P,duration:calm?0:ms,easing:t=>1-Math.pow(1-t,3)}); root.classList.remove('moved');}
+/* Handy: so nah wie möglich, aber kein Ort liegt beim ersten Blick außerhalb oder unter einem Knopf. Einmal je Fenstergröße gemessen. */
+const FIT={};
+function fit(c,P){const key=innerWidth+'x'+innerHeight; if(FIT[key]) return FIT[key];
+  const phone=innerWidth<760, keep={center:map.getCenter(),zoom:map.getZoom(),pitch:map.getPitch(),bearing:map.getBearing()}, m=$('map').getBoundingClientRect();
+  const ctl=[...document.querySelectorAll('.bar .pill,.chip,#north')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
+  const mids=phone?[[-14.020,28.385],[-14.060,28.360],[-14.100,28.335],[-14.140,28.310]]:[[c.center.lng,c.center.lat]];
+  const hid=()=>PLACES.filter(p=>{const q=map.project([p.lon,p.lat]), x=q.x+m.left, y=q.y+m.top;
+    return !(x>m.left+14&&x<m.right-14&&y>m.top+14&&y<m.bottom-14&&!ctl.some(r=>x>r.left-12&&x<r.right+12&&y>r.top-12&&y<r.bottom+12));}).length;
+  let best=null, least=1e9;
+  seek: for(let z=phone?0.560:0.350;z>-0.650;z-=0.080) for(const mid of mids){ map.jumpTo({center:mid,zoom:c.zoom+z,...P}); const n=hid(); if(n<least){least=n;best={center:mid,zoom:c.zoom+z};} if(!n)break seek; }
+  map.jumpTo(keep); return FIT[key]=best; }
+function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(),bearing:P.bearing}); if(!c)return; Object.assign(c,fit(c,P)); map.easeTo({...c,...P,duration:calm?0:ms,easing:t=>1-Math.pow(1-t,3)}); root.classList.remove('moved');}
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
@@ -106,6 +117,7 @@ function overLand(r){ try{ const c=map.getContainer().getBoundingClientRect();
     return [0.2,0.5,0.8].some(v=>[0.03,0.25,0.5,0.75,0.97].some(f=>isLand(map.unproject([r.left-c.left+f*(r.right-r.left),r.top-c.top+v*(r.bottom-r.top)])))); }catch(e){ return false; } }
 function placeTowns(){
   const hits=(r,q,g)=>r.left<q.right+g&&r.right>q.left-g&&r.top<q.bottom+g&&r.bottom>q.top-g;
+  const knobs=[...document.querySelectorAll('.chip,#north,.bar .pill')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
   const busy=[...document.querySelectorAll('.chips,.pill,#sheet')].map(e=>({r:e.getBoundingClientRect()})).filter(q=>q.r.width>0);
   const labels=root.classList.contains('close');
   for(const {el} of marks.values()){ el.classList.remove('cov'); if(el.classList.contains('off'))continue;
@@ -121,7 +133,7 @@ function placeTowns(){
     /* Die Standorte bekommen weitere Durchgänge: erst weicht ein Meer-Zeichen (es kommt beim Hineinzoomen wieder), dann ein anderer Ortsname */
     for(const pass of t.key?[0,1,2]:[0]){
       for(const [s,two,far] of tries){ l.className='town s-'+s+(two?' two':'')+(far?' far'+far:''); l.textContent=two?t.two:t.name; const r=l.getBoundingClientRect();
-        if(r.left<6||r.right>innerWidth-6||r.top<T0()+6||r.bottom>innerHeight-6) continue;
+        if(r.left<6||r.right>innerWidth-6||r.top<T0()+6||r.bottom>innerHeight-6||knobs.some(q=>hits(r,q,3))) continue;
         if(busy.some(q=>!q.gone&&hits(r,q.r,2)&&!(pass&&q.sea))) continue;
         if(pass<2&&named.some(q=>hits(r,q.r,3))) continue;
         for(const q of busy) if(q.sea&&!q.gone&&hits(r,q.r,3)){ q.sea.classList.add('cov'); for(const o of busy) if(o.sea===q.sea) o.gone=true; }
