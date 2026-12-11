@@ -206,3 +206,13 @@ main .fact-sec{background:var(--aqua)}
 .legal-head .brand-small,.legal-head .brand-small span,.legal-head .back{color:#fff}
 .legal-head .back{display:inline-flex;align-items:center;min-height:48px}
 .legal-head a:focus-visible{outline-color:var(--sun)}
+/* Dalo sitzt neben der Ratgeber-Überschrift und schaut zu ihr hin */
+.guide-head{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.6rem,3vw,2rem);max-width:58rem;margin:0 auto}
+.guide-head h2{margin:0;min-width:0}
+.guide-dalo{display:block;flex:none;width:clamp(5.5rem,22vw,11rem);height:auto;margin-bottom:-.2rem;filter:drop-shadow(0 10px 8px rgba(6,40,61,.28))}
+@media (max-width:43.99rem){
+ .guide-head{gap:.4rem}
+ .guide-head h2{font-size:clamp(1.4rem,calc((100vw - 7.9rem)/9.7),2rem)}
+ .guide-head .guide-t1,.guide-head .guide-t2{white-space:nowrap}
+ .guide-dalo{width:4.8rem}
+}
