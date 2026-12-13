@@ -54,17 +54,17 @@
 - [Which area suits me?](https://dalofuerte.de/en/help/where-to-stay/): Choose by what you want to do: Corralejo in the north is next to the dunes and close to Lobos, Caleta de Fuste in the middle is near the airport, Jandía in the south is close to Cofete.
 
 ## Orte und Sehenswürdigkeiten auf Fuerteventura (de-DE)
-- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Ein Stadtstrand für eine Pause in Corralejo.
+- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo. Das Tourismusamt der Insel beschreibt das Wasser als ruhig wie in einem Schwimmbecken.
 - [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Am Meer siehst du, wie der Wind die Dünen formt.
-- [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Diese Bucht gehört zur Küste von El Cotillo.
-- [La Guirra](https://dalofuerte.de/de/orte/guirra/): Eine Strandidee für deinen Tag in Caleta de Fuste.
+- [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht bei El Cotillo mit fast immer schwachem Wellengang. Das Tourismusamt der Insel erwähnt Rettungsschwimmer.
+- [La Guirra](https://dalofuerte.de/de/orte/guirra/): Ruhiger Strand in Caleta de Fuste. Das Tourismusamt der Insel nennt das Baden hier ungefährlich und erwähnt Rettungsschwimmer.
 - [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Am Strand von Caleta beginnt ein Spaziergang am Wasser.
-- [Costa Calma](https://dalofuerte.de/de/orte/costa-calma/): Hier findest du einen langen Strand im Süden.
+- [Costa Calma](https://dalofuerte.de/de/orte/costa-calma/): Langer Strand im Süden mit ruhigem Wasser und Rettungsschwimmern. Im Südteil wird bei Wind gesurft.
 - [Sotavento](https://dalofuerte.de/de/orte/sotavento/): Form und Farben der Lagune verändern sich mit der Gezeitenlage.
-- [Butihondo](https://dalofuerte.de/de/orte/butihondo/): Eine weitere Strandidee für einen Ausflug nach Jandía.
-- [Solana del Matorral](https://dalofuerte.de/de/orte/matorral/): Vom Strandweg aus ist der Leuchtturm von Morro Jable zu sehen.
-- [Cofete](https://dalofuerte.de/de/orte/cofete/): Ein weiter Strand für den Blick aufs Meer. Beachte Hinweise und Flaggen vor Ort.
-- [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Der Stadtstrand fällt durch seinen dunklen Sand auf.
+- [Butihondo](https://dalofuerte.de/de/orte/butihondo/): Strand in Jandía. Das Tourismusamt der Insel beschreibt ihn mit ruhigem, türkisfarbenem Wasser.
+- [Solana del Matorral](https://dalofuerte.de/de/orte/matorral/): Vom Strandweg aus siehst du den Leuchtturm von Morro Jable. Das Wasser gilt als ruhig, die Quelle nennt Rettungsschwimmer.
+- [Cofete](https://dalofuerte.de/de/orte/cofete/): Weiter, wilder Strand zum Schauen, nicht zum Baden: starke Wellen und keine Aufsicht. Das Tourismusamt stuft ihn als gefährlich ein.
+- [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Stadtstrand mit dunklem Sand und Promenade. Das Tourismusamt führt ihn mit ruhigem Wasser und als Strand für Kinder.
 - [Ajuy](https://dalofuerte.de/de/orte/ajuy/): Beim Fischerdorf liegt ein Strand aus dunklem Vulkansand.
 - [Mercadillo de La Oliva](https://dalofuerte.de/de/orte/la-oliva/): Hier findest du lokale Handarbeiten und Essbares. Zeiten vor Abfahrt prüfen.
 - [Mercado de Morro Jable](https://dalofuerte.de/de/orte/morro-jable/): An diesem Markt am Hafen findest du Produkte aus der Gegend.
@@ -104,19 +104,28 @@
 - [Naturdenkmal Ajuy](https://dalofuerte.de/de/orte/mn-ajuy/): An der Westküste bei Ajuy liegt das älteste Gestein der Kanaren offen. Die Steilküste ist ein Naturdenkmal.
 - [Vallebrón](https://dalofuerte.de/de/orte/pp-vallebron/): Das Tal im Norden liegt zwischen scharfen Bergrücken. Terrassenfelder, Gavias und Quellen prägen die geschützte Landschaft.
 - [Saladar de Jandía](https://dalofuerte.de/de/orte/saladar-jandia/): Die Salzwiese am Strand von El Matorral ist ein international geschütztes Feuchtgebiet. Solche Flächen werden auf den Kanaren immer seltener.
+- [La Pared (Viejo Rey)](https://dalofuerte.de/de/orte/la-pared/): Der Surfstrand im Südwesten. Starker Wind und Wellen, keine Aufsicht: Das Tourismusamt stuft ihn als gefährlich ein.
+- [Playa del Mal Nombre](https://dalofuerte.de/de/orte/mal-nombre/): Ruhige Bucht mit weißem Sand zwischen Morro Jable und Costa Calma. Klippen halten den Wind ab. Keine Aufsicht.
+- [Risco del Paso](https://dalofuerte.de/de/orte/risco-del-paso/): Weiter weißer Strand im Süden der Playa de Sotavento. Bei wenig Wind ruhiges Wasser, bei viel Wind Revier der Kiter und Windsurfer.
+- [Playa de Matas Blancas](https://dalofuerte.de/de/orte/matas-blancas/): Einsamer Strand kurz vor Costa Calma, größtenteils aus Kieseln. Bei Windsurfern beliebt, Zufahrt über eine Piste.
+- [Playas de Barlovento](https://dalofuerte.de/de/orte/barlovento/): Wilde Strände an der Westseite von Jandía, rund sechs Kilometer lang. Wind und Wellen sind stark, es gibt keine Aufsicht.
+- [La Concha, Isla de Lobos](https://dalofuerte.de/de/orte/concha-lobos/): Der Sandstrand der Insel Lobos, zehn Minuten zu Fuß vom Anleger. Die Bucht schützt das Wasser, es ist meist ruhig. Keine Aufsicht.
+- [Playa Esmeralda](https://dalofuerte.de/de/orte/playa-esmeralda/): Kleiner Strand bei Costa Calma mit sanften Wellen. Das Tourismusamt führt ihn als Strand für Kinder. Zufahrt über eine Erdpiste.
+- [Playa de Tebeto](https://dalofuerte.de/de/orte/tebeto/): Abgelegene Bucht aus Sand und Fels bei Tindaya. Starke Wellen und gefährliche Strömungen, keine Aufsicht, keine Ausstattung.
+- [Playa de La Lajita](https://dalofuerte.de/de/orte/lajita-playa/): Ruhiger Strand vor dem Fischerdorf La Lajita, mit dunklem Sand und Steinen. Wenig Betrieb, keine Aufsicht.
 
 ## Lugares de interés en Fuerteventura (es-ES)
-- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Una playa urbana para descansar en Corralejo.
+- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo. El Patronato de Turismo describe sus aguas tan tranquilas como una piscina.
 - [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Junto al mar se ve cómo el viento moldea las dunas.
-- [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Esta cala forma parte de la costa de El Cotillo.
-- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Una idea de playa para tu día en Caleta de Fuste.
+- [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de El Cotillo con oleaje casi siempre bajo. El Patronato de Turismo menciona socorristas.
+- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Playa tranquila en Caleta de Fuste. El Patronato de Turismo habla de baño sin peligro y menciona socorristas.
 - [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): La playa de Caleta es un punto de partida para pasear junto al agua.
-- [Costa Calma](https://dalofuerte.de/es/lugares/costa-calma/): Aquí tienes una playa extensa en el sur.
+- [Costa Calma](https://dalofuerte.de/es/lugares/costa-calma/): Playa larga del sur, de aguas tranquilas y con socorristas. En la parte sur se practica surf cuando sopla el viento.
 - [Sotavento](https://dalofuerte.de/es/lugares/sotavento/): La forma y los colores de la laguna cambian con la marea.
-- [Butihondo](https://dalofuerte.de/es/lugares/butihondo/): Otra idea de playa para una excursión a Jandía.
-- [Solana del Matorral](https://dalofuerte.de/es/lugares/matorral/): Desde el paseo de la playa se ve el faro de Morro Jable.
-- [Cofete](https://dalofuerte.de/es/lugares/cofete/): Una playa abierta para mirar el mar. Respeta los avisos y las banderas.
-- [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): La playa urbana destaca por la arena oscura.
+- [Butihondo](https://dalofuerte.de/es/lugares/butihondo/): Playa de Jandía. El Patronato de Turismo la describe con aguas tranquilas de color turquesa.
+- [Solana del Matorral](https://dalofuerte.de/es/lugares/matorral/): Desde el paseo se ve el faro de Morro Jable. Las aguas son tranquilas y la fuente menciona socorristas.
+- [Cofete](https://dalofuerte.de/es/lugares/cofete/): Playa amplia y salvaje para contemplar, no para bañarse: oleaje fuerte y sin vigilancia. El Patronato de Turismo la clasifica como peligrosa.
+- [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): Playa urbana de arena oscura con paseo marítimo. El Patronato de Turismo la describe con aguas tranquilas y como playa para niños.
 - [Ajuy](https://dalofuerte.de/es/lugares/ajuy/): Junto al pueblo pesquero hay una playa de arena volcánica oscura.
 - [Mercadillo de La Oliva](https://dalofuerte.de/es/lugares/la-oliva/): Aquí hay artesanía y alimentos locales. Comprueba el horario antes de salir.
 - [Mercado de Morro Jable](https://dalofuerte.de/es/lugares/morro-jable/): En este mercado junto al puerto hay productos de la zona.
@@ -156,19 +165,28 @@
 - [Monumento Natural de Ajuy](https://dalofuerte.de/es/lugares/mn-ajuy/): En la costa oeste, junto a Ajuy, afloran los materiales más antiguos de Canarias. El acantilado es monumento natural.
 - [Vallebrón](https://dalofuerte.de/es/lugares/pp-vallebron/): Este valle del norte se abre entre cuchillos. Las cadenas de cultivo, las gavias y las fuentes marcan el paisaje protegido.
 - [Saladar de Jandía](https://dalofuerte.de/es/lugares/saladar-jandia/): El saladar de la playa del Matorral es un humedal protegido a escala internacional. Este hábitat retrocede en toda Canarias.
+- [La Pared (Viejo Rey)](https://dalofuerte.de/es/lugares/la-pared/): La playa del surf en el suroeste. Viento y oleaje fuertes, sin vigilancia: el Patronato de Turismo la clasifica como peligrosa.
+- [Playa del Mal Nombre](https://dalofuerte.de/es/lugares/mal-nombre/): Cala tranquila de arena blanca entre Morro Jable y Costa Calma. Los acantilados la protegen del viento. Sin vigilancia.
+- [Risco del Paso](https://dalofuerte.de/es/lugares/risco-del-paso/): Amplia playa blanca al sur de la Playa de Sotavento. Con poco viento, aguas tranquilas; con mucho, zona de kitesurf y windsurf.
+- [Playa de Matas Blancas](https://dalofuerte.de/es/lugares/matas-blancas/): Playa solitaria poco antes de Costa Calma, en su mayor parte de callaos. Apreciada por los windsurfistas; se llega por una pista.
+- [Playas de Barlovento de Jandía](https://dalofuerte.de/es/lugares/barlovento/): Playas salvajes en la costa oeste de Jandía, a lo largo de unos seis kilómetros. Viento y oleaje fuertes, sin vigilancia.
+- [La Concha de Lobos](https://dalofuerte.de/es/lugares/concha-lobos/): La playa de arena del islote de Lobos, a diez minutos a pie del embarcadero. La bahía la protege y el mar suele estar en calma. Sin vigilancia.
+- [Playa Esmeralda](https://dalofuerte.de/es/lugares/playa-esmeralda/): Pequeña playa junto a Costa Calma, de oleaje suave. El Patronato de Turismo la clasifica como playa para niños. Acceso por pista de tierra.
+- [Playa de Tebeto](https://dalofuerte.de/es/lugares/tebeto/): Cala apartada de arena y roca cerca de Tindaya. Olas fuertes y corrientes peligrosas, sin vigilancia ni servicios.
+- [Playa de La Lajita](https://dalofuerte.de/es/lugares/lajita-playa/): Playa tranquila frente al pueblo pesquero de La Lajita, de arena oscura y piedras. Poca gente, sin vigilancia.
 
 ## Places to see on Fuerteventura (en-GB)
-- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): A town beach for a break in Corralejo.
+- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo. The island’s tourist board describes the water as calm as a swimming pool.
 - [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): By the sea you can see how the wind shapes the dunes.
-- [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): This bay is on the coast at El Cotillo.
-- [La Guirra](https://dalofuerte.de/en/places/guirra/): A beach to consider for your day in Caleta de Fuste.
+- [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): Bay at El Cotillo where the swell is almost always low. The island’s tourist board mentions lifeguards.
+- [La Guirra](https://dalofuerte.de/en/places/guirra/): Calm beach in Caleta de Fuste. The island’s tourist board calls bathing here safe and mentions lifeguards.
 - [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): Caleta’s beach is a starting point for a walk by the water.
-- [Costa Calma](https://dalofuerte.de/en/places/costa-calma/): Here you’ll find a long beach in the south.
+- [Costa Calma](https://dalofuerte.de/en/places/costa-calma/): Long beach in the south with calm water and lifeguards. The southern part is used for surfing when the wind blows.
 - [Sotavento](https://dalofuerte.de/en/places/sotavento/): The lagoon changes shape and colour with the tide.
-- [Butihondo](https://dalofuerte.de/en/places/butihondo/): Another beach to consider on a trip to Jandía.
-- [Solana del Matorral](https://dalofuerte.de/en/places/matorral/): You can see the Morro Jable lighthouse from the beachfront path.
-- [Cofete](https://dalofuerte.de/en/places/cofete/): An open beach for looking out to sea. Follow local notices and flags.
-- [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): The town beach stands out for its dark sand.
+- [Butihondo](https://dalofuerte.de/en/places/butihondo/): Beach in Jandía. The island’s tourist board describes it with calm, turquoise water.
+- [Solana del Matorral](https://dalofuerte.de/en/places/matorral/): From the beachfront path you can see the Morro Jable lighthouse. The water is calm and the source mentions lifeguards.
+- [Cofete](https://dalofuerte.de/en/places/cofete/): A wide, wild beach for looking, not for swimming: strong waves and no lifeguards. The tourist board rates it as dangerous.
+- [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): Town beach with dark sand and a promenade. The tourist board lists it with calm water and as a beach for children.
 - [Ajuy](https://dalofuerte.de/en/places/ajuy/): The fishing village sits beside a dark volcanic-sand beach.
 - [Mercadillo de La Oliva](https://dalofuerte.de/en/places/la-oliva/): Look for local crafts and food. Check opening times before leaving.
 - [Mercado de Morro Jable](https://dalofuerte.de/en/places/morro-jable/): This harbour market offers products from the area.
@@ -208,6 +226,15 @@
 - [Ajuy Natural Monument](https://dalofuerte.de/en/places/mn-ajuy/): On the west coast at Ajuy the oldest rocks of the Canaries lie exposed. The cliffs are a natural monument.
 - [Vallebrón](https://dalofuerte.de/en/places/pp-vallebron/): This northern valley lies between sharp ridges. Terraced fields, gavias and springs shape the protected landscape.
 - [Saladar de Jandía](https://dalofuerte.de/en/places/saladar-jandia/): The salt marsh at El Matorral beach is an internationally protected wetland. This habitat is shrinking across the Canaries.
+- [La Pared (Viejo Rey)](https://dalofuerte.de/en/places/la-pared/): The surf beach of the south-west. Strong wind and waves, no lifeguards: the tourist board rates it as dangerous.
+- [Playa del Mal Nombre](https://dalofuerte.de/en/places/mal-nombre/): Calm cove with white sand between Morro Jable and Costa Calma. Cliffs keep the wind off. No lifeguards.
+- [Risco del Paso](https://dalofuerte.de/en/places/risco-del-paso/): Wide white beach at the southern end of Playa de Sotavento. Calm water in light wind, kite and windsurf territory when it blows.
+- [Playa de Matas Blancas](https://dalofuerte.de/en/places/matas-blancas/): Lonely beach just before Costa Calma, mostly pebbles. Popular with windsurfers and reached by a dirt track.
+- [Barlovento beaches](https://dalofuerte.de/en/places/barlovento/): Wild beaches on the west side of Jandía, about six kilometres long. Strong wind and waves, no lifeguards.
+- [La Concha, Lobos Island](https://dalofuerte.de/en/places/concha-lobos/): The sandy beach of Lobos island, ten minutes on foot from the jetty. The bay shelters the water, which is usually calm. No lifeguards.
+- [Playa Esmeralda](https://dalofuerte.de/en/places/playa-esmeralda/): Small beach near Costa Calma with gentle waves. The tourist board lists it as a beach for children. Access by dirt track.
+- [Playa de Tebeto](https://dalofuerte.de/en/places/tebeto/): Remote cove of sand and rock near Tindaya. Strong waves and dangerous currents, no lifeguards and no facilities.
+- [La Lajita beach](https://dalofuerte.de/en/places/lajita-playa/): Quiet beach in front of the fishing village of La Lajita, with dark sand and stones. Few people, no lifeguards.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
