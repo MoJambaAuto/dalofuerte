@@ -63,10 +63,12 @@ const style={version:8,sources:{
  sky:{'sky-color':'#a9cfd0','horizon-color':'#e7efe4','fog-color':'#9fc4c6','sky-horizon-blend':0.700,'horizon-fog-blend':0.800,'fog-ground-blend':0.550,'atmosphere-blend':0}};
 
 const ISLAND=[[-14.510,28.045],[-13.810,28.770]];
+/* Bildpunkt → Länge/Breite auf Meereshöhe, ohne das Gelände aus dem Grafikspeicher zu lesen (für Land oder Meer unter einem Namen genau genug) */
+const flat=(x,y)=>map.transform.screenPointToLocation(new maplibregl.Point(x,y));
 const T0=()=>$('map').getBoundingClientRect().top;
 const pad=()=>innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
 const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
-  maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,dragRotate:true,pitchWithRotate:true,fadeDuration:200});
+  maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,dragRotate:true,pitchWithRotate:true,fadeDuration:200,pixelRatio:Math.min(window.devicePixelRatio||1,2)});
 map.touchZoomRotate.enable(); map.keyboard.enable();
 const pose=()=>innerWidth<760?{pitch:38,bearing:36}:{pitch:48,bearing:-8};
 /* Handy: so nah wie möglich, aber kein Ort liegt beim ersten Blick außerhalb oder unter einem Knopf. Einmal je Fenstergröße gemessen. */
@@ -114,7 +116,7 @@ function isLand(ll){ if(!mask) return false;
   const x=Math.floor(((ll.lng+180)/360*256-117)*256), s=Math.sin(ll.lat*Math.PI/180), y=Math.floor(((0.5-Math.log((1+s)/(1-s))/(4*Math.PI))*256-106)*256);
   if(x<0||y<0||x>511||y>511) return false; const i=(y*512+x)*4; return mask[i]*256+mask[i+1]+mask[i+2]/256-32768>1; }
 function overLand(r){ try{ const c=map.getContainer().getBoundingClientRect();
-    return [0.2,0.5,0.8].some(v=>[0.03,0.25,0.5,0.75,0.97].some(f=>isLand(map.unproject([r.left-c.left+f*(r.right-r.left),r.top-c.top+v*(r.bottom-r.top)])))); }catch(e){ return false; } }
+    return [0.2,0.5,0.8].some(v=>[0.03,0.25,0.5,0.75,0.97].some(f=>isLand(flat(r.left-c.left+f*(r.right-r.left),r.top-c.top+v*(r.bottom-r.top))))); }catch(e){ return false; } }
 function placeTowns(){
   const hits=(r,q,g)=>r.left<q.right+g&&r.right>q.left-g&&r.top<q.bottom+g&&r.bottom>q.top-g;
   const knobs=[...document.querySelectorAll('.chip,#north,.bar .pill')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
@@ -151,6 +153,10 @@ function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900
 
 /* Markierungen und Ortsnamen */
 const marks=new Map(); let current=null, filter=null;
+/* Die Bibliothek prüft sonst für jede Marke zehnmal je Sekunde, ob ein Berg sie verdeckt, und liest dafür jedes Mal das Bild
+   aus dem Grafikspeicher zurück. Das bremst Laden und Ziehen am stärksten (gemessen 13.12.2026). Die Insel ist flach genug:
+   Marken bleiben immer sichtbar. */
+maplibregl.Marker.prototype._updateOpacity=function(){};
 function addMarkers(){
   for(const [name,lat,lon,side,far] of TOWNS){
     const el=document.createElement('div'); el.className='town-a'+(far?' far':'');
