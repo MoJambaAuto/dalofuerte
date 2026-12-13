@@ -152,6 +152,8 @@ main .guide-sec{padding-top:clamp(3rem,6vw,4.2rem)}
 .guide-more li:nth-child(4n+3) a{background:var(--sun);color:var(--ink)}
 .guide-more li:nth-child(4n) a{background:var(--teal);color:#fff}
 .guide-more a:hover,.guide-more a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+/* Schrift mittig in der Kachel; langes Wort bricht nur an der gesetzten Stelle */
+.guide-more a{align-items:center;justify-content:center;text-align:center;hyphens:manual;overflow-wrap:break-word}
 main .nuts-sec{background:var(--apricot)}
 /* Atlantik, kräftiger: Meer als Fläche, Sonne als Akzent */
 .site-menu{background:var(--ink)}
