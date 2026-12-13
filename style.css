@@ -212,3 +212,17 @@ main .fact-sec{background:var(--aqua)}
 .app-card div{padding:1.1rem 1.3rem 1.4rem}
 .app-card h3{margin:0 0 .4rem;font-size:1.45rem}
 .app-card p{margin:0}
+
+/* Kopf wie auf den Unterseiten: Wortmarke und Sprachen oben, darunter die vier Bereiche */
+.site-top{background:var(--ink)}
+.site-top-row,.site-top .site-menu{max-width:70rem;margin:0 auto;padding-inline:clamp(1.25rem,4vw,3rem)}
+.site-top-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.4rem}
+.site-word{display:inline-flex;align-items:center;min-height:48px;font:800 1.8rem var(--serif);letter-spacing:-.03em;color:#fff;text-decoration:none}
+.site-langs{display:flex;gap:.25rem}
+.site-langs a{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;color:#fff;font-weight:700}
+.site-langs a[aria-current]{font-weight:800;text-decoration-thickness:3px;text-underline-offset:.25em}
+.site-langs a:not([aria-current]){text-decoration:none}
+.site-langs a:focus-visible,.site-word:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.site-top .site-menu{justify-content:flex-start;gap:0 1.4rem;background:none}
+@media (max-width:30rem){.site-top .site-menu{gap:0 .875rem}}
+@media (max-width:22rem){.site-top-row,.site-top .site-menu{padding-inline:1rem}.site-langs{gap:0}.site-word{font-size:1.6rem}.site-top .site-menu a{min-height:2.75rem}}

@@ -18,7 +18,7 @@
       var hour = Math.acos((Math.sin(-0.833 * RAD) - Math.sin(LAT * RAD) * Math.sin(decl)) / (Math.cos(LAT * RAD) * Math.cos(decl))) / RAD;
       return new Date((noon + (rising ? -hour : hour) / 360 - 2440587.5) * 864e5);
     };
-    var clockFormat = new Intl.DateTimeFormat(cfg.lang, { hour: '2-digit', minute: '2-digit', timeZone: 'Atlantic/Canary' });
+    var clockFormat = new Intl.DateTimeFormat(cfg.lang, { hour: 'numeric', minute: '2-digit', timeZone: 'Atlantic/Canary' });
     var show = function () {
       var t = new Date();
       var sunrise = sunEvent(t, true), sunset = sunEvent(t, false);
