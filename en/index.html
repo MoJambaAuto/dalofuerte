@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/ahn-latin-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=be2d11720d">
+<link rel="stylesheet" href="/style.css?v=83ad79e077">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d94a378fcb0b40409fb606723fd3e3ff"}'></script>
 </head>
 <body>
@@ -36,10 +36,12 @@
 <header class="hero">
  <picture><img class="hero-pic" src="/fotos/ort-am-strand.jpg" srcset="/fotos/ort-am-strand-640.jpg 640w, /fotos/ort-am-strand.jpg 1200w, /fotos/ort-am-strand-1600.jpg 1500w" sizes="100vw" width="1200" height="480" alt="" fetchpriority="high"></picture>
  <div class="hero-text">
-  <p class="kicker">Coming soon to Fuerteventura</p>
   <h1 class="brand">Dalo<span>Fuerte</span></h1>
   <p class="lead">Dalo knows the island. Soon he’ll share it all with you.</p>
-  <a class="btn" href="#ratgeber">Go to the guides <span aria-hidden="true">↓</span></a>
+  <div class="hero-foot">
+   <a class="btn" href="#ratgeber">Go to the guides <span aria-hidden="true">↓</span></a>
+   <p class="hero-now"><span class="kicker">Coming soon to Fuerteventura</span><span id="island-now" hidden></span></p>
+  </div>
  </div>
 </header>
 <main id="main" class="sheet">
@@ -118,8 +120,8 @@
  <p class="legal">More apps by Mo: <a href="https://schmetterlingsfutter.de/" target="_blank" rel="noopener">🦋 Schmetterlingsfutter – the app for couples</a></p>
  <p class="small">© 2026 DaloFuerte · Stefan Wilhelm Münch, Alfter</p>
 </footer>
-<script id="cfg" type="application/json">{"say": ["Psst! I’ve hidden something.", "Look around, I’ve hidden something!", "Please don’t feed real squirrels. I live on your tips.", "There’s something on the hill by the sea, right at the bottom. Can you find it?"], "counter": "{n} of {m} found", "allOpen": "All three found! One is still missing, though: it’s on the hill by the evening sea, at the very bottom of the page.", "shareText": "DaloFuerte – Dalo, the island squirrel for Fuerteventura, is coming soon:", "copied": "Link copied", "url": "https://dalofuerte.de/en/"}</script>
-<script src="/app.js?v=d1cd5d0e60" defer></script>
+<script id="cfg" type="application/json">{"now": ["It’s {time} on the island, sunset is at {sun}.", "It’s {time} on the island, sunrise is at {sun}."], "lang": "en", "shareText": "DaloFuerte – Dalo, the island squirrel for Fuerteventura, is coming soon:", "copied": "Link copied", "url": "https://dalofuerte.de/en/"}</script>
+<script src="/app.js?v=a7080dffab" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "DaloFuerte", "url": "https://dalofuerte.de/en/", "inLanguage": "en", "description": "Practical help for Fuerteventura: taxi fares, buses, pharmacies on duty, beach flags, weather by month and places worth seeing. Each guide names its sources. The app with Dalo, the island squirrel, is coming."}</script>
 </body>
 </html>

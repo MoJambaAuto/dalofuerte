@@ -2,39 +2,36 @@
   'use strict';
   var cfg = JSON.parse(document.getElementById('cfg').textContent);
 
-  // Dalo spricht
-  var dalo = document.getElementById('dalo');
-  var bubble = document.getElementById('bubble');
-  var said = 0;
-  if (dalo) dalo.addEventListener('click', function () {
-    said = (said + 1) % cfg.say.length;
-    bubble.textContent = cfg.say[said];
-    dalo.classList.remove('hop');
-    void dalo.offsetWidth;
-    dalo.classList.add('hop');
-  });
-
-  // Nüsse knacken
-  var cards = document.querySelectorAll('.nut-card');
-  var counter = document.getElementById('counter');
-  var opened = 0;
-  document.documentElement.classList.add('js');
-  cards.forEach(function (card) {
-    var btn = card.querySelector('.nut');
-    btn.addEventListener('click', function () {
-      if (card.classList.contains('open')) return;
-      card.classList.add('open');
-      btn.setAttribute('aria-expanded', 'true');
-      card.querySelector('.reveal').hidden = false;
-      opened += 1;
-      if (opened >= cards.length) {
-        counter.textContent = cfg.allOpen;
-        counter.classList.add('done');
-      } else {
-        counter.textContent = cfg.counter.replace('{n}', opened).replace('{m}', cards.length);
-      }
-    });
-  });
+  // Inselzeit und der nächste Sonnenauf- oder -untergang über Puerto del Rosario (NOAA-Näherung, auf etwa eine Minute genau).
+  var now = document.getElementById('island-now');
+  if (now) {
+    var LAT = 28.5, LON = -13.86, RAD = Math.PI / 180;
+    var sunEvent = function (date, rising) {
+      var day = Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
+      var n = Math.round((day - Date.UTC(2000, 0, 1, 12)) / 864e5);
+      var transit = n - LON / 360;
+      var anomaly = (357.5291 + 0.98560028 * transit) % 360;
+      var center = 1.9148 * Math.sin(anomaly * RAD) + 0.02 * Math.sin(2 * anomaly * RAD) + 0.0003 * Math.sin(3 * anomaly * RAD);
+      var ecliptic = (anomaly + center + 282.9372) % 360;
+      var noon = 2451545 + transit + 0.0053 * Math.sin(anomaly * RAD) - 0.0069 * Math.sin(2 * ecliptic * RAD);
+      var decl = Math.asin(Math.sin(ecliptic * RAD) * Math.sin(23.4397 * RAD));
+      var hour = Math.acos((Math.sin(-0.833 * RAD) - Math.sin(LAT * RAD) * Math.sin(decl)) / (Math.cos(LAT * RAD) * Math.cos(decl))) / RAD;
+      return new Date((noon + (rising ? -hour : hour) / 360 - 2440587.5) * 864e5);
+    };
+    var clockFormat = new Intl.DateTimeFormat(cfg.lang, { hour: '2-digit', minute: '2-digit', timeZone: 'Atlantic/Canary' });
+    var show = function () {
+      var t = new Date();
+      var sunrise = sunEvent(t, true), sunset = sunEvent(t, false);
+      // Tagsüber zählt der Untergang, sonst der nächste Aufgang (vor Mitternacht der von morgen).
+      var day = t >= sunrise && t < sunset;
+      var sun = day ? sunset : t < sunrise ? sunrise : sunEvent(new Date(t.getTime() + 864e5), true);
+      var text = cfg.now[day ? 0 : 1];
+      now.textContent = text.replace('{time}', clockFormat.format(t)).replace('{sun}', clockFormat.format(sun));
+      now.hidden = false;
+    };
+    show();
+    setInterval(show, 30000);
+  }
 
   // Geheimnuss oben auf dem Berg
   var secret = document.getElementById('secret');
