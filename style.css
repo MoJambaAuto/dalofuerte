@@ -173,20 +173,31 @@ main .fact-sec{background:var(--aqua)}
 .legal-head .back{display:inline-flex;align-items:center;min-height:48px}
 .legal-head a:focus-visible{outline-color:var(--sun)}
 
-/* Die Inselkarte: große Kachel oben, am Handy zusätzlich eine gelbe Leiste unter dem Menü. */
-.map-sec{padding-bottom:0}
-.map-sec + .nuts-sec{padding-top:1rem}
-.mapcard{position:relative;display:block;max-width:42rem;margin:0 auto;border-radius:24px;overflow:hidden;background:var(--ink);color:#fff;text-decoration:none;text-align:left;box-shadow:0 18px 34px -20px rgba(6,40,61,.75)}
-.mapcard img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.mapcard strong{position:absolute;left:1.1rem;top:.9rem;font:800 clamp(1.7rem,1.2rem + 2.4vw,2.6rem)/1.05 var(--serif);letter-spacing:-.025em;color:#fff;text-shadow:0 2px 14px rgba(6,40,61,.9)}
-.mapcard .go{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem;padding:.4rem 1.1rem;background:var(--sun);color:var(--ink);font-weight:800;font-size:1.1875rem}
-.mapcard .go svg{flex:none}
-.mapcard:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
-.mapfab{display:none}
-@media (max-width:35.99rem){
- .mapfab{display:flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;background:var(--sun);color:var(--ink);font-weight:800;font-size:1.125rem;text-decoration:none}
- .mapfab svg{width:20px;height:20px}
- .site-menu a[data-k="map"]{display:none}
+/* Die Inselkarte ist das Bild im Kopf der Startseite und öffnet beim Antippen die Karte.
+   Schmal: Bild oben, Schrift darunter. Breit: Schrift links auf Meeresfarbe, Insel rechts, nichts liegt übereinander. */
+@media (max-width:35.99rem){.site-menu a[data-k="map"]{display:none}}
+.hero-map{display:block;min-height:0;background:var(--ink)}
+.hero-map::after{display:none}
+.hero-link{display:block;position:relative;color:var(--ink)}
+.hero-map picture{display:block;position:relative;height:auto}
+.hero-map .hero-pic{position:static;display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%}
+.hero-open{position:absolute;right:.75rem;bottom:.75rem;display:inline-flex;align-items:center;gap:.45rem;min-height:3rem;padding:0 1rem;border-radius:.5rem;background:var(--sun);color:var(--ink);font-weight:800;font-size:1.0625rem;box-shadow:0 8px 18px -8px rgba(6,40,61,.8)}
+.hero-open svg{width:20px;height:20px;flex:none}
+.hero-link:focus-visible{outline:3px solid var(--sun);outline-offset:-4px}
+.hero-map .hero-text{padding:1.6rem 1.25rem 3.6rem;background:var(--ink)}
+.hero-map .brand,.hero-map .lead{text-shadow:none}
+@media (min-width:36rem){.hero-map .hero-pic{aspect-ratio:1200/630}.hero-map .hero-text{padding-inline:clamp(1.25rem,4vw,3rem)}}
+@media (min-width:64rem){
+ .hero-map{position:relative;display:flex;align-items:center;min-height:min(78svh,46rem);background:#0d3542}
+ .hero-link{position:absolute;inset:0}
+ .hero-map picture{position:absolute;inset:0 0 0 auto;width:min(58%,50% + 6rem);height:100%}
+ .hero-map .hero-pic{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:100% 50%}
+ .hero-open{right:clamp(1.25rem,4vw,3rem);bottom:5rem}
+ .hero-map .hero-text{pointer-events:none;background:none;padding:3rem clamp(1.25rem,4vw,3rem) 5rem}
+ .hero-map .hero-text > *{max-width:min(38%,30rem)}
+ .hero-map .brand{font-size:clamp(3.4rem,6vw,5rem)}
+ .hero-map .lead{font-size:clamp(1.35rem,1rem + .8vw,1.7rem)}
+ .hero-map .hero-foot{flex-direction:column;align-items:flex-start}
 }
 /* Dalo sitzt neben der Ratgeber-Überschrift und schaut zu ihr hin */
 .guide-head{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.6rem,3vw,2rem);max-width:58rem;margin:0 auto}
