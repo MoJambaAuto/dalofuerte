@@ -55,7 +55,7 @@
 
 ## Orte und Sehenswürdigkeiten auf Fuerteventura (de-DE)
 - [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo. Das Tourismusamt der Insel beschreibt das Wasser als ruhig wie in einem Schwimmbecken.
-- [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Am Meer siehst du, wie der Wind die Dünen formt.
+- [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Neun Kilometer heller Sandstrand vor den größten Dünen der Kanaren: Die Grandes Playas liegen im Naturpark Corralejo im Nordosten der Insel.
 - [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht bei El Cotillo mit fast immer schwachem Wellengang. Das Tourismusamt der Insel erwähnt Rettungsschwimmer.
 - [La Guirra](https://dalofuerte.de/de/orte/guirra/): Ruhiger Strand in Caleta de Fuste. Das Tourismusamt der Insel nennt das Baden hier ungefährlich und erwähnt Rettungsschwimmer.
 - [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Am Strand von Caleta beginnt ein Spaziergang am Wasser.
@@ -65,7 +65,7 @@
 - [Solana del Matorral](https://dalofuerte.de/de/orte/matorral/): Vom Strandweg aus siehst du den Leuchtturm von Morro Jable. Das Wasser gilt als ruhig, die Quelle nennt Rettungsschwimmer.
 - [Cofete](https://dalofuerte.de/de/orte/cofete/): Weiter, wilder Strand zum Schauen, nicht zum Baden: starke Wellen und keine Aufsicht. Das Tourismusamt stuft ihn als gefährlich ein.
 - [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Stadtstrand mit dunklem Sand und Promenade. Das Tourismusamt führt ihn mit ruhigem Wasser und als Strand für Kinder.
-- [Ajuy](https://dalofuerte.de/de/orte/ajuy/): Beim Fischerdorf liegt ein Strand aus dunklem Vulkansand.
+- [Ajuy](https://dalofuerte.de/de/orte/ajuy/): Ajuy ist ein ruhiges Fischerdorf an der Westküste bei Pájara mit einem Strand aus feinem, dunklem Vulkansand und Höhlen in der Steilküste.
 - [Mercadillo de La Oliva](https://dalofuerte.de/de/orte/la-oliva/): Hier findest du lokale Handarbeiten und Essbares. Zeiten vor Abfahrt prüfen.
 - [Mercado de Morro Jable](https://dalofuerte.de/de/orte/morro-jable/): An diesem Markt am Hafen findest du Produkte aus der Gegend.
 - [Mercado de la Biosfera](https://dalofuerte.de/de/orte/biosfera/): Der Agrarmarkt von Puerto del Rosario ist eine Anlaufstelle für Produkte von der Insel.
@@ -116,7 +116,7 @@
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo. El Patronato de Turismo describe sus aguas tan tranquilas como una piscina.
-- [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Junto al mar se ve cómo el viento moldea las dunas.
+- [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Nueve kilómetros de playas de arena clara junto a las dunas más grandes de Canarias: las Grandes Playas, en el Parque Natural de Corralejo.
 - [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de El Cotillo con oleaje casi siempre bajo. El Patronato de Turismo menciona socorristas.
 - [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Playa tranquila en Caleta de Fuste. El Patronato de Turismo habla de baño sin peligro y menciona socorristas.
 - [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): La playa de Caleta es un punto de partida para pasear junto al agua.
@@ -126,7 +126,7 @@
 - [Solana del Matorral](https://dalofuerte.de/es/lugares/matorral/): Desde el paseo se ve el faro de Morro Jable. Las aguas son tranquilas y la fuente menciona socorristas.
 - [Cofete](https://dalofuerte.de/es/lugares/cofete/): Playa amplia y salvaje para contemplar, no para bañarse: oleaje fuerte y sin vigilancia. El Patronato de Turismo la clasifica como peligrosa.
 - [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): Playa urbana de arena oscura con paseo marítimo. El Patronato de Turismo la describe con aguas tranquilas y como playa para niños.
-- [Ajuy](https://dalofuerte.de/es/lugares/ajuy/): Junto al pueblo pesquero hay una playa de arena volcánica oscura.
+- [Ajuy](https://dalofuerte.de/es/lugares/ajuy/): Ajuy es un tranquilo pueblo pesquero de la costa oeste, cerca de Pájara, con una playa de fina arena volcánica oscura y cuevas en el acantilado.
 - [Mercadillo de La Oliva](https://dalofuerte.de/es/lugares/la-oliva/): Aquí hay artesanía y alimentos locales. Comprueba el horario antes de salir.
 - [Mercado de Morro Jable](https://dalofuerte.de/es/lugares/morro-jable/): En este mercado junto al puerto hay productos de la zona.
 - [Mercado de la Biosfera](https://dalofuerte.de/es/lugares/biosfera/): El mercado agrario de Puerto del Rosario reúne productos de la isla.
@@ -177,7 +177,7 @@
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo. The island’s tourist board describes the water as calm as a swimming pool.
-- [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): By the sea you can see how the wind shapes the dunes.
+- [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): Nine kilometres of pale sandy beach beside the largest dunes in the Canary Islands: the Grandes Playas in Corralejo Natural Park in the north-east.
 - [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): Bay at El Cotillo where the swell is almost always low. The island’s tourist board mentions lifeguards.
 - [La Guirra](https://dalofuerte.de/en/places/guirra/): Calm beach in Caleta de Fuste. The island’s tourist board calls bathing here safe and mentions lifeguards.
 - [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): Caleta’s beach is a starting point for a walk by the water.
@@ -187,7 +187,7 @@
 - [Solana del Matorral](https://dalofuerte.de/en/places/matorral/): From the beachfront path you can see the Morro Jable lighthouse. The water is calm and the source mentions lifeguards.
 - [Cofete](https://dalofuerte.de/en/places/cofete/): A wide, wild beach for looking, not for swimming: strong waves and no lifeguards. The tourist board rates it as dangerous.
 - [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): Town beach with dark sand and a promenade. The tourist board lists it with calm water and as a beach for children.
-- [Ajuy](https://dalofuerte.de/en/places/ajuy/): The fishing village sits beside a dark volcanic-sand beach.
+- [Ajuy](https://dalofuerte.de/en/places/ajuy/): Ajuy is a quiet fishing village on the west coast near Pájara, with a beach of fine dark volcanic sand and caves in the cliffs beside it.
 - [Mercadillo de La Oliva](https://dalofuerte.de/en/places/la-oliva/): Look for local crafts and food. Check opening times before leaving.
 - [Mercado de Morro Jable](https://dalofuerte.de/en/places/morro-jable/): This harbour market offers products from the area.
 - [Mercado de la Biosfera](https://dalofuerte.de/en/places/biosfera/): The Puerto del Rosario farmers’ market brings together products from the island.
