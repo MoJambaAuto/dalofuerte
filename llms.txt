@@ -54,17 +54,17 @@
 - [Which area suits me?](https://dalofuerte.de/en/help/where-to-stay/): Choose by what you want to do: Corralejo in the north is next to the dunes and close to Lobos, Caleta de Fuste in the middle is near the airport, Jandía in the south is close to Cofete.
 
 ## Orte und Sehenswürdigkeiten auf Fuerteventura (de-DE)
-- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo. Das Tourismusamt der Insel beschreibt das Wasser als ruhig wie in einem Schwimmbecken.
+- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo mit türkisfarbenem Wasser, laut Tourismusamt so ruhig wie ein Schwimmbecken. Mit Rampen und Stegen bis in den Sand.
 - [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Neun Kilometer heller Sandstrand vor den größten Dünen der Kanaren: Die Grandes Playas liegen im Naturpark Corralejo im Nordosten der Insel.
 - [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht mit weißem Sand bei El Cotillo: Ein Riff in Hufeisenform hält die Wellen ab, das Wasser ist ruhig. Mit Rettungsschwimmern und Parkplatz.
-- [La Guirra](https://dalofuerte.de/de/orte/guirra/): Ruhiger Strand in Caleta de Fuste. Das Tourismusamt der Insel nennt das Baden hier ungefährlich und erwähnt Rettungsschwimmer.
-- [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Am Strand von Caleta beginnt ein Spaziergang am Wasser.
+- [La Guirra](https://dalofuerte.de/de/orte/guirra/): 700 Meter weißer Sand bei Caleta de Fuste. Das Meer ist laut Tourismusamt so ruhig, dass Kinder den ganzen Tag gefahrlos planschen können.
+- [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Strand in einer Bucht in Caleta de Fuste, zehn Minuten vom Flughafen: heller Sand, laut Tourismusamt ruhiges Wasser das ganze Jahr und eine Promenade.
 - [Costa Calma](https://dalofuerte.de/de/orte/costa-calma/): Zwei Kilometer weißer Sand und türkisfarbenes, ruhiges Wasser im Süden der Insel, mit Rettungsschwimmern. Im Südteil wird bei Wind gesurft.
-- [Sotavento](https://dalofuerte.de/de/orte/sotavento/): Form und Farben der Lagune verändern sich mit der Gezeitenlage.
-- [Butihondo](https://dalofuerte.de/de/orte/butihondo/): Strand in Jandía. Das Tourismusamt der Insel beschreibt ihn mit ruhigem, türkisfarbenem Wasser.
-- [Solana del Matorral](https://dalofuerte.de/de/orte/matorral/): Vom Strandweg aus siehst du den Leuchtturm von Morro Jable. Das Wasser gilt als ruhig, die Quelle nennt Rettungsschwimmer.
+- [Sotavento](https://dalofuerte.de/de/orte/sotavento/): Rund neun Kilometer heller Sand in Jandía und der bekannteste Strand der Insel. Eine Sandbank bildet eine Lagune, in der viele Windsurfen und Kiten lernen.
+- [Butihondo](https://dalofuerte.de/de/orte/butihondo/): Fast drei Kilometer goldener Sand nördlich von Morro Jable, mit ruhigem, türkisfarbenem Wasser. Der Strand ist in Abschnitte geteilt und bleibt ruhig.
+- [Solana del Matorral](https://dalofuerte.de/de/orte/matorral/): Vier Kilometer weißer Sand in Morro Jable mit ruhigem Wasser, Rettungsschwimmern und Blick auf den Leuchtturm. Dahinter liegt das geschützte Saladar.
 - [Cofete](https://dalofuerte.de/de/orte/cofete/): Cofete ist ein zwölf Kilometer langer, wilder Strand im Naturpark Jandía: zum Schauen und Laufen, nicht zum Baden. Starke Wellen, keine Aufsicht.
-- [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Stadtstrand mit dunklem Sand und Promenade. Das Tourismusamt führt ihn mit ruhigem Wasser und als Strand für Kinder.
+- [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Stadtstrand mit dunklem Sand, über einen Kilometer lang und mit der Blauen Flagge ausgezeichnet. Der Ort ist mehr einheimisch als touristisch.
 - [Ajuy](https://dalofuerte.de/de/orte/ajuy/): Ajuy ist ein ruhiges Fischerdorf an der Westküste bei Pájara mit einem Strand aus feinem, dunklem Vulkansand und Höhlen in der Steilküste.
 - [Mercadillo de La Oliva](https://dalofuerte.de/de/orte/la-oliva/): Hier findest du lokale Handarbeiten und Essbares. Zeiten vor Abfahrt prüfen.
 - [Mercado de Morro Jable](https://dalofuerte.de/de/orte/morro-jable/): An diesem Markt am Hafen findest du Produkte aus der Gegend.
@@ -115,17 +115,17 @@
 - [Playa de La Lajita](https://dalofuerte.de/de/orte/lajita-playa/): Ruhiger Strand vor dem Fischerdorf La Lajita, mit dunklem Sand und Steinen. Wenig Betrieb, keine Aufsicht.
 
 ## Lugares de interés en Fuerteventura (es-ES)
-- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo. El Patronato de Turismo describe sus aguas tan tranquilas como una piscina.
+- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, tan tranquilas como una piscina según el Patronato de Turismo. Con rampas y pasarelas hasta la arena.
 - [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Nueve kilómetros de playas de arena clara junto a las dunas más grandes de Canarias: las Grandes Playas, en el Parque Natural de Corralejo.
 - [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de arena blanca junto a El Cotillo: un arrecife en forma de herradura frena las olas y el agua está tranquila. Con socorristas y aparcamiento.
-- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Playa tranquila en Caleta de Fuste. El Patronato de Turismo habla de baño sin peligro y menciona socorristas.
-- [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): La playa de Caleta es un punto de partida para pasear junto al agua.
+- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Setecientos metros de arena blanca junto a Caleta de Fuste. Según el Patronato de Turismo, el mar es tan tranquilo que los niños chapotean sin peligro.
+- [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): Playa en una bahía de Caleta de Fuste, a diez minutos del aeropuerto: arena rubia, aguas tranquilas todo el año según el Patronato de Turismo y paseo marítimo.
 - [Costa Calma](https://dalofuerte.de/es/lugares/costa-calma/): Dos kilómetros de arena blanca y aguas turquesas y tranquilas en el sur de la isla, con socorristas. En la zona sur se practica surf cuando hay viento.
-- [Sotavento](https://dalofuerte.de/es/lugares/sotavento/): La forma y los colores de la laguna cambian con la marea.
-- [Butihondo](https://dalofuerte.de/es/lugares/butihondo/): Playa de Jandía. El Patronato de Turismo la describe con aguas tranquilas de color turquesa.
-- [Solana del Matorral](https://dalofuerte.de/es/lugares/matorral/): Desde el paseo se ve el faro de Morro Jable. Las aguas son tranquilas y la fuente menciona socorristas.
+- [Sotavento](https://dalofuerte.de/es/lugares/sotavento/): Unos nueve kilómetros de arena rubia en Jandía y la playa más conocida de la isla. Una barra de arena forma una laguna ideal para iniciarse en windsurf y kite.
+- [Butihondo](https://dalofuerte.de/es/lugares/butihondo/): Casi tres kilómetros de arena dorada al norte de Morro Jable, con aguas turquesas y tranquilas. La playa se divide en tramos y conserva zonas de calma.
+- [Solana del Matorral](https://dalofuerte.de/es/lugares/matorral/): Cuatro kilómetros de arena blanca en Morro Jable, con aguas tranquilas, socorristas y vistas al faro. Detrás se extiende el Saladar de Jandía, protegido.
 - [Cofete](https://dalofuerte.de/es/lugares/cofete/): Cofete es una playa salvaje de doce kilómetros en el Parque Natural de Jandía: para contemplar y pasear, no para bañarse. Oleaje fuerte y sin vigilancia.
-- [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): Playa urbana de arena oscura con paseo marítimo. El Patronato de Turismo la describe con aguas tranquilas y como playa para niños.
+- [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): Playa urbana de arena oscura, de más de un kilómetro y distinguida con Bandera Azul. La localidad es más majorera que turística, con paseo marítimo.
 - [Ajuy](https://dalofuerte.de/es/lugares/ajuy/): Ajuy es un tranquilo pueblo pesquero de la costa oeste, cerca de Pájara, con una playa de fina arena volcánica oscura y cuevas en el acantilado.
 - [Mercadillo de La Oliva](https://dalofuerte.de/es/lugares/la-oliva/): Aquí hay artesanía y alimentos locales. Comprueba el horario antes de salir.
 - [Mercado de Morro Jable](https://dalofuerte.de/es/lugares/morro-jable/): En este mercado junto al puerto hay productos de la zona.
@@ -176,17 +176,17 @@
 - [Playa de La Lajita](https://dalofuerte.de/es/lugares/lajita-playa/): Playa tranquila frente al pueblo pesquero de La Lajita, de arena oscura y piedras. Poca gente, sin vigilancia.
 
 ## Places to see on Fuerteventura (en-GB)
-- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo. The island’s tourist board describes the water as calm as a swimming pool.
+- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water that the tourist board calls as calm as a swimming pool. Ramps and walkways lead onto the sand.
 - [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): Nine kilometres of pale sandy beach beside the largest dunes in the Canary Islands: the Grandes Playas in Corralejo Natural Park in the north-east.
 - [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): A white sand cove by El Cotillo: a horseshoe-shaped reef holds back the waves, so the water is calm. With lifeguards and parking close by.
-- [La Guirra](https://dalofuerte.de/en/places/guirra/): Calm beach in Caleta de Fuste. The island’s tourist board calls bathing here safe and mentions lifeguards.
-- [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): Caleta’s beach is a starting point for a walk by the water.
+- [La Guirra](https://dalofuerte.de/en/places/guirra/): 700 metres of white sand next to Caleta de Fuste. The tourist board says the sea is so calm that children can splash about all day without danger.
+- [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): A beach in a bay at Caleta de Fuste, ten minutes from the airport: golden sand, water the tourist board calls calm all year, and a seafront promenade.
 - [Costa Calma](https://dalofuerte.de/en/places/costa-calma/): Two kilometres of white sand and calm turquoise water in the south of the island, with lifeguards. The southern end is for surfing when the wind is up.
-- [Sotavento](https://dalofuerte.de/en/places/sotavento/): The lagoon changes shape and colour with the tide.
-- [Butihondo](https://dalofuerte.de/en/places/butihondo/): Beach in Jandía. The island’s tourist board describes it with calm, turquoise water.
-- [Solana del Matorral](https://dalofuerte.de/en/places/matorral/): From the beachfront path you can see the Morro Jable lighthouse. The water is calm and the source mentions lifeguards.
+- [Sotavento](https://dalofuerte.de/en/places/sotavento/): About nine kilometres of golden sand in Jandía and the island's best-known beach. A sandbar forms a lagoon where many learn to windsurf and kite.
+- [Butihondo](https://dalofuerte.de/en/places/butihondo/): Almost three kilometres of golden sand north of Morro Jable, with calm turquoise water. The beach is split into stretches and stays peaceful.
+- [Solana del Matorral](https://dalofuerte.de/en/places/matorral/): Four kilometres of white sand in Morro Jable with calm water, lifeguards and a view of the lighthouse. Behind it lies the protected Saladar de Jandía.
 - [Cofete](https://dalofuerte.de/en/places/cofete/): Cofete is a wild beach twelve kilometres long in Jandía Natural Park: a place to look and walk, not to swim. Strong swell and no lifeguards.
-- [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): Town beach with dark sand and a promenade. The tourist board lists it with calm water and as a beach for children.
+- [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): A town beach of dark sand, more than a kilometre long and holding a Blue Flag. The town is more local than touristy, with a seafront promenade.
 - [Ajuy](https://dalofuerte.de/en/places/ajuy/): Ajuy is a quiet fishing village on the west coast near Pájara, with a beach of fine dark volcanic sand and caves in the cliffs beside it.
 - [Mercadillo de La Oliva](https://dalofuerte.de/en/places/la-oliva/): Look for local crafts and food. Check opening times before leaving.
 - [Mercado de Morro Jable](https://dalofuerte.de/en/places/morro-jable/): This harbour market offers products from the area.
