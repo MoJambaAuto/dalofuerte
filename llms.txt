@@ -18,6 +18,9 @@
 - [Apotheke mit Notdienst finden](https://dalofuerte.de/de/hilfe/apotheke-notdienst/): Die Apothekerkammer Las Palmas ist auch für Fuerteventura zuständig. In ihrer Apothekensuche siehst du, welche Apotheke an einem bestimmten Tag Dienst hat.
 - [Wetter auf Fuerteventura nach Monat](https://dalofuerte.de/de/hilfe/wetter-nach-monat/): Im Winter liegen die Tageshöchstwerte im Schnitt um 21 °C, nachts um 15 °C. Im Sommer sind es tagsüber rund 27 °C.
 - [Welcher Ort passt zu mir?](https://dalofuerte.de/de/hilfe/welcher-ort/): Wähl den Ort nach dem, was du vorhast: Corralejo im Norden liegt an den Dünen und nah an Lobos, Caleta de Fuste in der Mitte nah am Flughafen, Jandía im Süden nah an Cofete.
+- [Abflug vom Flughafen Fuerteventura](https://dalofuerte.de/de/hilfe/flughafen-abflug/): Kleine Dinge, die am Flughafen Fuerteventura (FUE) Zeit und Nerven sparen.
+- [Mit der Fähre zu den Nachbarinseln](https://dalofuerte.de/de/hilfe/faehre/): Von Fuerteventura fahren Fähren nach Lanzarote, Gran Canaria und zur kleinen Insel Lobos.
+- [Ausweis oder Pass verloren](https://dalofuerte.de/de/hilfe/ausweis-verloren/): Ohne gültigen Ausweis lassen dich Airlines meist nicht fliegen. Für Deutsche gibt es auf Fuerteventura trotzdem einen Weg nach Hause.
 
 ## es-ES
 - [¿Quién vuela a Fuerteventura?](https://dalofuerte.de/es/ayuda/vuelos-a-fuerteventura/): 41 aerolíneas operan en el aeropuerto de Fuerteventura (FUE). Desde la Península vuelan, entre otras, Iberia, Vueling y Ryanair, y a las islas vecinas Binter y Canaryfly.
@@ -35,6 +38,9 @@
 - [Encuentra una farmacia de guardia](https://dalofuerte.de/es/ayuda/farmacia-de-guardia/): El Colegio de Farmacéuticos de Las Palmas también cubre Fuerteventura. En su buscador ves qué farmacia está de guardia cada día.
 - [El tiempo en Fuerteventura mes a mes](https://dalofuerte.de/es/ayuda/tiempo-por-meses/): En invierno las máximas rondan los 21 °C de media y las mínimas los 15 °C. En verano las máximas rondan los 27 °C.
 - [¿Qué zona me conviene?](https://dalofuerte.de/es/ayuda/donde-alojarse/): Elige según lo que quieras hacer: Corralejo, en el norte, está junto a las dunas y cerca de Lobos; Caleta de Fuste, en el centro, cerca del aeropuerto; Jandía, en el sur, cerca de Cofete.
+- [Salir del aeropuerto de Fuerteventura](https://dalofuerte.de/es/ayuda/aeropuerto-salida/): Pequeños detalles que ahorran tiempo y nervios en el aeropuerto de Fuerteventura (FUE).
+- [En ferry a las islas vecinas](https://dalofuerte.de/es/ayuda/ferry/): Desde Fuerteventura salen ferris a Lanzarote, Gran Canaria y al islote de Lobos.
+- [Documento perdido antes del vuelo (alemanes)](https://dalofuerte.de/es/ayuda/documento-perdido/): Sin documento válido las aerolíneas no suelen dejarte volar. Esta guía es para ciudadanos alemanes; si eres de otro país, llama a tu consulado.
 
 ## en-GB
 - [Who flies to Fuerteventura?](https://dalofuerte.de/en/help/flights-to-fuerteventura/): 41 airlines serve Fuerteventura Airport (FUE). From the UK and Ireland they include easyJet, Jet2, Ryanair, TUI, British Airways and Aer Lingus.
@@ -52,6 +58,9 @@
 - [Find a pharmacy on duty](https://dalofuerte.de/en/help/pharmacy-on-duty/): The Las Palmas pharmacists’ association also covers Fuerteventura. Its pharmacy finder shows which pharmacy is on duty on a given day.
 - [Fuerteventura weather by month](https://dalofuerte.de/en/help/weather-by-month/): In winter daytime highs average around 21 °C and night-time lows around 15 °C. In summer highs are around 27 °C.
 - [Which area suits me?](https://dalofuerte.de/en/help/where-to-stay/): Choose by what you want to do: Corralejo in the north is next to the dunes and close to Lobos, Caleta de Fuste in the middle is near the airport, Jandía in the south is close to Cofete.
+- [Flying home from Fuerteventura Airport](https://dalofuerte.de/en/help/airport-departure/): Small things that save time and nerves at Fuerteventura Airport (FUE).
+- [By ferry to the neighbouring islands](https://dalofuerte.de/en/help/ferry/): Ferries run from Fuerteventura to Lanzarote, Gran Canaria and the small island of Lobos.
+- [Lost your ID before flying home (German citizens)](https://dalofuerte.de/en/help/lost-id/): Without valid ID airlines usually will not let you fly. This guide is for German citizens; if you are from another country, call your own consulate.
 
 ## Orte und Sehenswürdigkeiten auf Fuerteventura (de-DE)
 - [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo mit türkisfarbenem Wasser, laut Tourismusamt so ruhig wie ein Schwimmbecken. Mit Rampen und Stegen bis in den Sand.
