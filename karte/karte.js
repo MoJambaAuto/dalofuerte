@@ -7,7 +7,11 @@ const KINDS={beach:[S.kinds.beach[0],S.kinds.beach[1],'<path d="M3 9c2.200 0 2.2
   sight:[S.kinds.sight[0],S.kinds.sight[1],'<path d="M3.500 9.500L12 4.500l8.500 5M5 20h14M6.500 10.500V17M10.200 10.500V17M13.800 10.500V17M17.500 10.500V17"/>'],
   market:[S.kinds.market[0],S.kinds.market[1],'<path d="M4 10h16l-1.600 9H5.600zM8.500 10l3.500-5.500L15.500 10"/>'],
   sea:[S.kinds.sea[0],S.kinds.sea[1],'<path d="M12 14.500c-.300-2.700-.900-4.300-1.800-5.800C7.700 9.700 4.500 8.700 3 5c3.500-1.200 7 .300 9 3.800 2-3.500 5.500-5 9-3.800-1.500 3.700-4.700 4.700-7.200 3.700-.900 1.500-1.500 3.100-1.800 5.800z"/><path d="M3 19c2.200 0 2.200 1.500 4.500 1.500S9.800 19 12 19s2.200 1.500 4.500 1.500S18.800 19 21 19"/>'],
-  shop:[S.kinds.shop[0],S.kinds.shop[1],'<path d="M3.500 5h2.300l2.200 10h9.500l2-7H7"/><circle cx="9.500" cy="18.500" r="1.300"/><circle cx="16.500" cy="18.500" r="1.300"/>']};
+  shop:[S.kinds.shop[0],S.kinds.shop[1],'<path d="M3.500 5h2.300l2.200 10h9.500l2-7H7"/><circle cx="9.500" cy="18.500" r="1.300"/><circle cx="16.500" cy="18.500" r="1.300"/>'],
+  travel:[S.kinds.travel[0],S.kinds.travel[1],'<path d="M10.500 21l1.500-6-5 1.500-1 2.500H4l1-4-1-4h2l1 2.500 5 1.500-1.500-6h2.500l3.500 6h3.500a1.500 1.500 0 010 3H15.500L12 21z"/>']};
+/* Ein Ratgeber zeigt die Karte mit ?nur=<ids>: nur diese Orte, ohne Kopf, Filter und Leiste (siehe src/components/LiveMap.astro) */
+const NUR=new Set((new URLSearchParams(location.search).get('nur')||'').split(',').filter(Boolean)), EMBED=NUR.size>0;
+const hidden=p=>EMBED?!NUR.has(p.id):p.k==='shop'||p.k==='travel';
 const RAY='<path d="M12 3.500l8.500 7.500-8.500 4.500L3.500 11z"/><path d="M12 15.500c0 2.500.500 4 2 5.500"/>';
 const SWIM='<circle cx="17.500" cy="6.500" r="2"/><path d="M4 13.500l5-3.500 4 3.500 4.500-1.500"/><path d="M3 18.500c2.200 0 2.200 1.500 4.500 1.500s2.300-1.500 4.500-1.500 2.200 1.500 4.500 1.500 2.300-1.500 4.500-1.500"/>';
 const NOSWIM=SWIM+'<path d="M4.500 3.500l15 17" stroke-width="2.400"/>';
@@ -66,9 +70,9 @@ const ISLAND=[[-14.510,28.045],[-13.810,28.770]];
 /* Bildpunkt → Länge/Breite auf Meereshöhe, ohne das Gelände aus dem Grafikspeicher zu lesen (für Land oder Meer unter einem Namen genau genug) */
 const flat=(x,y)=>map.transform.screenPointToLocation(new maplibregl.Point(x,y));
 const T0=()=>$('map').getBoundingClientRect().top;
-const pad=()=>innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
+const pad=()=>EMBED?{top:40,bottom:40,left:30,right:30}:innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
 const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
-  maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,dragRotate:true,pitchWithRotate:true,fadeDuration:200,pixelRatio:Math.min(window.devicePixelRatio||1,2)});
+  maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,cooperativeGestures:EMBED,dragRotate:true,pitchWithRotate:true,fadeDuration:200,pixelRatio:Math.min(window.devicePixelRatio||1,2)});
 map.touchZoomRotate.enable(); map.keyboard.enable();
 const pose=()=>innerWidth<760?{pitch:38,bearing:36}:{pitch:48,bearing:-8};
 /* Handy: so nah wie möglich, aber kein Ort liegt beim ersten Blick außerhalb oder unter einem Knopf. Einmal je Fenstergröße gemessen. */
@@ -77,7 +81,7 @@ function fit(c,P){const key=innerWidth+'x'+innerHeight; if(FIT[key]) return FIT[
   const phone=innerWidth<760, keep={center:map.getCenter(),zoom:map.getZoom(),pitch:map.getPitch(),bearing:map.getBearing()}, m=$('map').getBoundingClientRect();
   const ctl=[...document.querySelectorAll('.bar .pill,.chip,#north')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
   const mids=phone?[[-14.020,28.385],[-14.060,28.360],[-14.100,28.335],[-14.140,28.310]]:[[c.center.lng,c.center.lat]];
-  const hid=()=>PLACES.filter(p=>{const q=map.project([p.lon,p.lat]), x=q.x+m.left, y=q.y+m.top;
+  const hid=()=>PLACES.filter(p=>!hidden(p)).filter(p=>{const q=map.project([p.lon,p.lat]), x=q.x+m.left, y=q.y+m.top;
     return !(x>m.left+14&&x<m.right-14&&y>m.top+14&&y<m.bottom-14&&!ctl.some(r=>x>r.left-12&&x<r.right+12&&y>r.top-12&&y<r.bottom+12));}).length;
   let best=null, least=1e9;
   seek: for(let z=phone?0.560:0.350;z>-0.650;z-=0.080) for(const mid of mids){ map.jumpTo({center:mid,zoom:c.zoom+z,...P}); const n=hid(); if(n<least){least=n;best={center:mid,zoom:c.zoom+z};} if(!n)break seek; }
@@ -125,7 +129,7 @@ function placeTowns(){
   for(const {el} of marks.values()){ el.classList.remove('cov'); if(el.classList.contains('off'))continue;
     const sea=el.classList.contains('sea')&&!el.classList.contains('on');
     busy.push({r:el.querySelector('.mk-d').getBoundingClientRect(),sea:sea?el:null});
-    if((labels||el.classList.contains('on'))&&!el.classList.contains('hid')) busy.push({r:el.querySelector('.mk-l').getBoundingClientRect(),sea:sea?el:null}); }
+    if((labels||EMBED||el.classList.contains('on'))&&!el.classList.contains('hid')) busy.push({r:el.querySelector('.mk-l').getBoundingClientRect(),sea:sea?el:null}); }
   const named=[];
   for(const t of towns){ const l=t.label; l.classList.remove('none');
     if(t.el.offsetParent===null) continue;
@@ -168,7 +172,7 @@ function addMarkers(){
   }
   towns.sort((a,b)=>a.rank-b.rank);
   for(const p of PLACES){
-    const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':'')+(p.k==='shop'?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
+    const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':'')+(hidden(p)?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
     el.innerHTML='<button class="mk-b" type="button" aria-label="'+p.t.replace(/"/g,'')+', '+KINDS[p.k][1]+(p.b==='calm'?', '+S.calm:p.b==='danger'?', '+S.danger:'')+'"><span class="mk-d">'+svg(bathIcon(p))+'</span></button><span class="mk-l"></span>';
     el.querySelector('.mk-l').textContent=p.t;
     el.querySelector('button').addEventListener('click',e=>{e.stopPropagation();select(p);});
@@ -186,7 +190,7 @@ function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=
     const m=new maplibregl.Marker({element:el,anchor:'center',opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})}).setLngLat([at[0][1],at[0][0]]).addTo(map);
     life.push({el,m,at,box:LIFEBOX[k]}); } }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist */
-function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:p.k==='shop')); declutter(); }
+function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:hidden(p))); declutter(); }
 
 /* Ortskarte */
 const $=id=>document.getElementById(id);
@@ -202,9 +206,9 @@ function select(p){
   $('sD').textContent=p.d+(p.sg?' '+S.paths:'');
   $('sR').hidden=p.k==='sea';
   $('sO').hidden=!p.o; if(p.o){$('sOT').textContent=p.o[0]; $('sO').href=p.o[1];}
-  const dest=p.lat+','+p.lon;
+  const dest=p.q||p.lat+','+p.lon;
   $('sR').href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(dest);
-  const has=!!p.href; $('sM').hidden=!has; $('sM').style.display=has?'':'none'; if(has) $('sM').href=p.href;
+  const has=!!p.href&&!(EMBED&&new URL(p.href,location.href).pathname===parent.location.pathname); $('sM').hidden=!has; $('sM').style.display=has?'':'none'; if(has) $('sM').href=p.href;
   root.classList.add('sel','moved'); $('src').classList.remove('open');
   const phone=innerWidth<760, h=$('sheet').offsetHeight;
   let hash=0; for(const ch of p.id) hash=(hash*31+ch.charCodeAt(0))%97;
@@ -212,6 +216,7 @@ function select(p){
 }
 function closeSheet(){ if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; applyFilter(); root.classList.remove('sel'); }
 $('sX').addEventListener('click',closeSheet);
+if(EMBED) $('sM').target='_top';
 /* In der App öffnet „Mehr lesen“ den Ort in der App statt im Browser */
 $('sM').addEventListener('click',e=>{ if(window.ReactNativeWebView&&current){e.preventDefault();window.ReactNativeWebView.postMessage(JSON.stringify({type:'place',id:current.id}));} });
 $('north').addEventListener('click',()=>{map.easeTo({bearing:0,duration:calm?0:900});root.classList.add('moved');});
@@ -226,7 +231,7 @@ function chip(label,k){const b=document.createElement('button');b.type='button';
   if(k){b.style.setProperty('--c','var(--k-'+k+')');b.innerHTML='<i></i>';} b.append(label);
   b.addEventListener('click',()=>{filter=k;applyFilter();[...chips.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
   chips.append(b);}
-chip(S.all,null); for(const k of ['beach','nature','view','sight','market','sea','shop']) chip(KINDS[k][0],k);
+chip(S.all,null); for(const k of ['beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
 
 addEventListener('resize',()=>{ if(!root.classList.contains('moved')) overview(0); });
 if(window.ReactNativeWebView) document.documentElement.classList.add('app');
