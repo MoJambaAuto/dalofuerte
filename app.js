@@ -59,3 +59,17 @@
     }
   });
 })();
+// On Android a tap on a Play link opens the Play Store app instead of the store's web page. Browsers that keep https
+// links to themselves (Firefox, for example) still hand an intent: link to the app. Without the Play Store the browser
+// loads the https address from browser_fallback_url. In-app browsers (WebView) may not know intent:, so they keep https.
+// Loaded by AppCard.astro and, through landing/build.py, by the home pages and /app/.
+(function () {
+  var agent = navigator.userAgent;
+  if (!/Android/i.test(agent) || /; wv\)|FBAN|FBAV|Instagram/.test(agent)) return;
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('a[href^="https://play.google.com/store/apps/details?"]');
+    if (!link) return;
+    link.href = 'intent://details' + new URL(link.href).search +
+      '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(link.href) + ';end';
+  }, true);
+})();
