@@ -251,7 +251,7 @@ main .fact-sec{background:var(--aqua)}
 .qa-lead{font-size:1.2em}
 .qa-store{background:var(--apricot);border-left:6px solid var(--sun);border-radius:12px;padding:.9rem 1.1rem}
 .is-android .qa-other,.is-other .qa-android{display:none}
-.qa-links{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.6rem}
+.prose .qa-links,.qa-links{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.6rem}
 .qa-links a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:56px;padding:.7rem 1.1rem;background:var(--mint);border:2px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}
 .qa-links a:hover,.qa-links a:focus-visible{border-color:var(--teal)}
 .qa-links span{color:var(--teal);font-size:1.3em}
