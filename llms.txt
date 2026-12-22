@@ -76,17 +76,17 @@
 - [Gran Tarajal](https://dalofuerte.de/de/orte/tarajal/): Stadtstrand mit dunklem Sand, über einen Kilometer lang und mit der Blauen Flagge ausgezeichnet. Der Ort ist mehr einheimisch als touristisch.
 - [Ajuy](https://dalofuerte.de/de/orte/ajuy/): Ajuy ist ein ruhiges Fischerdorf an der Westküste bei Pájara mit einem Strand aus feinem, dunklem Vulkansand und Höhlen in der Steilküste.
 - [Mercadillo de La Oliva](https://dalofuerte.de/de/orte/la-oliva/): Dienstags und freitags von 10 bis 14 Uhr (Stand 20.12.2026): Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse neben dem Schwimmbad von La Oliva.
-- [Mercado de Morro Jable](https://dalofuerte.de/de/orte/morro-jable/): An diesem Markt am Hafen findest du Produkte aus der Gegend.
-- [Mercado de la Biosfera](https://dalofuerte.de/de/orte/biosfera/): Der Agrarmarkt von Puerto del Rosario ist eine Anlaufstelle für Produkte von der Insel.
-- [Mercado de La Lajita](https://dalofuerte.de/de/orte/lajita/): Die Insel-Tourismusinfo führt La Lajita unter den Märkten für lokale Produkte.
+- [Mercado de Morro Jable](https://dalofuerte.de/de/orte/morro-jable/): Obst, Käse, Honig, Keramik und Schmuck auf der Plaza de los Pescadores am Hafen von Morro Jable. Prüfe den Markttag, bevor du extra hinfährst.
+- [Mercado de la Biosfera](https://dalofuerte.de/de/orte/biosfera/): Bauernmarkt am Samstagvormittag: Obst, Gemüse, Käse, Honig und Öl direkt von den Höfen der Insel, an der Busstation von Puerto del Rosario.
+- [Oasis Market in La Lajita](https://dalofuerte.de/de/orte/lajita/): Sonntagsmarkt beim Tierpark Oasis Wildlife in La Lajita: laut Betreiber über 80 Stände mit Kunsthandwerk, Erzeugnissen der Insel und Gebäck.
 - [Guise y Ayose](https://dalofuerte.de/de/orte/guise-ayose/): Zwei vier Meter hohe Bronzefiguren der letzten Könige der Ureinwohner stehen am Pass vor Betancuria. Der Blick geht über die ältesten Hügel der Insel.
 - [Morro Velosa](https://dalofuerte.de/de/orte/morro-velosa/): Aussichtspunkt auf fast 700 Metern bei Betancuria mit Blick über ockerfarbene Hügel. Das Haus von César Manrique ist derzeit geschlossen.
 - [Mirador del Salmo](https://dalofuerte.de/de/orte/salmo/): Blick von oben auf die Lagune von Sotavento im Süden. Mit den Gezeiten ändert sie Farben und Formen. Bekannt ist die Bank in Regenbogenfarben.
 - [Sicasumbre](https://dalofuerte.de/de/orte/sicasumbre/): Aussichtspunkt für den Sternenhimmel im Süden, Gemeinde Pájara. Mit Parkplatz, Sternbild-Tafeln, Sonnenuhr und Halterungen für eigene Teleskope.
 - [Las Peñitas](https://dalofuerte.de/de/orte/las-penitas/): Ein grünes Tal mitten in der trockenen Landschaft bei Betancuria: Vom Aussichtspunkt siehst du den kleinen See und das Grün in der Schlucht Las Peñitas.
-- [Faro del Tostón](https://dalofuerte.de/de/orte/faro-toston/): Am Nordwestzipfel stehen die Türme mehrerer Leuchtturm-Generationen.
-- [Mirador de Los Canarios](https://dalofuerte.de/de/orte/los-canarios/): Von diesem Aussichtspunkt öffnet sich der Blick Richtung Cofete.
-- [Calderón Hondo](https://dalofuerte.de/de/orte/calderon-hondo/): Der Aussichtspunkt am Vulkankrater liegt bei Lajares. Bleib auf dem ausgewiesenen Weg.
+- [Faro del Tostón](https://dalofuerte.de/de/orte/faro-toston/): Drei Leuchttürme aus drei Zeiten, Lagunen und Sonnenuntergang bei El Cotillo. Das Museum im Leuchtturm ist vorübergehend geschlossen (Stand 22.12.2026).
+- [Mirador de Los Canarios](https://dalofuerte.de/de/orte/los-canarios/): Nur zu Fuß erreichbar: Vom Bergsattel Los Canarios im Naturpark Jandía blickst du auf Cofete und an klaren Tagen weit die Westküste hinauf.
+- [Calderón Hondo](https://dalofuerte.de/de/orte/calderon-hondo/): Leichte Rundwanderung von etwa eineinhalb Stunden bei Lajares: Am Kraterrand auf 278 Metern siehst du Vulkane, Lavafelder und Lanzarote.
 - [Archäologisches Museum](https://dalofuerte.de/de/orte/museo-arqueologico/): In Betancuria zeigt das Inselmuseum, wie die Mahos lebten, die Ureinwohner Fuerteventuras.
 - [Die Schlachten von Tuineje](https://dalofuerte.de/de/orte/batallas-tuineje/): In der Casa de Las Simonas erfährst du, wie die Inselbewohner 1740 englische Korsaren zurückschlugen.
 - [Poblado de La Atalayita](https://dalofuerte.de/de/orte/atalayita/): Im Tal von Pozo Negro liegt ein Dorf der Ureinwohner mit mehr als hundert Bauten mitten im Lavafeld.
@@ -122,6 +122,8 @@
 - [Playa Esmeralda](https://dalofuerte.de/de/orte/playa-esmeralda/): Kleiner Strand bei Costa Calma mit sanften Wellen. Das Tourismusamt führt ihn als Strand für Kinder. Zufahrt über eine Erdpiste.
 - [Playa de Tebeto](https://dalofuerte.de/de/orte/tebeto/): Abgelegene Bucht aus Sand und Fels bei Tindaya. Starke Wellen und gefährliche Strömungen, keine Aufsicht, keine Ausstattung.
 - [Playa de La Lajita](https://dalofuerte.de/de/orte/lajita-playa/): Ruhiger Strand vor dem Fischerdorf La Lajita, mit dunklem Sand und Steinen. Wenig Betrieb, keine Aufsicht.
+- [Mirador de Vallebrón](https://dalofuerte.de/de/orte/mirador-vallebron/): Aussichtspunkt über dem Tal von Vallebrón im Norden. Am schönsten am Abend, wenn die Sonne hinter dem Berg Tindaya untergeht. Mit Parkplatz.
+- [Volcán de Bayuyo](https://dalofuerte.de/de/orte/bayuyo/): Vulkan mit zwei Kratern bei Lajares im Norden. Ein markierter Weg von rund 4 Kilometern führt hin, gute eineinhalb Stunden, mittelschwer.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, tan tranquilas como una piscina según el Patronato de Turismo. Con rampas y pasarelas hasta la arena.
@@ -137,17 +139,17 @@
 - [Gran Tarajal](https://dalofuerte.de/es/lugares/tarajal/): Playa urbana de arena oscura, de más de un kilómetro y distinguida con Bandera Azul. La localidad es más majorera que turística, con paseo marítimo.
 - [Ajuy](https://dalofuerte.de/es/lugares/ajuy/): Ajuy es un tranquilo pueblo pesquero de la costa oeste, cerca de Pájara, con una playa de fina arena volcánica oscura y cuevas en el acantilado.
 - [Mercadillo de La Oliva](https://dalofuerte.de/es/lugares/la-oliva/): Martes y viernes de 10 a 14 h (a 20.12.2026): artesanía, mojos, mermeladas, frutas y verduras junto a la piscina municipal de La Oliva.
-- [Mercado de Morro Jable](https://dalofuerte.de/es/lugares/morro-jable/): En este mercado junto al puerto hay productos de la zona.
-- [Mercado de la Biosfera](https://dalofuerte.de/es/lugares/biosfera/): El mercado agrario de Puerto del Rosario reúne productos de la isla.
-- [Mercado de La Lajita](https://dalofuerte.de/es/lugares/lajita/): Turismo de la isla incluye La Lajita entre los mercados de productos locales.
+- [Mercado de Morro Jable](https://dalofuerte.de/es/lugares/morro-jable/): Fruta, queso, miel, cerámica y bisutería en la Plaza de los Pescadores, junto al puerto de Morro Jable. Confirma el día de mercado antes de ir.
+- [Mercado de la Biosfera](https://dalofuerte.de/es/lugares/biosfera/): Mercado agrario los sábados por la mañana: fruta, verdura, queso, miel y aceite directamente del campo, en la estación de guaguas de Puerto del Rosario.
+- [Oasis Market en La Lajita](https://dalofuerte.de/es/lugares/lajita/): Mercado dominical junto a Oasis Wildlife, en La Lajita: según el parque, más de 80 puestos de artesanía, agricultura local y repostería.
 - [Guise y Ayose](https://dalofuerte.de/es/lugares/guise-ayose/): Dos esculturas de bronce de cuatro metros de los últimos reyes aborígenes, en la degollada de Betancuria. Vistas a las colinas más antiguas de la isla.
 - [Morro Velosa](https://dalofuerte.de/es/lugares/morro-velosa/): Mirador a casi 700 metros en Betancuria, con vistas a las colinas ocres del interior. El edificio de César Manrique está cerrado temporalmente.
 - [Mirador del Salmo](https://dalofuerte.de/es/lugares/salmo/): Vista desde lo alto de la laguna de Sotavento, en el sur. Con la marea cambia de colores y formas. Es conocido el banco con los colores del arcoíris.
 - [Sicasumbre](https://dalofuerte.de/es/lugares/sicasumbre/): Mirador para observar el cielo en el sur, en Pájara. Con aparcamiento, paneles de constelaciones, reloj solar y soportes para telescopios propios.
 - [Las Peñitas](https://dalofuerte.de/es/lugares/las-penitas/): Un valle verde en medio del paisaje seco de Betancuria: desde el mirador se ve el pequeño lago y el verdor del barranco de Las Peñitas.
-- [Faro del Tostón](https://dalofuerte.de/es/lugares/faro-toston/): En el extremo noroeste quedan torres de varias generaciones de faros.
-- [Mirador de Los Canarios](https://dalofuerte.de/es/lugares/los-canarios/): Desde este mirador se abre la vista hacia Cofete.
-- [Calderón Hondo](https://dalofuerte.de/es/lugares/calderon-hondo/): El mirador del cráter está cerca de Lajares. Sigue el camino señalizado.
+- [Faro del Tostón](https://dalofuerte.de/es/lugares/faro-toston/): Tres faros de tres épocas, lagunas y puestas de sol cerca de El Cotillo. El museo del faro está cerrado temporalmente por obras (a 22.12.2026).
+- [Mirador de Los Canarios](https://dalofuerte.de/es/lugares/los-canarios/): Solo se llega caminando: desde la degollada de Los Canarios, en el Parque Natural de Jandía, se ve Cofete y, si está claro, la costa oeste.
+- [Calderón Hondo](https://dalofuerte.de/es/lugares/calderon-hondo/): Ruta circular fácil, de hora y media, cerca de Lajares: desde el borde del cráter, a 278 metros, se ven volcanes, malpaíses y Lanzarote.
 - [Museo Arqueológico](https://dalofuerte.de/es/lugares/museo-arqueologico/): En Betancuria, el museo insular muestra cómo vivían los mahos, los aborígenes de Fuerteventura.
 - [Batallas de Tuineje](https://dalofuerte.de/es/lugares/batallas-tuineje/): En la Casa de Las Simonas descubres cómo los vecinos rechazaron en 1740 a los corsarios ingleses.
 - [Poblado de La Atalayita](https://dalofuerte.de/es/lugares/atalayita/): En el valle de Pozo Negro hay un poblado aborigen con más de cien construcciones en pleno malpaís.
@@ -183,6 +185,8 @@
 - [Playa Esmeralda](https://dalofuerte.de/es/lugares/playa-esmeralda/): Pequeña playa junto a Costa Calma, de oleaje suave. El Patronato de Turismo la clasifica como playa para niños. Acceso por pista de tierra.
 - [Playa de Tebeto](https://dalofuerte.de/es/lugares/tebeto/): Cala apartada de arena y roca cerca de Tindaya. Olas fuertes y corrientes peligrosas, sin vigilancia ni servicios.
 - [Playa de La Lajita](https://dalofuerte.de/es/lugares/lajita-playa/): Playa tranquila frente al pueblo pesquero de La Lajita, de arena oscura y piedras. Poca gente, sin vigilancia.
+- [Mirador de Vallebrón](https://dalofuerte.de/es/lugares/mirador-vallebron/): Mirador sobre el valle de Vallebrón, en el norte. Lo mejor es el atardecer, cuando el sol se oculta tras la montaña de Tindaya. Con aparcamiento.
+- [Volcán de Bayuyo](https://dalofuerte.de/es/lugares/bayuyo/): Volcán con dos cráteres cerca de Lajares, en el norte. Un sendero señalizado de unos 4 kilómetros, de dificultad media y hora y media.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water that the tourist board calls as calm as a swimming pool. Ramps and walkways lead onto the sand.
@@ -198,17 +202,17 @@
 - [Gran Tarajal](https://dalofuerte.de/en/places/tarajal/): A town beach of dark sand, more than a kilometre long and holding a Blue Flag. The town is more local than touristy, with a seafront promenade.
 - [Ajuy](https://dalofuerte.de/en/places/ajuy/): Ajuy is a quiet fishing village on the west coast near Pájara, with a beach of fine dark volcanic sand and caves in the cliffs beside it.
 - [La Oliva market](https://dalofuerte.de/en/places/la-oliva/): Tuesdays and Fridays from 10 am to 2 pm (as of 20 December 2026): crafts, mojo sauces, jams, fruit and vegetables by La Oliva's municipal pool.
-- [Mercado de Morro Jable](https://dalofuerte.de/en/places/morro-jable/): This harbour market offers products from the area.
-- [Mercado de la Biosfera](https://dalofuerte.de/en/places/biosfera/): The Puerto del Rosario farmers’ market brings together products from the island.
-- [Mercado de La Lajita](https://dalofuerte.de/en/places/lajita/): The island tourism office lists La Lajita among its markets for local produce.
+- [Morro Jable market](https://dalofuerte.de/en/places/morro-jable/): Fruit, cheese, honey, ceramics and jewellery on Plaza de los Pescadores by the harbour of Morro Jable. Check the market day before a special trip.
+- [Biosphere farmers' market](https://dalofuerte.de/en/places/biosfera/): Farmers' market on Saturday mornings: fruit, vegetables, cheese, honey and oil straight from the island's farms, at Puerto del Rosario bus station.
+- [Oasis Market in La Lajita](https://dalofuerte.de/en/places/lajita/): Sunday market at the Oasis Wildlife park in La Lajita: over 80 stalls, says the operator, with crafts, local farm produce and traditional baking.
 - [Guise and Ayose](https://dalofuerte.de/en/places/guise-ayose/): Two four-metre bronze statues of the last native kings stand on the pass above Betancuria. The view takes in the oldest hills of the island.
 - [Morro Velosa](https://dalofuerte.de/en/places/morro-velosa/): A viewpoint at almost 700 metres near Betancuria, looking over ochre hills. The building by César Manrique is temporarily closed.
 - [Mirador del Salmo](https://dalofuerte.de/en/places/salmo/): A view from above over the Sotavento lagoon in the south. It changes colour and shape with the tide. The rainbow-coloured bench is well known.
 - [Sicasumbre](https://dalofuerte.de/en/places/sicasumbre/): A stargazing viewpoint in the south, in Pájara. It has parking, constellation panels, a sundial and mounts for your own telescope or camera.
 - [Las Peñitas](https://dalofuerte.de/en/places/las-penitas/): A green valley in the middle of the dry landscape near Betancuria: from the viewpoint you see the small lake and the greenery of the Las Peñitas ravine.
-- [Faro del Tostón](https://dalofuerte.de/en/places/faro-toston/): Towers from several generations of lighthouse stand at the north-west tip.
-- [Mirador de Los Canarios](https://dalofuerte.de/en/places/los-canarios/): The view from this lookout opens out towards Cofete.
-- [Calderón Hondo](https://dalofuerte.de/en/places/calderon-hondo/): The crater lookout is near Lajares. Stay on the marked path.
+- [Faro del Tostón](https://dalofuerte.de/en/places/faro-toston/): Three lighthouses from three eras, lagoons and sunsets near El Cotillo. The museum in the lighthouse is temporarily closed (as of 22 December 2026).
+- [Mirador de Los Canarios](https://dalofuerte.de/en/places/los-canarios/): Reachable only on foot: from the Los Canarios saddle in Jandía nature park you look down on Cofete and, on clear days, far up the west coast.
+- [Calderón Hondo](https://dalofuerte.de/en/places/calderon-hondo/): An easy circular walk of about an hour and a half near Lajares: from the crater rim at 278 metres you see volcanoes, lava fields and Lanzarote.
 - [Archaeological Museum](https://dalofuerte.de/en/places/museo-arqueologico/): In Betancuria the island museum shows how the Mahos lived, Fuerteventura’s first inhabitants.
 - [The battles of Tuineje](https://dalofuerte.de/en/places/batallas-tuineje/): At the Casa de Las Simonas you learn how islanders drove back English privateers in 1740.
 - [La Atalayita settlement](https://dalofuerte.de/en/places/atalayita/): In the Pozo Negro valley lies a pre-Hispanic settlement with over a hundred structures in the lava field.
@@ -244,6 +248,8 @@
 - [Playa Esmeralda](https://dalofuerte.de/en/places/playa-esmeralda/): Small beach near Costa Calma with gentle waves. The tourist board lists it as a beach for children. Access by dirt track.
 - [Playa de Tebeto](https://dalofuerte.de/en/places/tebeto/): Remote cove of sand and rock near Tindaya. Strong waves and dangerous currents, no lifeguards and no facilities.
 - [La Lajita beach](https://dalofuerte.de/en/places/lajita-playa/): Quiet beach in front of the fishing village of La Lajita, with dark sand and stones. Few people, no lifeguards.
+- [Mirador de Vallebrón](https://dalofuerte.de/en/places/mirador-vallebron/): A viewpoint above the Vallebrón valley in the north. It is at its best in the evening, when the sun sets behind Tindaya mountain. With parking.
+- [Volcán de Bayuyo](https://dalofuerte.de/en/places/bayuyo/): A volcano with two craters near Lajares in the north. A marked trail of about 4 kilometres leads there, roughly an hour and a half, medium grade.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
