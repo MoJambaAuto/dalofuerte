@@ -243,3 +243,19 @@ main .fact-sec{background:var(--aqua)}
 .site-top .site-menu{justify-content:flex-start;gap:0 1.4rem;background:none}
 @media (max-width:30rem){.site-top .site-menu{gap:0 .875rem}}
 @media (max-width:22rem){.site-top-row,.site-top .site-menu{padding-inline:1rem}.site-langs{gap:0}.site-word{font-size:1.6rem}.site-top .site-menu a{min-height:2.75rem}}
+/* /app/ – Ziel des QR-Codes */
+.qa-langs{display:flex;gap:.4rem}
+.qa-lang{font:inherit;font-weight:800;font-size:.95rem;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:.25em .8em;min-height:44px;cursor:pointer}
+.qa-lang[aria-pressed="true"]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.qa h1{font-family:var(--serif);font-weight:800}
+.qa-lead{font-size:1.2em}
+.qa-store{background:var(--apricot);border-left:6px solid var(--sun);border-radius:12px;padding:.9rem 1.1rem}
+.is-android .qa-other,.is-other .qa-android{display:none}
+.qa-links{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:.6rem}
+.qa-links a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:56px;padding:.7rem 1.1rem;background:var(--mint);border:2px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}
+.qa-links a:hover,.qa-links a:focus-visible{border-color:var(--teal)}
+.qa-links span{color:var(--teal);font-size:1.3em}
+.qa-play{margin-top:.2rem}
+.qa-lang{color:#fff;border-color:rgba(255,255,255,.45)}
+.qa-lang[aria-pressed="true"]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.qa-links a{text-align:left}
