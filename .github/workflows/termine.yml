@@ -1,7 +1,9 @@
 name: Termine
-# Reads the culture calendar of the Cabildo and publishes the dates as daten/termine.json.
+# Twice a day: read the culture calendar of the Cabildo and publish the dates as daten/termine.json.
 # On other branches (a change of the script) it only reads and shows the list in the log.
 on:
+  schedule:
+    - cron: '17 5,14 * * *'
   workflow_dispatch:
   push:
     branches-ignore: [main]
