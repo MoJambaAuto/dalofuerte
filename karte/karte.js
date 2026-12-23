@@ -229,8 +229,10 @@ $('srcB').addEventListener('click',()=>{const o=$('src').classList.toggle('open'
 const chips=$('chips');
 function chip(label,k){const b=document.createElement('button');b.type='button';b.className='chip'+(k?'':' all');b.setAttribute('aria-pressed',String(filter===k));
   if(k){b.style.setProperty('--c','var(--k-'+k+')');b.innerHTML='<i></i>';} b.append(label);
-  b.addEventListener('click',()=>{filter=k;applyFilter();[...chips.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
+  b.addEventListener('click',()=>{filter=k;applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
   chips.append(b);}
+/* Am Handy fehlt im Kopf der Platz für die Termine: dort steht der Weg vor den Filtern */
+{const a=document.createElement('a');a.className='chip dates';[a.textContent,a.href]=K.events;chips.append(a);}
 chip(S.all,null); for(const k of ['beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
 
 addEventListener('resize',()=>{ if(!root.classList.contains('moved')) overview(0); });
