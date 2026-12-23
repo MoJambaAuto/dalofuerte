@@ -1,0 +1,689 @@
+{
+  "notes": {
+    "c25042": {
+      "kind": "art",
+      "venue": "Centro de Arte Juan Ismael",
+      "town": "Puerto del Rosario",
+      "de": "Aquarelle von Künstlerinnen und Künstlern aus Mexiko, Italien und von den Kanaren.",
+      "en": "Watercolours by artists from Mexico, Italy and the Canary Islands.",
+      "es": "Acuarelas de artistas de México, Italia y Canarias."
+    },
+    "c25613": {
+      "kind": "art",
+      "de": "Ölbilder von Ale Mesa: Formen, Farben und Details der Insel ganz nah.",
+      "en": "Oil paintings by Ale Mesa: the shapes, colours and details of the island up close.",
+      "es": "Óleos de Ale Mesa: formas, colores y detalles de la isla, muy de cerca."
+    },
+    "c25667": {
+      "kind": "art",
+      "de": "Fotografien von 76 Künstlerinnen und Künstlern aus einer Privatsammlung. Dienstag bis Samstag 10 bis 13 und 17 bis 21 Uhr.",
+      "en": "Photographs by 76 artists from a private collection. Tuesday to Saturday, 10 am to 1 pm and 5 to 9 pm.",
+      "es": "Fotografías de 76 artistas de una colección privada. De martes a sábado, de 10 a 13 h y de 17 a 21 h."
+    },
+    "c25825": {
+      "kind": "stage",
+      "spanish": true,
+      "de": "Elektropop-Musical mit schwarzem Humor über die Arbeit in einer kanarischen Supermarktkette.",
+      "en": "Electro-pop musical with dark humour about working for a Canary Islands supermarket chain.",
+      "es": "Musical electropop con humor negro sobre trabajar en una cadena de supermercados canaria."
+    },
+    "c25092": {
+      "kind": "show",
+      "kids": true,
+      "spanish": true,
+      "title": "Raúl Magic: La magia de soñar",
+      "de": "Zaubershow mit viel Humor für die ganze Familie. Das Publikum macht mit.",
+      "en": "A funny magic show for all the family, with the audience joining in.",
+      "es": "Magia y humor para toda la familia, con participación del público."
+    },
+    "c25861": {
+      "kind": "music",
+      "kids": true,
+      "title": "Concierto de Año Nuevo: Joven Orquesta de Canarias",
+      "de": "„Carmina Burana“ mit dem Jugendorchester der Kanaren und zwei Chören. 80 Minuten, empfohlen ab 5 Jahren.",
+      "en": "“Carmina Burana” with the youth orchestra of the Canaries and two choirs. 80 minutes, recommended from age 5.",
+      "es": "«Carmina Burana» con la Joven Orquesta de Canarias y dos coros. 80 minutos, recomendado desde los 5 años."
+    },
+    "c25783": {
+      "kind": "music",
+      "de": "Lieder der spanischen Renaissance für Countertenor und zwei Vihuelas, alte spanische Zupfinstrumente.",
+      "en": "Songs of the Spanish Renaissance for countertenor and two vihuelas, early Spanish plucked instruments.",
+      "es": "Canciones del Renacimiento español para contratenor y dos vihuelas."
+    },
+    "c25750": {
+      "kind": "music",
+      "kids": true,
+      "de": "Swing für die ganze Familie, von „In the Mood“ bis zu Dua Lipa und Quevedo.",
+      "en": "Swing for all the family, from “In the Mood” to Dua Lipa and Quevedo.",
+      "es": "Swing para toda la familia, de «In the Mood» a Dua Lipa y Quevedo."
+    },
+    "c25882": {
+      "kind": "words",
+      "spanish": true,
+      "town": "La Ampuyenta",
+      "de": "Preisverleihung für Gedichte und Kürzestgeschichten in der Kapelle von La Ampuyenta.",
+      "en": "Prize-giving for poems and very short stories in the chapel of La Ampuyenta.",
+      "es": "Entrega de premios de poesía y microrrelato en la ermita de La Ampuyenta."
+    },
+    "c25897": {
+      "kind": "stage",
+      "spanish": true,
+      "de": "Musiktheater über die Sängerin Rocío Dúrcal, mit ihrer Tochter Carmen Morales.",
+      "en": "A musical play about the singer Rocío Dúrcal, with her daughter Carmen Morales.",
+      "es": "Teatro musical sobre Rocío Dúrcal, con su hija Carmen Morales."
+    },
+    "c25153": {
+      "kind": "comedy",
+      "spanish": true,
+      "title": "Juan Dávila: El palacio del pecado",
+      "seen": "2027-01-22/2027-01-24",
+      "start": "2027-01-23",
+      "at": "20:30",
+      "de": "Improvisierte Comedy mit dem Publikum. Karten gibt es nur noch für diesen Zusatztermin, die drei anderen Shows sind ausverkauft (Stand 23.12.).",
+      "en": "Improvised comedy with the audience. Only this extra date still has tickets, the three other shows are sold out (as of 23 December).",
+      "es": "Comedia improvisada con el público. Solo quedan entradas para esta nueva fecha, los otros tres pases están agotados (a 23.12.)."
+    },
+    "c25765": {
+      "kind": "music",
+      "title": "On Air",
+      "de": "Hommage an das Musical von Orson Welles und Cole Porter nach „In 80 Tagen um die Welt“, mit der Sopranistin Laia Falcón.",
+      "en": "A tribute to the musical by Orson Welles and Cole Porter after “Around the World in Eighty Days”, with soprano Laia Falcón.",
+      "es": "Homenaje al musical de Orson Welles y Cole Porter sobre «La vuelta al mundo en 80 días», con la soprano Laia Falcón."
+    },
+    "c25758": {
+      "kind": "music",
+      "title": "Sinfónica de Tenerife",
+      "de": "Mit dem Trompeter Pacho Flores: Barock, Klassik und Musik aus Lateinamerika.",
+      "en": "With trumpeter Pacho Flores: baroque, classical and Latin American music.",
+      "es": "Con el trompetista Pacho Flores: barroco, clasicismo y música latinoamericana."
+    },
+    "c23500": {
+      "kind": "comedy",
+      "spanish": true,
+      "de": "Improvisationstheater: Das Publikum gibt die Stichworte. 90 Minuten.",
+      "en": "Improvised theatre from the audience’s suggestions. 90 minutes.",
+      "es": "Teatro improvisado a partir de lo que propone el público. 90 minutos."
+    },
+    "c25777": {
+      "kind": "music",
+      "de": "Klavierabend mit vier Beethoven-Sonaten: Pathétique, Pastorale, Sturm und Appassionata.",
+      "en": "Piano evening with four Beethoven sonatas: Pathétique, Pastoral, Tempest and Appassionata.",
+      "es": "Cuatro sonatas de Beethoven al piano: Patética, Pastoral, La tempestad y Appassionata."
+    },
+    "c25771": {
+      "kind": "music",
+      "de": "Klavier und Countertenor: Mario Marzo und Nacho Castellanos verbinden Musik mit Geschichten.",
+      "en": "Piano and countertenor: Mario Marzo and Nacho Castellanos bring music and stories together.",
+      "es": "Piano y contratenor: Mario Marzo y Nacho Castellanos unen música y relatos."
+    },
+    "c25821": {
+      "kind": "film",
+      "spanish": true,
+      "title": "Tefía: Rebobinar la memoria LGTBIQ+",
+      "de": "Kurzfilme und Gespräch über die Verfolgung von LGTBIQ+ Menschen unter Franco. Tefía ist heute offizieller Erinnerungsort.",
+      "en": "Short films and a talk about the persecution of LGTBIQ+ people under Franco. Tefía is now an official place of remembrance.",
+      "es": "Cortometrajes y coloquio sobre la persecución de personas LGTBIQ+ durante el franquismo. Tefía es hoy Lugar de Memoria Democrática."
+    },
+    "c25913": {
+      "kind": "comedy",
+      "spanish": true,
+      "de": "Ein Abend mit dem Stand-up-Comedian David Cepo.",
+      "en": "An evening with stand-up comedian David Cepo.",
+      "es": "Una noche de monólogos con David Cepo."
+    }
+  },
+  "events": [
+    {
+      "id": "riesenkrippe",
+      "kind": "family",
+      "start": "2026-12-11",
+      "end": "2027-01-06",
+      "from": "10:00",
+      "to": "22:00",
+      "daily": true,
+      "price": 0,
+      "kids": true,
+      "spanish": false,
+      "venue": "Barranco Pilón",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Die Riesenkrippe",
+        "en": "The giant nativity scene",
+        "es": "Belén Gigante"
+      },
+      "text": {
+        "de": "Die größte Krippe der Kanaren, sagt die Stadt. Sie steht im Barranco Pilón neben dem Busbahnhof.",
+        "en": "The biggest nativity scene in the Canaries, says the town. It stands in the Barranco Pilón next to the bus station.",
+        "es": "El belén más grande de Canarias, según el Ayuntamiento, en el Barranco Pilón, junto a la estación de guaguas."
+      },
+      "url": "https://www.puertodelrosario.org/puerto-del-rosario-inaugura-el-belen-gigante-mas-grande-de-canarias/",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "krippe-lichtshow",
+      "kind": "family",
+      "start": "2026-12-26",
+      "end": "2026-12-30",
+      "from": "19:00",
+      "to": "21:00",
+      "price": 0,
+      "kids": true,
+      "spanish": true,
+      "venue": "Barranco Pilón",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Lichtershow an der Riesenkrippe",
+        "en": "Light show at the giant nativity scene",
+        "es": "Videomapping en el Belén Gigante"
+      },
+      "text": {
+        "de": "Eine Geschichte für Kinder mit bewegten Bildern auf der Krippe, jede halbe Stunde. Treffpunkt ist der Hafen („muelle“) der Krippe.",
+        "en": "A story for children with moving pictures projected onto the scene, every half hour. Meet at its harbour (“muelle”).",
+        "es": "Cuentacuentos con videomapping para niños, cada media hora. Punto de encuentro: el muelle del belén."
+      },
+      "url": "https://www.puertodelrosario.org/el-belen-gigante-del-barranco-pilon-acoge-un-espectaculo-de-videomapping-para-toda-la-familia-durante-las-fiestas-navidenas/",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "san-silvestre-puerto",
+      "kind": "sport",
+      "start": "2026-12-26",
+      "from": "17:00",
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "San Silvestre in Puerto del Rosario",
+        "en": "San Silvestre in Puerto del Rosario",
+        "es": "San Silvestre de Puerto del Rosario"
+      },
+      "text": {
+        "de": "Lauf über 5 Kilometer mit Kinderläufen und einem inklusiven Lauf, zur Unterstützung von Menschen mit Multipler Sklerose.",
+        "en": "A 5 km run with children’s races and an inclusive race, in support of people with multiple sclerosis.",
+        "es": "Carrera de 5 km, con carreras infantiles e inclusiva, en apoyo de las personas con esclerosis múltiple."
+      },
+      "url": "https://www.cabildofuer.es/cabildo/agenda/san-silvestre/",
+      "source": "Cabildo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ftv-game-party",
+      "kind": "family",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "clock": {
+        "de": "Sa 10 bis 20 Uhr, So 10 bis 14:30 Uhr",
+        "en": "Sat 10 am to 8 pm, Sun 10 am to 2.30 pm",
+        "es": "sáb. de 10 a 20 h, dom. de 10 a 14:30 h"
+      },
+      "price": 0,
+      "kids": true,
+      "spanish": false,
+      "venue": "Palacio de Formación y Congresos",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "FTV Game Party",
+        "en": "FTV Game Party",
+        "es": "FTV Game Party"
+      },
+      "text": {
+        "de": "Videospiele zum Ausprobieren, Turniere, Retro-Ecke, Brett- und Kartenspiele, Musik und Workshops.",
+        "en": "Video games to try, tournaments, a retro corner, board and card games, music and workshops.",
+        "es": "Videojuegos de juego libre, torneos, zona retro, juegos de mesa y de cartas, música y talleres."
+      },
+      "url": "https://www.cabildofuer.es/cabildo/agenda/ftv-game-party/",
+      "source": "Cabildo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "san-silvestre-corralejo",
+      "kind": "sport",
+      "start": "2026-12-27",
+      "from": "11:00",
+      "to": "14:00",
+      "kids": true,
+      "venue": "C.C. El Campanario",
+      "town": "Corralejo",
+      "title": {
+        "de": "San Silvestre in Corralejo",
+        "en": "San Silvestre in Corralejo",
+        "es": "San Silvestre de Corralejo"
+      },
+      "text": {
+        "de": "Fünf Kilometer in fünf Runden, viele laufen verkleidet. Die Kinderläufe beginnen um 12:15 Uhr.",
+        "en": "Five kilometres in five laps, and many run in costume. The children’s races start at 12.15 pm.",
+        "es": "Cinco kilómetros en cinco vueltas, y mucha gente corre disfrazada. Las carreras infantiles empiezan a las 12:15 h."
+      },
+      "url": "https://www.sansilvestrecorralejo.com/reglamento/",
+      "source": "San Silvestre Corralejo",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "en-busca-de-la-magia",
+      "kind": "show",
+      "start": "2026-12-28",
+      "spanish": true,
+      "town": "Pájara",
+      "title": {
+        "de": "En busca de la magia",
+        "en": "En busca de la magia",
+        "es": "En busca de la magia"
+      },
+      "text": {
+        "de": "Musikalische Show im Weihnachtsprogramm der Gemeinde Pájara. Ort und Uhrzeit sind noch nicht genannt.",
+        "en": "A musical show in the Christmas programme of Pájara. Place and time have not been announced yet.",
+        "es": "Espectáculo musical del programa navideño de Pájara. El lugar y la hora aún no se han anunciado."
+      },
+      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "silvester-sued",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "towns": [
+        "Pájara",
+        "Morro Jable"
+      ],
+      "title": {
+        "de": "Silvester im Süden",
+        "en": "New Year’s Eve in the south",
+        "es": "Fin de Año en el sur"
+      },
+      "text": {
+        "de": "„Campanadas al solajero“ in Pájara und eine Party in Morro Jable mit La Banda del Cuco, Nuevo Klan und Kandela. Uhrzeiten sind noch nicht genannt.",
+        "en": "“Campanadas al solajero” in Pájara and a party in Morro Jable with La Banda del Cuco, Nuevo Klan and Kandela. Times have not been announced yet.",
+        "es": "Campanadas al solajero en Pájara y fiesta en Morro Jable con La Banda del Cuco, Nuevo Klan y Kandela. Las horas aún no se han anunciado."
+      },
+      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "quadrantiden",
+      "kind": "sky",
+      "start": "2027-01-03",
+      "end": "2027-01-04",
+      "to": "07:00",
+      "clock": {
+        "de": "Höhepunkt gegen 3:30 Uhr",
+        "en": "Peak around 3.30 am",
+        "es": "Máximo hacia las 3:30 h"
+      },
+      "price": 0,
+      "title": {
+        "de": "Sternschnuppen: die Quadrantiden",
+        "en": "Shooting stars: the Quadrantids",
+        "es": "Estrellas fugaces: las cuadrántidas"
+      },
+      "text": {
+        "de": "In der Nacht auf Montag. Der Mond ist nur schmal beleuchtet, am meisten siehst du weit weg von Lichtern.",
+        "en": "In the night to Monday. The Moon is only a thin crescent, and you see most far away from lights.",
+        "es": "En la madrugada del lunes. La Luna estará poco iluminada; se ven mejor lejos de las luces."
+      },
+      "url": "https://astronomia.ign.es/cuadrantidas",
+      "source": "Instituto Geográfico Nacional",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "reyes-puerto",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "price": 0,
+      "kids": true,
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige",
+        "en": "Three Kings parade",
+        "es": "Cabalgata de Reyes"
+      },
+      "text": {
+        "de": "Die Könige ziehen mit Wagen, Musik und Tanz durch die Inselhauptstadt und werfen Bonbons. Die Uhrzeit ist noch nicht genannt.",
+        "en": "The Three Kings cross the island capital with floats, music and dance and throw sweets. The time has not been announced yet.",
+        "es": "Los Reyes Magos recorren la capital con carrozas, música y danzas y lanzan caramelos. La hora aún no se ha anunciado."
+      },
+      "url": "https://www.visitfuerteventura.com/eventos/fuerteventura/cabalgata-de-reyes-del-puerto-del-rosario/",
+      "source": "Patronato de Turismo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "reyes-sued",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "kids": true,
+      "towns": [
+        "La Lajita",
+        "Pájara",
+        "Morro Jable",
+        "Costa Calma"
+      ],
+      "title": {
+        "de": "Die Heiligen Drei Könige im Süden",
+        "en": "The Three Kings in the south",
+        "es": "Los Reyes Magos en el sur"
+      },
+      "text": {
+        "de": "Vormittags in La Lajita, Cardón und Ajuy, nachmittags in Toto, Pájara, Morro Jable und Costa Calma.",
+        "en": "In the morning in La Lajita, Cardón and Ajuy, in the afternoon in Toto, Pájara, Morro Jable and Costa Calma.",
+        "es": "Por la mañana en La Lajita, Cardón y Ajuy; por la tarde en Toto, Pájara, Morro Jable y Costa Calma."
+      },
+      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "el-peso-del-tiempo",
+      "kind": "art",
+      "start": "2026-11-04",
+      "end": "2027-01-04",
+      "venue": "Espacio de las Artes Pepe Dámaso",
+      "town": "Pájara",
+      "title": {
+        "de": "El peso del tiempo",
+        "en": "El peso del tiempo",
+        "es": "El peso del tiempo"
+      },
+      "text": {
+        "de": "Bilder von Giovanni Fabra aus Vulkansand und anderen Materialien der Natur.",
+        "en": "Pictures by Giovanni Fabra made with volcanic sand and other natural materials.",
+        "es": "Pinturas de Giovanni Fabra con arena volcánica y otros materiales naturales."
+      },
+      "url": "https://www.visitfuerteventura.com/eventos/fuerteventura/exposicion-el-peso-del-tiempo-de-giovanni-fabra/",
+      "source": "Patronato de Turismo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "canarian-pop-up",
+      "kind": "art",
+      "start": "2026-11-17",
+      "end": "2027-01-17",
+      "venue": "Blooming Studio",
+      "town": "Lajares",
+      "title": {
+        "de": "TheCanarian Pop-Up!",
+        "en": "TheCanarian Pop-Up!",
+        "es": "TheCanarian Pop-Up!"
+      },
+      "text": {
+        "de": "Laden auf Zeit mit Illustrationen von den Kanaren, dazu vier Ausstellungen und vier Workshops.",
+        "en": "A temporary shop with illustrations from the Canaries, plus four exhibitions and four workshops.",
+        "es": "Tienda temporal con ilustración de Canarias, cuatro exposiciones y cuatro talleres."
+      },
+      "url": "https://www.visitfuerteventura.com/eventos/fuerteventura/thecanarian-pop-up/",
+      "source": "Patronato de Turismo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "feaga-2027",
+      "kind": "fair",
+      "start": "2027-04-15",
+      "end": "2027-04-18",
+      "kids": true,
+      "venue": "Granja Experimental",
+      "town": "Pozo Negro",
+      "title": {
+        "de": "FEAGA, die Landwirtschaftsmesse",
+        "en": "FEAGA, the farming fair",
+        "es": "FEAGA, la feria agrícola"
+      },
+      "text": {
+        "de": "Die große Messe der Bauern und Viehzüchter. 2026 kamen rund 45.000 Menschen.",
+        "en": "The big fair of the island’s farmers and livestock breeders. About 45,000 people came in 2026.",
+        "es": "La gran feria de la agricultura y la ganadería. En 2026 acudieron cerca de 45.000 personas."
+      },
+      "url": "https://www.cabildofuer.es/cabildo/%ef%bb%bffeaga-2026-reune-a-cerca-de-45-000-personas-con-alta-participacion-de-publico-y-del-sector/",
+      "source": "Cabildo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pole-meisterschaft",
+      "kind": "sport",
+      "start": "2027-05-14",
+      "end": "2027-05-16",
+      "town": "Corralejo",
+      "title": {
+        "de": "Spanische Meisterschaft Pole & Aerial Sports",
+        "en": "Spanish Pole & Aerial Sports Championship",
+        "es": "Campeonato de España Pole y Aerial Sports y Arts"
+      },
+      "text": {
+        "de": "Drei Tage Wettkampf in Akrobatik an der Stange und in der Luft.",
+        "en": "Three days of competition in pole and aerial acrobatics.",
+        "es": "Tres días de competición de acrobacias en barra y aéreas."
+      },
+      "url": "https://www.cabildofuer.es/cabildo/agenda/campeonato-de-espana-pole-y-aerial-sports-y-arts-2027/",
+      "source": "Cabildo de Fuerteventura",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sonnenfinsternis-2027",
+      "kind": "sky",
+      "start": "2027-08-02",
+      "from": "08:34",
+      "to": "10:45",
+      "price": 0,
+      "title": {
+        "de": "Sonnenfinsternis",
+        "en": "Solar eclipse",
+        "es": "Eclipse de Sol"
+      },
+      "text": {
+        "de": "Der Mond verdeckt 78 Prozent der Sonne, am meisten um 9:36 Uhr. Schau nur mit geprüfter Finsternisbrille hin.",
+        "en": "The Moon covers 78 per cent of the Sun, most of it at 9.36 am. Only look with certified eclipse glasses.",
+        "es": "La Luna tapa el 78 % del Sol, con el máximo a las 9:36 h. Mira solo con gafas de eclipse homologadas."
+      },
+      "url": "https://eclipses.ign.es/src/img/eclipse-27/infografia/35017_Puerto_del_Rosario_Las_Palmas.jpg",
+      "source": "Instituto Geográfico Nacional",
+      "checked": "2026-12-23"
+    }
+  ],
+  "weekly": [
+    {
+      "place": "la-oliva",
+      "days": [
+        2,
+        5
+      ],
+      "from": "10:00",
+      "to": "14:00",
+      "town": "La Oliva",
+      "text": {
+        "de": "Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse neben dem Schwimmbad.",
+        "en": "Crafts, mojo sauces, jams, fruit and vegetables next to the swimming pool.",
+        "es": "Artesanía, mojos, mermeladas, fruta y verdura junto a la piscina."
+      }
+    },
+    {
+      "place": "biosfera",
+      "days": [
+        6
+      ],
+      "clock": {
+        "de": "vormittags",
+        "en": "in the morning",
+        "es": "por la mañana"
+      },
+      "town": "Puerto del Rosario",
+      "text": {
+        "de": "Obst, Gemüse, Käse, Honig und Öl direkt von den Höfen der Insel, an der Busstation.",
+        "en": "Fruit, vegetables, cheese, honey and oil straight from the island’s farms, at the bus station.",
+        "es": "Fruta, verdura, queso, miel y aceite de las fincas de la isla, en la estación de guaguas."
+      }
+    },
+    {
+      "place": "lajita",
+      "days": [
+        7
+      ],
+      "town": "La Lajita",
+      "text": {
+        "de": "Über 80 Stände mit Kunsthandwerk, Erzeugnissen der Insel und Gebäck, sagt der Betreiber. Beim Tierpark Oasis Wildlife.",
+        "en": "More than 80 stalls with crafts, island produce and pastries, says the operator. Next to the Oasis Wildlife park.",
+        "es": "Más de 80 puestos de artesanía, productos de la isla y repostería, según el organizador. Junto al parque Oasis Wildlife."
+      }
+    }
+  ],
+  "holidays": [
+    {
+      "day": "2026-12-25",
+      "de": "Weihnachten",
+      "en": "Christmas Day",
+      "es": "Natividad del Señor"
+    },
+    {
+      "day": "2027-01-01",
+      "de": "Neujahr",
+      "en": "New Year’s Day",
+      "es": "Año Nuevo"
+    },
+    {
+      "day": "2027-01-06",
+      "de": "Heilige Drei Könige",
+      "en": "Epiphany",
+      "es": "Epifanía del Señor"
+    },
+    {
+      "day": "2027-03-25",
+      "de": "Gründonnerstag",
+      "en": "Maundy Thursday",
+      "es": "Jueves Santo"
+    },
+    {
+      "day": "2027-03-26",
+      "de": "Karfreitag",
+      "en": "Good Friday",
+      "es": "Viernes Santo"
+    },
+    {
+      "day": "2027-05-01",
+      "de": "Tag der Arbeit",
+      "en": "Labour Day",
+      "es": "Fiesta del Trabajo"
+    },
+    {
+      "day": "2027-05-30",
+      "de": "Tag der Kanaren",
+      "en": "Canary Islands Day",
+      "es": "Día de Canarias"
+    },
+    {
+      "day": "2027-08-16",
+      "de": "Mariä Himmelfahrt (verlegt)",
+      "en": "Assumption Day (moved)",
+      "es": "Asunción de la Virgen (trasladada)"
+    },
+    {
+      "day": "2027-09-17",
+      "de": "Inselfeiertag Virgen de la Peña",
+      "en": "Island holiday Virgen de la Peña",
+      "es": "Virgen de la Peña, fiesta insular"
+    },
+    {
+      "day": "2027-10-12",
+      "de": "Spanischer Nationalfeiertag",
+      "en": "Spanish National Day",
+      "es": "Fiesta Nacional de España"
+    },
+    {
+      "day": "2027-11-01",
+      "de": "Allerheiligen",
+      "en": "All Saints’ Day",
+      "es": "Todos los Santos"
+    },
+    {
+      "day": "2027-12-06",
+      "de": "Tag der Verfassung",
+      "en": "Constitution Day",
+      "es": "Día de la Constitución"
+    },
+    {
+      "day": "2027-12-08",
+      "de": "Mariä Empfängnis",
+      "en": "Immaculate Conception",
+      "es": "Inmaculada Concepción"
+    },
+    {
+      "day": "2027-12-25",
+      "de": "Weihnachten",
+      "en": "Christmas Day",
+      "es": "Natividad del Señor"
+    }
+  ],
+  "towns": {
+    "Antigua": [
+      28.4233,
+      -14.0148
+    ],
+    "Betancuria": [
+      28.425,
+      -14.0573
+    ],
+    "Caleta de Fuste": [
+      28.3983,
+      -13.8602
+    ],
+    "Corralejo": [
+      28.7289,
+      -13.8646
+    ],
+    "Costa Calma": [
+      28.1608,
+      -14.2301
+    ],
+    "El Cotillo": [
+      28.6815,
+      -14.0112
+    ],
+    "Gran Tarajal": [
+      28.2128,
+      -14.0217
+    ],
+    "La Ampuyenta": [
+      28.4635,
+      -13.995
+    ],
+    "La Lajita": [
+      28.1834,
+      -14.152
+    ],
+    "La Oliva": [
+      28.611,
+      -13.9281
+    ],
+    "Lajares": [
+      28.6802,
+      -13.9341
+    ],
+    "Morro Jable": [
+      28.0508,
+      -14.352
+    ],
+    "Pájara": [
+      28.3508,
+      -14.1072
+    ],
+    "Pozo Negro": [
+      28.3239,
+      -13.8963
+    ],
+    "Puerto del Rosario": [
+      28.4992,
+      -13.8607
+    ],
+    "Tetir": [
+      28.5315,
+      -13.9345
+    ],
+    "Tuineje": [
+      28.3256,
+      -14.046
+    ]
+  },
+  "venues": {
+    "Palacio de Formacion y Congresos": "Palacio de Formación y Congresos",
+    "Ermita de San Pedro Alcantara de Ampuyenta": "Ermita de San Pedro de Alcántara"
+  }
+}
