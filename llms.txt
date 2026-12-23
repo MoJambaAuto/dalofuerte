@@ -124,6 +124,16 @@
 - [Playa de La Lajita](https://dalofuerte.de/de/orte/lajita-playa/): Ruhiger Strand vor dem Fischerdorf La Lajita, mit dunklem Sand und Steinen. Wenig Betrieb, keine Aufsicht.
 - [Mirador de Vallebrón](https://dalofuerte.de/de/orte/mirador-vallebron/): Aussichtspunkt über dem Tal von Vallebrón im Norden. Am schönsten am Abend, wenn die Sonne hinter dem Berg Tindaya untergeht. Mit Parkplatz.
 - [Volcán de Bayuyo](https://dalofuerte.de/de/orte/bayuyo/): Vulkan mit zwei Kratern bei Lajares im Norden. Ein markierter Weg von rund 4 Kilometern führt hin, gute eineinhalb Stunden, mittelschwer.
+- [El Hierro (Surfen)](https://dalofuerte.de/de/orte/el-hierro/): Die bekannteste Surfwelle der Insel bricht bei Majanicho über Lavagestein. Schnell, hohl und nur für Geübte. Gute Zeit: September bis Mai.
+- [Bristol, Shooting Gallery (Surfen)](https://dalofuerte.de/de/orte/shooting-gallery/): Surfwelle gleich bei Corralejo, sogar vom Ort aus zu sehen. Sie bricht über Lavagestein und ist nur für Geübte. Im Winter ist sie am besten.
+- [Flag Beach (Kitesurfen)](https://dalofuerte.de/de/orte/flag-beach/): Kitestrand bei Corralejo mit Blick auf Lobos. Sandiger Grund und leichter Einstieg, auch für Anfänger. Kiteschulen gibt es in Corralejo.
+- [Playa El Burro (Kitesurfen)](https://dalofuerte.de/de/orte/el-burro/): Ruhiger Kite- und Bodyboardstrand südlich von Corralejo. Für Sprünge beliebt, vor der Küste liegt ein Lavariff. Im Sommer weht der beste Wind.
+- [El Cotillo](https://dalofuerte.de/de/orte/el-cotillo/): Fischerdorf im Nordwesten mit kleinem Hafen, Fischlokalen und Surfschulen. Südlich brechen die Wellen, im Norden liegen ruhige Lagunen.
+- [Betancuria](https://dalofuerte.de/de/orte/betancuria/): Die alte Hauptstadt, 1404 gegründet und im Tal versteckt, zum Schutz vor Piraten. Kleine Gassen, die Kirche Santa María und zwei Museen.
+- [Pozo Negro](https://dalofuerte.de/de/orte/pozo-negro/): Stilles Fischerdorf an der Ostküste mit dunklem Strand und zwei Lokalen am Wasser. Das Tal dahinter ist von einem alten Lavastrom bedeckt.
+- [Las Playitas](https://dalofuerte.de/de/orte/las-playitas/): Fischerdorf im Südosten mit weißen Häusern, Promenade und frischem Fisch. Daneben liegt ein langer dunkler Strand für Wassersport.
+- [El Puertito (Insel Lobos)](https://dalofuerte.de/de/orte/puertito-lobos/): Eine Handvoll weißer Fischerhäuser auf der Insel Lobos, dazwischen klare Naturbecken zum Schnorcheln. Genehmigung vorher online holen.
+- [Aguas Verdes](https://dalofuerte.de/de/orte/aguas-verdes/): Unberührte Naturbecken an der rauen Westküste. Schön zum Schauen, zum Baden stuft das Tourismusamt sie wegen starker Wellen als gefährlich ein.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, tan tranquilas como una piscina según el Patronato de Turismo. Con rampas y pasarelas hasta la arena.
@@ -187,6 +197,16 @@
 - [Playa de La Lajita](https://dalofuerte.de/es/lugares/lajita-playa/): Playa tranquila frente al pueblo pesquero de La Lajita, de arena oscura y piedras. Poca gente, sin vigilancia.
 - [Mirador de Vallebrón](https://dalofuerte.de/es/lugares/mirador-vallebron/): Mirador sobre el valle de Vallebrón, en el norte. Lo mejor es el atardecer, cuando el sol se oculta tras la montaña de Tindaya. Con aparcamiento.
 - [Volcán de Bayuyo](https://dalofuerte.de/es/lugares/bayuyo/): Volcán con dos cráteres cerca de Lajares, en el norte. Un sendero señalizado de unos 4 kilómetros, de dificultad media y hora y media.
+- [El Hierro (surf)](https://dalofuerte.de/es/lugares/el-hierro/): La ola más famosa de la isla rompe junto a Majanicho sobre roca volcánica. Rápida, hueca y solo para expertos. Buena época: septiembre a mayo.
+- [Bristol, Shooting Gallery (surf)](https://dalofuerte.de/es/lugares/shooting-gallery/): Ola a un paso de Corralejo, visible incluso desde el pueblo. Rompe sobre roca volcánica y es solo para expertos. En invierno está en su mejor momento.
+- [Flag Beach (kitesurf)](https://dalofuerte.de/es/lugares/flag-beach/): Playa de kitesurf en Corralejo, frente a la isla de Lobos. Fondo de arena y entrada fácil, también para principiantes. Hay escuelas en Corralejo.
+- [Playa El Burro (kitesurf)](https://dalofuerte.de/es/lugares/el-burro/): Playa tranquila de kitesurf y bodyboard al sur de Corralejo. Buena para saltos, con un arrecife volcánico delante. El mejor viento, en verano.
+- [El Cotillo](https://dalofuerte.de/es/lugares/el-cotillo/): Pueblo pesquero del noroeste con un pequeño muelle, restaurantes de pescado y escuelas de surf. Olas al sur y lagunas tranquilas al norte.
+- [Betancuria](https://dalofuerte.de/es/lugares/betancuria/): La antigua capital, fundada en 1404 y escondida en un valle para protegerse de los piratas. Calles tranquilas, la iglesia de Santa María y dos museos.
+- [Pozo Negro](https://dalofuerte.de/es/lugares/pozo-negro/): Pueblo marinero y tranquilo de la costa este, con playa oscura y dos restaurantes junto al mar. El valle está cubierto por una antigua colada de lava.
+- [Las Playitas](https://dalofuerte.de/es/lugares/las-playitas/): Pueblo pesquero del sudeste con casas blancas, paseo marítimo y pescado fresco. Al lado, una extensa playa de arena volcánica para deportes náuticos.
+- [El Puertito de Lobos](https://dalofuerte.de/es/lugares/puertito-lobos/): Un puñado de casas blancas de pescadores en el islote de Lobos, con piscinas naturales para hacer snorkel. Pide antes la autorización por internet.
+- [Aguas Verdes](https://dalofuerte.de/es/lugares/aguas-verdes/): Charcos naturales en la brava costa oeste. Preciosos para mirar, pero el Patronato de Turismo los clasifica como peligrosos por el fuerte oleaje.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water that the tourist board calls as calm as a swimming pool. Ramps and walkways lead onto the sand.
@@ -250,6 +270,16 @@
 - [La Lajita beach](https://dalofuerte.de/en/places/lajita-playa/): Quiet beach in front of the fishing village of La Lajita, with dark sand and stones. Few people, no lifeguards.
 - [Mirador de Vallebrón](https://dalofuerte.de/en/places/mirador-vallebron/): A viewpoint above the Vallebrón valley in the north. It is at its best in the evening, when the sun sets behind Tindaya mountain. With parking.
 - [Volcán de Bayuyo](https://dalofuerte.de/en/places/bayuyo/): A volcano with two craters near Lajares in the north. A marked trail of about 4 kilometres leads there, roughly an hour and a half, medium grade.
+- [El Hierro (surfing)](https://dalofuerte.de/en/places/el-hierro/): The island's most famous surf wave breaks near Majanicho over lava rock. Fast, hollow and for experienced surfers only. Good from September to May.
+- [Bristol, Shooting Gallery (surfing)](https://dalofuerte.de/en/places/shooting-gallery/): A surf wave right by Corralejo, visible even from the town. It breaks over lava rock and suits experienced surfers only. It is at its best in winter.
+- [Flag Beach (kitesurfing)](https://dalofuerte.de/en/places/flag-beach/): A kitesurfing beach near Corralejo, facing the islet of Lobos. Sandy bottom and an easy way in, for beginners too. Corralejo has kite schools.
+- [Playa El Burro (kitesurfing)](https://dalofuerte.de/en/places/el-burro/): A quiet beach for kitesurfing and bodyboarding south of Corralejo. Popular for jumps, with a lava reef offshore. The best wind blows in summer.
+- [El Cotillo](https://dalofuerte.de/en/places/el-cotillo/): A fishing village in the north-west with a small harbour, fish restaurants and surf schools. Waves to the south, calm lagoons to the north.
+- [Betancuria](https://dalofuerte.de/en/places/betancuria/): The old capital, founded in 1404 and hidden in a valley for protection from pirates. Quiet lanes, the church of Santa María and two museums.
+- [Pozo Negro](https://dalofuerte.de/en/places/pozo-negro/): A quiet fishing village on the east coast with a dark beach and two restaurants by the water. An old lava flow covers the valley behind it.
+- [Las Playitas](https://dalofuerte.de/en/places/las-playitas/): A fishing village in the south-east with white houses, a promenade and fresh fish. Next to it lies a long dark beach for water sports.
+- [El Puertito (Lobos islet)](https://dalofuerte.de/en/places/puertito-lobos/): A handful of white fishermen's houses on the islet of Lobos, with clear natural pools for snorkelling. Get your permit online beforehand.
+- [Aguas Verdes](https://dalofuerte.de/en/places/aguas-verdes/): Untouched rock pools on the rugged west coast. Lovely to look at, but the tourist board rates them as dangerous because of the strong waves.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
