@@ -213,6 +213,7 @@
       "kind": "family",
       "start": "2026-12-26",
       "end": "2026-12-27",
+      "to": "14:30",
       "clock": {
         "de": "Sa 10 bis 20 Uhr, So 10 bis 14:30 Uhr",
         "en": "Sat 10 am to 8 pm, Sun 10 am to 2.30 pm",
@@ -235,7 +236,7 @@
       },
       "url": "https://www.cabildofuer.es/cabildo/agenda/ftv-game-party/",
       "source": "Cabildo de Fuerteventura",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "san-silvestre-corralejo",
@@ -309,9 +310,9 @@
       "end": "2027-01-04",
       "to": "07:00",
       "clock": {
-        "de": "Höhepunkt gegen 3:30 Uhr",
-        "en": "Peak around 3.30 am",
-        "es": "Máximo hacia las 3:30 h"
+        "de": "Nacht zum 4. Januar, Höhepunkt gegen 3:30 Uhr",
+        "en": "Night before 4 January, peak around 3.30 am",
+        "es": "Madrugada del 4 de enero, máximo hacia las 3:30 h"
       },
       "price": 0,
       "title": {
@@ -320,13 +321,13 @@
         "es": "Estrellas fugaces: las cuadrántidas"
       },
       "text": {
-        "de": "In der Nacht auf Montag. Der Mond ist nur schmal beleuchtet, am meisten siehst du weit weg von Lichtern.",
-        "en": "In the night to Monday. The Moon is only a thin crescent, and you see most far away from lights.",
+        "de": "In der Nacht von Sonntag auf Montag. Der Mond ist nur schmal beleuchtet, am meisten siehst du weit weg von Lichtern.",
+        "en": "In the night from Sunday to Monday. The Moon is only a thin crescent, and you see most far away from lights.",
         "es": "En la madrugada del lunes. La Luna estará poco iluminada; se ven mejor lejos de las luces."
       },
       "url": "https://astronomia.ign.es/cuadrantidas",
       "source": "Instituto Geográfico Nacional",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "reyes-puerto",
