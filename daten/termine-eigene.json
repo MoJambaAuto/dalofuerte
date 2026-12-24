@@ -152,13 +152,13 @@
         "es": "Belén Gigante"
       },
       "text": {
-        "de": "Die größte Krippe der Kanaren, sagt die Stadt. Sie steht im Barranco Pilón neben dem Busbahnhof.",
-        "en": "The biggest nativity scene in the Canaries, says the town. It stands in the Barranco Pilón next to the bus station.",
-        "es": "El belén más grande de Canarias, según el Ayuntamiento, en el Barranco Pilón, junto a la estación de guaguas."
+        "de": "Die größte Krippe der Kanaren, sagt die Stadt. Sie steht im Barranco Pilón neben dem Busbahnhof. Andere Zeiten für Feiertage nennt sie nicht.",
+        "en": "The biggest nativity scene in the Canaries, says the town. It stands in the Barranco Pilón next to the bus station. It lists no other hours for public holidays.",
+        "es": "El belén más grande de Canarias, según el Ayuntamiento, en el Barranco Pilón, junto a la estación de guaguas. No indica otro horario para los festivos."
       },
       "url": "https://www.puertodelrosario.org/puerto-del-rosario-inaugura-el-belen-gigante-mas-grande-de-canarias/",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "krippe-lichtshow",
@@ -279,7 +279,7 @@
       },
       "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "silvester-sued",
@@ -301,7 +301,7 @@
       },
       "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "quadrantiden",
@@ -373,7 +373,7 @@
       },
       "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-23"
+      "checked": "2026-12-24"
     },
     {
       "id": "el-peso-del-tiempo",

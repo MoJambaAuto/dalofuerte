@@ -69,10 +69,10 @@
 - [Day trips on Fuerteventura](https://dalofuerte.de/en/help/day-trips/): Nine day trips on Fuerteventura: Lobos island, the dunes, a volcanic crater, Betancuria, Ajuy, Cofete. What to expect, what to know first and where to find guided tours.
 
 ## Orte und Sehenswürdigkeiten auf Fuerteventura (de-DE)
-- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo mit türkisfarbenem Wasser, laut Tourismusamt so ruhig wie ein Schwimmbecken. Mit Rampen und Stegen bis in den Sand.
+- [Corralejo Viejo](https://dalofuerte.de/de/orte/corralejo-viejo/): Stadtstrand in Corralejo mit türkisfarbenem Wasser, meist mit wenig Wellen. Mit Rampen und Stegen bis in den Sand.
 - [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Neun Kilometer heller Sandstrand vor den größten Dünen der Kanaren: Die Grandes Playas liegen im Naturpark Corralejo im Nordosten der Insel.
-- [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht mit weißem Sand bei El Cotillo: Ein Riff in Hufeisenform hält die Wellen ab, das Wasser ist ruhig. Mit Rettungsschwimmern und Parkplatz.
-- [La Guirra](https://dalofuerte.de/de/orte/guirra/): 700 Meter weißer Sand bei Caleta de Fuste. Das Meer ist laut Tourismusamt so ruhig, dass Kinder den ganzen Tag gefahrlos planschen können.
+- [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht mit weißem Sand bei El Cotillo: Ein Riff in Hufeisenform hält die Wellen ab, das Wasser ist meist ruhig. Mit Rettungsschwimmern und Parkplatz.
+- [La Guirra](https://dalofuerte.de/de/orte/guirra/): 700 Meter weißer Sand bei Caleta de Fuste. Das Meer ist hier meist ruhig, darum kommen gern Familien mit kleinen Kindern.
 - [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Strand in einer Bucht in Caleta de Fuste, zehn Minuten vom Flughafen: heller Sand, viel Service und eine Promenade. Vor dem Baden auf die Flagge schauen.
 - [Costa Calma](https://dalofuerte.de/de/orte/costa-calma/): Zwei Kilometer weißer Sand und türkisfarbenes, ruhiges Wasser im Süden der Insel, mit Rettungsschwimmern. Im Südteil wird bei Wind gesurft.
 - [Sotavento](https://dalofuerte.de/de/orte/sotavento/): Rund neun Kilometer heller Sand in Jandía und der bekannteste Strand der Insel. Eine Sandbank bildet eine Lagune, in der viele Windsurfen und Kiten lernen.
@@ -150,12 +150,14 @@
 - [Skulpturen in Puerto del Rosario](https://dalofuerte.de/de/orte/skulpturen-puerto/): Über 100 Skulpturen stehen in den Straßen der Inselhauptstadt. Ein Museum unter freiem Himmel, kostenlos und zu jeder Tageszeit.
 - [Windmühle von Tefía](https://dalofuerte.de/de/orte/molino-tefia/): Eine der 23 geschützten Windmühlen der Insel, frei in der kargen Ebene. Gleich nebenan liegt das Freilichtmuseum La Alcogida.
 - [Casa de los Coroneles](https://dalofuerte.de/de/orte/casa-coroneles/): Das mächtige Herrenhaus der Inselobersten in La Oliva. Derzeit wegen Bauarbeiten geschlossen, von außen trotzdem sehenswert.
+- [Las Calderas bei Lajares](https://dalofuerte.de/de/orte/las-calderas/): Eine Kette junger Vulkane im Norden, von der Insel Lobos bis zur Montaña Colorada. Markierte Wege führen ab Lajares zwischen die runden Krater.
+- [Antigua](https://dalofuerte.de/de/orte/antigua/): Alter Ort in der Mitte der Insel, umgeben von Windmühlen. Am Käsemuseum steht eine große Mühle, in der Korn für Gofio gemahlen wurde.
 
 ## Lugares de interés en Fuerteventura (es-ES)
-- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, tan tranquilas como una piscina según el Patronato de Turismo. Con rampas y pasarelas hasta la arena.
+- [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, casi siempre con poco oleaje. Con rampas y pasarelas hasta la arena.
 - [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Nueve kilómetros de playas de arena clara junto a las dunas más grandes de Canarias: las Grandes Playas, en el Parque Natural de Corralejo.
-- [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de arena blanca junto a El Cotillo: un arrecife en forma de herradura frena las olas y el agua está tranquila. Con socorristas y aparcamiento.
-- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Setecientos metros de arena blanca junto a Caleta de Fuste. Según el Patronato de Turismo, el mar es tan tranquilo que los niños chapotean sin peligro.
+- [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de arena blanca junto a El Cotillo: un arrecife en forma de herradura frena las olas y el agua suele estar tranquila. Con socorristas y aparcamiento.
+- [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Setecientos metros de arena blanca junto a Caleta de Fuste. El mar suele estar tranquilo, por eso gusta a las familias con niños.
 - [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): Playa en una bahía de Caleta de Fuste, a diez minutos del aeropuerto: arena rubia, buenos servicios y paseo marítimo. Antes de bañarte, mira la bandera.
 - [Costa Calma](https://dalofuerte.de/es/lugares/costa-calma/): Dos kilómetros de arena blanca y aguas turquesas y tranquilas en el sur de la isla, con socorristas. En la zona sur se practica surf cuando hay viento.
 - [Sotavento](https://dalofuerte.de/es/lugares/sotavento/): Unos nueve kilómetros de arena rubia en Jandía y la playa más conocida de la isla. Una barra de arena forma una laguna ideal para iniciarse en windsurf y kite.
@@ -233,12 +235,14 @@
 - [Parque Escultórico de Puerto del Rosario](https://dalofuerte.de/es/lugares/skulpturen-puerto/): Más de 100 esculturas en las calles de la capital de la isla. Un museo al aire libre, gratuito y a cualquier hora del día.
 - [Molino de Tefía](https://dalofuerte.de/es/lugares/molino-tefia/): Uno de los 23 molinos protegidos de la isla, en plena llanura árida. Al lado está el Ecomuseo de La Alcogida, con sus casas tradicionales.
 - [Casa de los Coroneles](https://dalofuerte.de/es/lugares/casa-coroneles/): La imponente casona de los coroneles en La Oliva. Cerrada por obras hasta nuevo aviso, pero merece la pena verla por fuera.
+- [Las Calderas, junto a Lajares](https://dalofuerte.de/es/lugares/las-calderas/): Una cadena de volcanes jóvenes en el norte, desde el islote de Lobos hasta Montaña Colorada. Desde Lajares salen senderos señalizados.
+- [Antigua](https://dalofuerte.de/es/lugares/antigua/): Pueblo histórico en el centro de la isla, rodeado de molinos de viento. Junto al Museo del Queso Majorero hay un gran molino de gofio.
 
 ## Places to see on Fuerteventura (en-GB)
-- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water that the tourist board calls as calm as a swimming pool. Ramps and walkways lead onto the sand.
+- [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water, mostly with few waves. Ramps and walkways lead onto the sand.
 - [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): Nine kilometres of pale sandy beach beside the largest dunes in the Canary Islands: the Grandes Playas in Corralejo Natural Park in the north-east.
-- [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): A white sand cove by El Cotillo: a horseshoe-shaped reef holds back the waves, so the water is calm. With lifeguards and parking close by.
-- [La Guirra](https://dalofuerte.de/en/places/guirra/): 700 metres of white sand next to Caleta de Fuste. The tourist board says the sea is so calm that children can splash about all day without danger.
+- [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): A white sand cove by El Cotillo: a horseshoe-shaped reef holds back the waves, so the water is usually calm. With lifeguards and parking close by.
+- [La Guirra](https://dalofuerte.de/en/places/guirra/): 700 metres of white sand next to Caleta de Fuste. The sea is usually calm here, so families with small children like it.
 - [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): A beach in a bay at Caleta de Fuste, ten minutes from the airport: golden sand, good facilities and a seafront promenade. Check the flag before you swim.
 - [Costa Calma](https://dalofuerte.de/en/places/costa-calma/): Two kilometres of white sand and calm turquoise water in the south of the island, with lifeguards. The southern end is for surfing when the wind is up.
 - [Sotavento](https://dalofuerte.de/en/places/sotavento/): About nine kilometres of golden sand in Jandía and the island's best-known beach. A sandbar forms a lagoon where many learn to windsurf and kite.
@@ -316,6 +320,8 @@
 - [Sculptures in Puerto del Rosario](https://dalofuerte.de/en/places/skulpturen-puerto/): More than 100 sculptures stand in the streets of the island's capital. An open-air museum, free of charge at any time of day.
 - [Tefía windmill](https://dalofuerte.de/en/places/molino-tefia/): One of the island's 23 protected windmills, out on the bare plain. The open-air museum La Alcogida is right next to it.
 - [Casa de los Coroneles](https://dalofuerte.de/en/places/casa-coroneles/): The mighty manor house of the island's colonels in La Oliva. Closed for building works until further notice, but still worth seeing from outside.
+- [Las Calderas near Lajares](https://dalofuerte.de/en/places/las-calderas/): A chain of young volcanoes in the north, from the islet of Lobos to Montaña Colorada. Marked trails lead from Lajares between the round craters.
+- [Antigua](https://dalofuerte.de/en/places/antigua/): An old village in the middle of the island, surrounded by windmills. A big mill once used to grind grain for gofio stands at the cheese museum.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
