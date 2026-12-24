@@ -73,7 +73,7 @@
 - [Dunas de Corralejo](https://dalofuerte.de/de/orte/dunas/): Neun Kilometer heller Sandstrand vor den größten Dünen der Kanaren: Die Grandes Playas liegen im Naturpark Corralejo im Nordosten der Insel.
 - [La Concha, El Cotillo](https://dalofuerte.de/de/orte/concha/): Bucht mit weißem Sand bei El Cotillo: Ein Riff in Hufeisenform hält die Wellen ab, das Wasser ist ruhig. Mit Rettungsschwimmern und Parkplatz.
 - [La Guirra](https://dalofuerte.de/de/orte/guirra/): 700 Meter weißer Sand bei Caleta de Fuste. Das Meer ist laut Tourismusamt so ruhig, dass Kinder den ganzen Tag gefahrlos planschen können.
-- [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Strand in einer Bucht in Caleta de Fuste, zehn Minuten vom Flughafen: heller Sand, laut Tourismusamt ruhiges Wasser das ganze Jahr und eine Promenade.
+- [Playa del Castillo](https://dalofuerte.de/de/orte/castillo/): Strand in einer Bucht in Caleta de Fuste, zehn Minuten vom Flughafen: heller Sand, viel Service und eine Promenade. Vor dem Baden auf die Flagge schauen.
 - [Costa Calma](https://dalofuerte.de/de/orte/costa-calma/): Zwei Kilometer weißer Sand und türkisfarbenes, ruhiges Wasser im Süden der Insel, mit Rettungsschwimmern. Im Südteil wird bei Wind gesurft.
 - [Sotavento](https://dalofuerte.de/de/orte/sotavento/): Rund neun Kilometer heller Sand in Jandía und der bekannteste Strand der Insel. Eine Sandbank bildet eine Lagune, in der viele Windsurfen und Kiten lernen.
 - [Butihondo](https://dalofuerte.de/de/orte/butihondo/): Fast drei Kilometer goldener Sand nördlich von Morro Jable, mit ruhigem, türkisfarbenem Wasser. Der Strand ist in Abschnitte geteilt und bleibt ruhig.
@@ -156,7 +156,7 @@
 - [Dunas de Corralejo](https://dalofuerte.de/es/lugares/dunas/): Nueve kilómetros de playas de arena clara junto a las dunas más grandes de Canarias: las Grandes Playas, en el Parque Natural de Corralejo.
 - [La Concha, El Cotillo](https://dalofuerte.de/es/lugares/concha/): Cala de arena blanca junto a El Cotillo: un arrecife en forma de herradura frena las olas y el agua está tranquila. Con socorristas y aparcamiento.
 - [La Guirra](https://dalofuerte.de/es/lugares/guirra/): Setecientos metros de arena blanca junto a Caleta de Fuste. Según el Patronato de Turismo, el mar es tan tranquilo que los niños chapotean sin peligro.
-- [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): Playa en una bahía de Caleta de Fuste, a diez minutos del aeropuerto: arena rubia, aguas tranquilas todo el año según el Patronato de Turismo y paseo marítimo.
+- [Playa del Castillo](https://dalofuerte.de/es/lugares/castillo/): Playa en una bahía de Caleta de Fuste, a diez minutos del aeropuerto: arena rubia, buenos servicios y paseo marítimo. Antes de bañarte, mira la bandera.
 - [Costa Calma](https://dalofuerte.de/es/lugares/costa-calma/): Dos kilómetros de arena blanca y aguas turquesas y tranquilas en el sur de la isla, con socorristas. En la zona sur se practica surf cuando hay viento.
 - [Sotavento](https://dalofuerte.de/es/lugares/sotavento/): Unos nueve kilómetros de arena rubia en Jandía y la playa más conocida de la isla. Una barra de arena forma una laguna ideal para iniciarse en windsurf y kite.
 - [Butihondo](https://dalofuerte.de/es/lugares/butihondo/): Casi tres kilómetros de arena dorada al norte de Morro Jable, con aguas turquesas y tranquilas. La playa se divide en tramos y conserva zonas de calma.
@@ -239,7 +239,7 @@
 - [Dunas de Corralejo](https://dalofuerte.de/en/places/dunas/): Nine kilometres of pale sandy beach beside the largest dunes in the Canary Islands: the Grandes Playas in Corralejo Natural Park in the north-east.
 - [La Concha, El Cotillo](https://dalofuerte.de/en/places/concha/): A white sand cove by El Cotillo: a horseshoe-shaped reef holds back the waves, so the water is calm. With lifeguards and parking close by.
 - [La Guirra](https://dalofuerte.de/en/places/guirra/): 700 metres of white sand next to Caleta de Fuste. The tourist board says the sea is so calm that children can splash about all day without danger.
-- [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): A beach in a bay at Caleta de Fuste, ten minutes from the airport: golden sand, water the tourist board calls calm all year, and a seafront promenade.
+- [Playa del Castillo](https://dalofuerte.de/en/places/castillo/): A beach in a bay at Caleta de Fuste, ten minutes from the airport: golden sand, good facilities and a seafront promenade. Check the flag before you swim.
 - [Costa Calma](https://dalofuerte.de/en/places/costa-calma/): Two kilometres of white sand and calm turquoise water in the south of the island, with lifeguards. The southern end is for surfing when the wind is up.
 - [Sotavento](https://dalofuerte.de/en/places/sotavento/): About nine kilometres of golden sand in Jandía and the island's best-known beach. A sandbar forms a lagoon where many learn to windsurf and kite.
 - [Butihondo](https://dalofuerte.de/en/places/butihondo/): Almost three kilometres of golden sand north of Morro Jable, with calm turquoise water. The beach is split into stretches and stays peaceful.
