@@ -8,10 +8,11 @@ const KINDS={beach:[S.kinds.beach[0],S.kinds.beach[1],'<path d="M3 9c2.200 0 2.2
   market:[S.kinds.market[0],S.kinds.market[1],'<path d="M4 10h16l-1.600 9H5.600zM8.500 10l3.500-5.500L15.500 10"/>'],
   sea:[S.kinds.sea[0],S.kinds.sea[1],'<path d="M12 14.500c-.300-2.700-.900-4.300-1.800-5.800C7.700 9.700 4.500 8.700 3 5c3.500-1.200 7 .300 9 3.800 2-3.500 5.500-5 9-3.800-1.500 3.700-4.700 4.700-7.200 3.700-.900 1.500-1.500 3.100-1.800 5.800z"/><path d="M3 19c2.200 0 2.200 1.500 4.500 1.500S9.800 19 12 19s2.200 1.500 4.500 1.500S18.800 19 21 19"/>'],
   shop:[S.kinds.shop[0],S.kinds.shop[1],'<path d="M3.500 5h2.300l2.200 10h9.500l2-7H7"/><circle cx="9.500" cy="18.500" r="1.300"/><circle cx="16.500" cy="18.500" r="1.300"/>'],
+  events:[K.events.ask,K.events.tag,'<path d="M4 7.500a2 2 0 012-2h12a2 2 0 012 2V18a2 2 0 01-2 2H6a2 2 0 01-2-2zM4 10.500h16M8.500 3v4M15.500 3v4"/>'],
   travel:[S.kinds.travel[0],S.kinds.travel[1],'<path d="M10.500 21l1.500-6-5 1.500-1 2.500H4l1-4-1-4h2l1 2.500 5 1.500-1.500-6h2.500l3.500 6h3.500a1.500 1.500 0 010 3H15.500L12 21z"/>']};
 /* Ein Ratgeber zeigt die Karte mit ?nur=<ids>: nur diese Orte, ohne Kopf, Filter und Leiste (siehe src/components/LiveMap.astro) */
 const NUR=new Set((new URLSearchParams(location.search).get('nur')||'').split(',').filter(Boolean)), EMBED=NUR.size>0;
-const hidden=p=>EMBED?!NUR.has(p.id):p.k==='shop'||p.k==='travel';
+const hidden=p=>EMBED?!NUR.has(p.id):p.k==='shop'||p.k==='travel'||p.k==='events';
 const RAY='<path d="M12 3.500l8.500 7.500-8.500 4.500L3.500 11z"/><path d="M12 15.500c0 2.500.500 4 2 5.500"/>';
 const SWIM='<circle cx="17.500" cy="6.500" r="2"/><path d="M4 13.500l5-3.500 4 3.500 4.500-1.500"/><path d="M3 18.500c2.200 0 2.200 1.500 4.500 1.500s2.300-1.500 4.500-1.500 2.200 1.500 4.500 1.500 2.300-1.500 4.500-1.500"/>';
 const NOSWIM=SWIM+'<path d="M4.500 3.500l15 17" stroke-width="2.400"/>';
@@ -90,7 +91,7 @@ function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
-  addMarkers(); addLife(); zoomClass(); declutter();
+  addMarkers(); ready=true; addLife(); zoomClass(); declutter();
   /* Aufruf von einer Ort-Seite (?o=<id>) öffnet gleich diesen Ort */
   const want=PLACES.find(p=>p.id===new URLSearchParams(location.search).get('o'));
   if(want) setTimeout(()=>select(want),350); else setTimeout(()=>overview(2800),350);
@@ -156,7 +157,8 @@ function placeTowns(){
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
 /* Markierungen und Ortsnamen */
-const marks=new Map(); let current=null, filter=null;
+const marks=new Map(); let current=null, filter=null, ready=false;
+const off=p=>p!==current&&(filter?p.k!==filter:hidden(p));
 /* Die Bibliothek prüft sonst für jede Marke zehnmal je Sekunde, ob ein Berg sie verdeckt, und liest dafür jedes Mal das Bild
    aus dem Grafikspeicher zurück. Das bremst Laden und Ziehen am stärksten (gemessen 13.12.2026). Die Insel ist flach genug:
    Marken bleiben immer sichtbar. */
@@ -171,14 +173,26 @@ function addMarkers(){
     new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([lon,lat]).addTo(map);
   }
   towns.sort((a,b)=>a.rank-b.rank);
-  for(const p of PLACES){
-    const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':'')+(hidden(p)?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
+  PLACES.forEach(addMark);
+}
+function addMark(p){
+    if(p.k==='events') for(const t of towns) if(t.name===p.t) t.el.classList.add('ev');
+    const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':p.k==='events'?' events':'')+(TOWNS.some(t=>t[0]===p.t)?' named':'')+(off(p)?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
     el.innerHTML='<button class="mk-b" type="button" aria-label="'+p.t.replace(/"/g,'')+', '+KINDS[p.k][1]+(p.b==='calm'?', '+S.calm:p.b==='danger'?', '+S.danger:'')+'"><span class="mk-d">'+svg(bathIcon(p))+'</span></button><span class="mk-l"></span>';
     el.querySelector('.mk-l').textContent=p.t;
     el.querySelector('button').addEventListener('click',e=>{e.stopPropagation();select(p);});
     marks.set(p.id,{el,m:new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([p.lon,p.lat]).addTo(map)});
-  }
 }
+/* Termine kommen erst im Browser dazu und werden mit dem neuesten Kalender ersetzt (siehe MapPage.astro).
+   Solange ein Ort mit Terminen offen ist, bleibt alles stehen. */
+let waiting=null;
+if(!EMBED) K.setDates=list=>{
+  if(current&&current.k==='events'){ waiting=list; return; }
+  waiting=null; for(const t of towns) t.el.classList.remove('ev');
+  for(let i=PLACES.length;i--;) if(PLACES[i].k==='events'){ const old=marks.get(PLACES[i].id); if(old){old.m.remove();marks.delete(PLACES[i].id);} PLACES.splice(i,1); }
+  PLACES.push(...list);
+  if(ready){ list.forEach(addMark); declutter(); }
+};
 /* Wellen vor den Surfstränden, reine Zierde und nicht antippbar (Quelle: visitfuerteventura.com, Lagen der Strände: OpenStreetMap).
    Jede Stelle hat mehrere Lagen im Meer; placeTowns nimmt die erste, die weder Namen noch Punkte berührt. */
 const LIFE={ wv:[{a:0,at:[[28.762,-13.995],[28.77,-13.9514],[28.765,-14.02],[28.775,-13.93],[28.78,-13.99]]},{a:-90,at:[[28.7,-14.04],[28.7,-14.06],[28.652,-14.032],[28.68,-14.06],[28.62,-14.045],[28.72,-14.03]]},{a:-70,at:[[28.2165,-14.241],[28.24,-14.225]]}] };
@@ -190,21 +204,23 @@ function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=
     const m=new maplibregl.Marker({element:el,anchor:'center',opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})}).setLngLat([at[0][1],at[0][0]]).addTo(map);
     life.push({el,m,at,box:LIFEBOX[k]}); } }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist */
-function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',p!==current&&(filter?p.k!==filter:hidden(p))); declutter(); }
+function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',off(p)); root.classList.toggle('dated',filter==='events'); declutter(); }
 
 /* Ortskarte */
 const $=id=>document.getElementById(id);
 function select(p){
+  const dates=p.k==='events';
   if(current) marks.get(current.id).el.classList.remove('on');
   current=p; marks.get(p.id).el.classList.add('on'); applyFilter();
-  $('sK').innerHTML=svg(KINDS[p.k][2])+KINDS[p.k][1]; $('sK').style.setProperty('--c','var(--k-'+p.k+')');
+  $('sK').innerHTML=svg(KINDS[p.k][2])+KINDS[p.k][1]; $('sK').style.setProperty('--c','var(--k-'+p.k+')'); $('sK').classList.toggle('events',dates);
   $('sG').hidden=!p.sg; if(p.sg) $('sG').innerHTML=svg(KINDS.nature[2])+S.reserve;
   $('sT').textContent=p.t;
   const bb=$('sB'); bb.hidden=!p.b; bb.innerHTML=!p.b?'':(p.b==='calm'?'<span>'+svg(SWIM)+S.calm+'</span>':'<span class="no">'+svg(NOSWIM)+S.danger+'</span>')
     +(p.g===true?'<span class="pl">'+S.guard+'</span>':p.g===false?'<span class="pl">'+S.noguard+'</span>':'')+(p.b==='calm'?'<span class="pl">'+S.flag+'</span>':'');
   if(p.sp){bb.hidden=false;bb.innerHTML=p.sp.map(s=>'<span class="pl">'+s+'</span>').join('');}
   $('sD').textContent=p.d+(p.sg?' '+S.paths:'');
-  $('sR').hidden=p.k==='sea';
+  $('sD').hidden=dates; $('sE').hidden=$('sA').hidden=!dates; if(dates) listDates(p.dates);
+  $('sR').hidden=p.k==='sea'||dates;
   $('sO').hidden=!p.o; if(p.o){$('sOT').textContent=p.o[0]; $('sO').href=p.o[1];}
   const dest=p.q||p.lat+','+p.lon;
   $('sR').href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(dest);
@@ -214,7 +230,13 @@ function select(p){
   let hash=0; for(const ch of p.id) hash=(hash*31+ch.charCodeAt(0))%97;
   map.flyTo({center:[p.lon,p.lat],zoom:p.k==='sea'?10.600:11.900,pitch:p.k==='sea'?46:58,bearing:pose().bearing-25+hash%50,duration:calm?0:2600,curve:1.250,padding:phone?{top:70,bottom:h+10,left:0,right:0}:{top:0,bottom:0,left:440,right:0},essential:true});
 }
-function closeSheet(){ if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; applyFilter(); root.classList.remove('sel'); }
+/* Titel und Orte stammen zum Teil aus dem amtlichen Kalender: nur als Text einsetzen, nie als HTML */
+function listDates(dates){ const add=(tag,text,to)=>{const e=document.createElement(tag); e.textContent=text; to.append(e); return e;};
+  $('sE').replaceChildren(...dates.map(d=>{ const li=document.createElement('li'), a=document.createElement('a'), day=document.createElement('span'), txt=document.createElement('span');
+    a.href=d.href; day.className='day '+d.tone+(d.span?' span':''); d.when.forEach((w,i)=>w&&add(d.week||i===1?'b':'span',w,day));
+    const title=add('strong',d.title,txt); if(d.es) title.lang='es'; add('small',d.info,txt); a.append(day,txt); li.append(a); return li; }));
+  $('sE').scrollTop=0; }
+function closeSheet(){ if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; if(waiting) K.setDates(waiting); applyFilter(); root.classList.remove('sel'); }
 $('sX').addEventListener('click',closeSheet);
 if(EMBED) $('sM').target='_top';
 /* In der App öffnet „Mehr lesen“ den Ort in der App statt im Browser */
@@ -227,13 +249,11 @@ $('srcB').addEventListener('click',()=>{const o=$('src').classList.toggle('open'
 
 /* Filter */
 const chips=$('chips');
-function chip(label,k){const b=document.createElement('button');b.type='button';b.className='chip'+(k?'':' all');b.setAttribute('aria-pressed',String(filter===k));
+function chip(label,k){const b=document.createElement('button');b.type='button';b.className='chip'+(k?'':' all')+(k==='events'?' events':'');b.setAttribute('aria-pressed',String(filter===k));
   if(k){b.style.setProperty('--c','var(--k-'+k+')');b.innerHTML='<i></i>';} b.append(label);
   b.addEventListener('click',()=>{filter=k;applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
   chips.append(b);}
-/* Am Handy fehlt im Kopf der Platz für die Termine: dort steht der Weg vor den Filtern */
-{const a=document.createElement('a');a.className='chip dates';[a.textContent,a.href]=K.events;chips.append(a);}
-chip(S.all,null); for(const k of ['beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
+chip(S.all,null); for(const k of ['events','beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
 
 addEventListener('resize',()=>{ if(!root.classList.contains('moved')) overview(0); });
 if(window.ReactNativeWebView) document.documentElement.classList.add('app');
