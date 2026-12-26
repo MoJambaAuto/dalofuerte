@@ -102,10 +102,15 @@ export const nextFile = (before, events, now) => {
   return `{\n "stand": "${stand}",\n "quelle": "${origin}/eventos/",\n "termine": [\n${lines}\n ]\n}\n`;
 };
 
-async function load(today) {
+/** Asks from the day before: the source leaves out everything that ends on the day it is given, and a concert would
+ * disappear on the very day it takes place. readList drops what is over. */
+export const address = (now, page) =>
+  `${api}?per_page=50&ends_after=${new Date(now - day).toISOString().slice(0, 10)}&page=${page}`;
+
+async function load(now) {
   const events = [];
   for (let page = 1, pages = 1; page <= pages && page <= 10; page++) {
-    const answer = await fetch(`${api}?per_page=50&ends_after=${today}&page=${page}`, {
+    const answer = await fetch(address(now, page), {
       headers: { accept: 'application/json', 'user-agent': agent },
       signal: AbortSignal.timeout(30_000),
     });
@@ -123,10 +128,7 @@ async function main(file) {
   const before = await readFile(file, 'utf8').then(JSON.parse, () => null);
   const age = before ? (now - Date.parse(before.stand)) / day : Infinity;
   try {
-    const events = readList(
-      await load(now.toISOString().slice(0, 10)),
-      now.toISOString().slice(0, 10),
-    );
+    const events = readList(await load(now), now.toISOString().slice(0, 10));
     if (!events.length) throw new Error('empty list');
     if (!believable(before, events, now)) throw new Error('only ' + events.length + ' dates left');
     const text = nextFile(before, events, now);
