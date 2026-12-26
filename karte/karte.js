@@ -130,12 +130,37 @@ let tidy=0; const later=()=>{ if(!tidy) tidy=setTimeout(()=>{tidy=0;declutter();
 map.on('move',later); map.on('data',later); map.on('idle',later);
 map.on('rotate',()=>{$('north').firstElementChild.style.transform='rotate('+(-map.getBearing())+'deg)';});
 map.on('moveend',e=>{ if(e.originalEvent) root.classList.add('moved'); declutter(); });
-function declutter(){ /* Namen, die sich überdecken würden, bleiben aus; der gewählte Ort gewinnt */
-  const taken=[]; const list=[...marks.values()].sort((a,b)=>b.el.classList.contains('on')-a.el.classList.contains('on'));
-  for(const {el} of list){ const l=el.querySelector('.mk-l'); el.classList.remove('hid'); if(el.classList.contains('off'))continue;
-    const r=l.getBoundingClientRect(); const hit=taken.some(q=>r.left<q.right+6&&r.right>q.left-6&&r.top<q.bottom+4&&r.bottom>q.top-4);
-    if(hit) el.classList.add('hid'); else taken.push(r); }
-  placeTowns(); }
+const hits=(r,q,g)=>r.left<q.right+g&&r.right>q.left-g&&r.top<q.bottom+g&&r.bottom>q.top-g;
+const apart=(r,q)=>Math.hypot(Math.max(0,q.left-r.right,r.left-q.right),Math.max(0,q.top-r.bottom,r.top-q.bottom));
+const leaves=(r,f,g)=>r.left<f.left+g||r.right>f.right-g||r.top<f.top+g||r.bottom>f.bottom-g;
+/* Der sichtbare Teil der Karte. Die App legt ihre Ortskarte selbst darüber; was die verdeckt, steht seit K.fly als Rand fest. */
+const visible=()=>{ const held=K.show&&current?map.getPadding():FREE; return {left:held.left,right:W(),top:T0(),bottom:innerHeight-held.bottom}; };
+/* Was über der Karte liegt: Knöpfe und Ortskarte */
+const panels=()=>[...document.querySelectorAll('.chip,.pill,#north,#sheet')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect()).filter(r=>r.width>0);
+/* Der Name eines Ortes steht unter seinem Zeichen, sonst darüber, rechts oder links davon (Abstand: --gap in map.css). Er steht
+   dem eigenen Zeichen deutlich näher als jedem fremden, sonst läse man ihn beim Nachbarn; berühren sich zwei Zeichen, genügt der
+   gleiche Abstand. Findet er keinen freien Platz, bleibt er aus. Der gewählte Ort sucht zuerst und darf Zeichen überdecken.
+   Die anderen bleiben beim Schieben, wo sie stehen, solange dort Platz ist. */
+const SPOTS=[['',0,1],['up',0,-1],['rt',1,0],['lt',-1,0]];
+function declutter(){
+  const frame=visible(), taken=panels(), shown=EMBED||root.classList.contains('close');
+  const list=[...marks.values()].map(m=>m.el).filter(el=>!el.classList.contains('off')).map(el=>({el,on:el.classList.contains('on'),
+    sign:el.querySelector('.mk-d').getBoundingClientRect(),name:el.querySelector('.mk-l').getBoundingClientRect()})).sort((a,b)=>b.on-a.on);
+  const seen=list.filter(q=>hits(q.sign,frame,0)), clear=seen.filter(q=>!taken.some(t=>hits(q.sign,t,-8)));
+  for(const q of list){
+    const {el,on,sign,name}=q, x=(sign.left+sign.right)/2, y=(sign.top+sign.bottom)/2, gap=on?28:24;
+    const stay=!on&&shown&&SPOTS.find(([spot])=>spot&&el.classList.contains(spot));
+    let best=null;
+    if(clear.includes(q)&&(on||!el.matches('.events.named'))) for(const [spot,dx,dy] of stay?[stay,...SPOTS]:SPOTS){
+      const left=x+dx*gap-name.width*(1-dx)/2, top=y+dy*gap-name.height*(1-dy)/2, r={left,right:left+name.width,top,bottom:top+name.height};
+      let n=(leaves(r,frame,4)?1000:0)+(taken.some(t=>hits(r,t,4))?100:0);
+      for(const o of seen) if(o!==q&&apart(r,o.sign)<apart(r,sign)+(apart(sign,o.sign)?6:-1)) n+=hits(r,o.sign,2)?2:1;
+      if(!best||n<best.n) best={spot,r,n};
+      if(!n) break; }
+    const show=!!best&&best.n<(on?100:1); if(show) taken.push(best.r);
+    el.classList.toggle('hid',!show);
+    for(const [spot] of SPOTS) if(spot) el.classList.toggle(spot,show&&best.spot===spot); }
+  placeTowns(frame); }
 /* Ortsnamen stehen frei und dicht am Ort. Die beiden Standorte der App (Caleta de Fuste, Corralejo) fallen nie aus:
    sie wählen zuerst und dürfen dafür zweizeilig werden oder etwas abrücken. Über Land dunkle Schrift, über Meer helle. */
 const towns=[];
@@ -150,8 +175,7 @@ function isLand(ll){ if(!mask) return false;
   if(x<0||y<0||x>511||y>511) return false; const i=(y*512+x)*4; return mask[i]*256+mask[i+1]+mask[i+2]/256-32768>1; }
 function overLand(r){ try{ const c=map.getContainer().getBoundingClientRect();
     return [0.2,0.5,0.8].some(v=>[0.03,0.25,0.5,0.75,0.97].some(f=>isLand(flat(r.left-c.left+f*(r.right-r.left),r.top-c.top+v*(r.bottom-r.top))))); }catch(e){ return false; } }
-function placeTowns(){
-  const hits=(r,q,g)=>r.left<q.right+g&&r.right>q.left-g&&r.top<q.bottom+g&&r.bottom>q.top-g;
+function placeTowns(frame){
   const knobs=[...document.querySelectorAll('.chip,#north,.bar .pill')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
   const busy=[...document.querySelectorAll('.chips,.pill,#sheet')].map(e=>({r:e.getBoundingClientRect()})).filter(q=>q.r.width>0);
   const labels=root.classList.contains('close');
@@ -159,18 +183,18 @@ function placeTowns(){
     const sea=el.classList.contains('sea')&&!el.classList.contains('on');
     busy.push({r:el.querySelector('.mk-d').getBoundingClientRect(),sea:sea?el:null});
     if((labels||EMBED||el.classList.contains('on'))&&!el.classList.contains('hid')) busy.push({r:el.querySelector('.mk-l').getBoundingClientRect(),sea:sea?el:null}); }
-  const named=[];
+  const named=[], dots=towns.filter(t=>t.el.offsetParent!==null).map(t=>{const a=t.el.getBoundingClientRect(); return {l:t.label,r:{left:a.left-5,right:a.left+5,top:a.top-5,bottom:a.top+5}};});
   for(const t of towns){ const l=t.label; l.classList.remove('none');
     if(t.el.offsetParent===null) continue;
-    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>W()||a.top<T0()||a.top>innerHeight){l.classList.add('none');continue;}
+    const a=t.el.getBoundingClientRect(); if(!hits(a,frame,0)){l.classList.add('none');continue;}
     const tries=[]; for(const far of t.key?[0,1,2]:[0,1]) for(const two of t.two?[0,1]:[0]) for(const s of t.sides) tries.push([s,two,far]);
     let ok=false;
     /* Die Standorte bekommen weitere Durchgänge: erst weicht ein Meer-Zeichen (es kommt beim Hineinzoomen wieder), dann ein anderer Ortsname */
     for(const pass of t.key?[0,1,2]:[0]){
       for(const [s,two,far] of tries){ l.className='town s-'+s+(two?' two':'')+(far?' far'+far:''); l.textContent=two?t.two:t.name; const r=l.getBoundingClientRect();
-        if(r.left<6||r.right>W()-6||r.top<T0()+6||r.bottom>innerHeight-6||knobs.some(q=>hits(r,q,3))) continue;
+        if(leaves(r,frame,6)||knobs.some(q=>hits(r,q,3))) continue;
         if(busy.some(q=>!q.gone&&hits(r,q.r,2)&&!(pass&&q.sea))) continue;
-        if(pass<2&&named.some(q=>hits(r,q.r,3))) continue;
+        if(pass<2&&(named.some(q=>hits(r,q.r,3))||dots.some(d=>d.l!==l&&hits(r,d.r,1)))) continue;
         for(const q of busy) if(q.sea&&!q.gone&&hits(r,q.r,3)){ q.sea.classList.add('cov'); for(const o of busy) if(o.sea===q.sea) o.gone=true; }
         for(const q of named.filter(q=>hits(r,q.r,3))){ q.l.classList.add('none'); named.splice(named.indexOf(q),1); }
         named.push({r,l});ok=true;l.classList.toggle('land',overLand(r));break; }
@@ -180,7 +204,7 @@ function placeTowns(){
   const c0=map.getContainer().getBoundingClientRect(), set=[];
   for(const w of life){ let free=null, fr=null;
     for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
-      if(rs.some(r=>r.left<4||r.right>W()-4||r.top<T0()+4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
+      if(rs.some(r=>leaves(r,frame,4)||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
     w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
