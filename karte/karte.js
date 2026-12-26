@@ -82,7 +82,10 @@ const W=()=>root.clientWidth;
 /* Ein quer gehaltenes Handy: breit, aber wenig Höhe. */
 const flatPhone=()=>!EMBED&&innerWidth>innerHeight&&innerHeight<480;
 const pad=()=>EMBED?{top:40,bottom:40,left:30,right:30}:flatPhone()?{top:8,bottom:8,left:8,right:8}:innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
-const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
+/* Was die Bibliothek selbst anzeigt oder vorlesen lässt, käme sonst auf Englisch. */
+const locale=Object.fromEntries(Object.entries({'Map.Title':S.map,'CooperativeGesturesHandler.WindowsHelpText':S.scroll,
+  'CooperativeGesturesHandler.MacHelpText':S.scrollMac,'CooperativeGesturesHandler.MobileHelpText':S.fingers}).filter(([,text])=>text));
+const map=new maplibregl.Map({container:'map',locale,style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
   maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,cooperativeGestures:EMBED,dragRotate:true,pitchWithRotate:true,fadeDuration:200,pixelRatio:Math.min(window.devicePixelRatio||1,2)});
 map.touchZoomRotate.enable(); map.keyboard.enable();
 /* Die Insel ist lang und schmal. Am aufrecht gehaltenen Handy steht sie im Bild, am quer gehaltenen liegt sie, sonst zeigt Norden nach oben. */
@@ -137,27 +140,28 @@ const leaves=(r,f,g)=>r.left<f.left+g||r.right>f.right-g||r.top<f.top+g||r.botto
 const visible=()=>{ const held=K.show&&current?map.getPadding():FREE; return {left:held.left,right:W(),top:T0(),bottom:innerHeight-held.bottom}; };
 /* Was über der Karte liegt: Knöpfe und Ortskarte */
 const panels=()=>[...document.querySelectorAll('.chip,.pill,#north,#sheet')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect()).filter(r=>r.width>0);
-/* Der Name eines Ortes steht unter seinem Zeichen, sonst darüber, rechts oder links davon (Abstand: --gap in map.css). Er steht
+/* Der Name eines Ortes steht unter seinem Zeichen, sonst darüber, rechts, links oder schräg davon (--gap und --lean in map.css). Er steht
    dem eigenen Zeichen deutlich näher als jedem fremden, sonst läse man ihn beim Nachbarn; berühren sich zwei Zeichen, genügt der
-   gleiche Abstand. Findet er keinen freien Platz, bleibt er aus. Der gewählte Ort sucht zuerst und darf Zeichen überdecken.
+   gleiche Abstand. Findet er keinen solchen Platz, bleibt er aus. Der gewählte Ort sucht zuerst und nimmt den besten freien Platz.
    Die anderen bleiben beim Schieben, wo sie stehen, solange dort Platz ist. */
-const SPOTS=[['',0,1],['up',0,-1],['rt',1,0],['lt',-1,0]];
+const SPOTS=[['',0,1],['up',0,-1],['rt',1,0],['lt',-1,0],['dr',1,1],['dl',-1,1],['ur',1,-1],['ul',-1,-1]];
 function declutter(){
   const frame=visible(), taken=panels(), shown=EMBED||root.classList.contains('close');
   const list=[...marks.values()].map(m=>m.el).filter(el=>!el.classList.contains('off')).map(el=>({el,on:el.classList.contains('on'),
     sign:el.querySelector('.mk-d').getBoundingClientRect(),name:el.querySelector('.mk-l').getBoundingClientRect()})).sort((a,b)=>b.on-a.on);
   const seen=list.filter(q=>hits(q.sign,frame,0)), clear=seen.filter(q=>!taken.some(t=>hits(q.sign,t,-8)));
   for(const q of list){
-    const {el,on,sign,name}=q, x=(sign.left+sign.right)/2, y=(sign.top+sign.bottom)/2, gap=on?28:24;
+    const {el,on,sign,name}=q, x=(sign.left+sign.right)/2, y=(sign.top+sign.bottom)/2, gap=on?28:24, lean=14;
     const stay=!on&&shown&&SPOTS.find(([spot])=>spot&&el.classList.contains(spot));
     let best=null;
     if(clear.includes(q)&&(on||!el.matches('.events.named'))) for(const [spot,dx,dy] of stay?[stay,...SPOTS]:SPOTS){
-      const left=x+dx*gap-name.width*(1-dx)/2, top=y+dy*gap-name.height*(1-dy)/2, r={left,right:left+name.width,top,bottom:top+name.height};
-      let n=(leaves(r,frame,4)?1000:0)+(taken.some(t=>hits(r,t,4))?100:0);
-      for(const o of seen) if(o!==q&&apart(r,o.sign)<apart(r,sign)+(apart(sign,o.sign)?6:-1)) n+=hits(r,o.sign,2)?2:1;
+      const left=x+dx*(dy?-lean:gap)-name.width*(1-dx)/2, top=y+dy*gap-name.height*(1-dy)/2, r={left,right:left+name.width,top,bottom:top+name.height};
+      if(leaves(r,frame,4)||taken.some(t=>hits(r,t,4))||seen.some(o=>o!==q&&hits(r,o.sign,2))) continue;
+      let n=0;
+      for(const o of seen) if(o!==q) n+=Math.max(0,apart(r,sign)+(apart(sign,o.sign)?6:-1)-apart(r,o.sign));
       if(!best||n<best.n) best={spot,r,n};
       if(!n) break; }
-    const show=!!best&&best.n<(on?100:1); if(show) taken.push(best.r);
+    const show=!!best&&(on||!best.n); if(show) taken.push(best.r);
     el.classList.toggle('hid',!show);
     for(const [spot] of SPOTS) if(spot) el.classList.toggle(spot,show&&best.spot===spot); }
   placeTowns(frame); }
@@ -215,6 +219,11 @@ const off=p=>p!==current&&(filter?p.k!==filter:hidden(p));
    aus dem Grafikspeicher zurück. Das bremst Laden und Ziehen am stärksten (gemessen 13.12.2026). Die Insel ist flach genug:
    Marken bleiben immer sichtbar. */
 maplibregl.Marker.prototype._updateOpacity=function(){};
+/* Die Bibliothek macht jede Marke zu einem Knopf namens „Map marker“. Vorleser nennen dann nur das und nicht den Ort, dessen
+   eigener Knopf darin steckt. */
+function put(el,lat,lon,options){
+  const m=new maplibregl.Marker({element:el,anchor:'center',...options}).setLngLat([lon,lat]).addTo(map);
+  el.removeAttribute('role'); el.removeAttribute('aria-label'); return m; }
 function addMarkers(){
   for(const [name,lat,lon,side,far] of TOWNS){
     const el=document.createElement('div'); el.className='town-a'+(far?' far':'');
@@ -222,7 +231,7 @@ function addMarkers(){
     const key=name==='Caleta de Fuste'||name==='Corralejo', mid=name.indexOf(' ',name.length/2-2);
     towns.push({el,label,name,key,two:mid>0?name.slice(0,mid)+'\n'+name.slice(mid+1):null,rank:name==='Puerto del Rosario'?0:key?1:far?3:2,
       sides:[...new Set([{r:'r',l:'l',b:'b',in:'t'}[side],...NEAR])]});
-    new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([lon,lat]).addTo(map);
+    put(el,lat,lon);
   }
   towns.sort((a,b)=>a.rank-b.rank);
   PLACES.forEach(addMark);
@@ -230,10 +239,10 @@ function addMarkers(){
 function addMark(p){
     if(p.k==='events') for(const t of towns) if(t.name===p.t) t.el.classList.add('ev');
     const el=document.createElement('div'); el.className='mk'+(p.k==='sea'?' sea':p.k==='events'?' events':'')+(TOWNS.some(t=>t[0]===p.t)?' named':'')+(off(p)?' off':''); el.style.setProperty('--c',p.b==='danger'?'var(--no)':'var(--k-'+p.k+')');
-    el.innerHTML='<button class="mk-b" type="button" aria-label="'+p.t.replace(/"/g,'')+', '+KINDS[p.k][1]+(p.b==='calm'?', '+S.calm:p.b==='danger'?', '+S.danger:'')+'"><span class="mk-d">'+svg(bathIcon(p))+'</span></button><span class="mk-l"></span>';
+    el.innerHTML='<button class="mk-b" type="button" aria-label="'+p.t.replace(/"/g,'')+', '+KINDS[p.k][1]+(p.b==='calm'?', '+S.calm:p.b==='danger'?', '+S.danger:'')+'"><span class="mk-d">'+svg(bathIcon(p))+'</span></button><span class="mk-l" aria-hidden="true"></span>';
     el.querySelector('.mk-l').textContent=p.t;
     el.querySelector('button').addEventListener('click',e=>{e.stopPropagation();select(p);});
-    marks.set(p.id,{el,m:new maplibregl.Marker({element:el,anchor:'center'}).setLngLat([p.lon,p.lat]).addTo(map)});
+    marks.set(p.id,{el,m:put(el,p.lat,p.lon)});
 }
 /* Termine kommen erst im Browser dazu und werden mit dem neuesten Kalender ersetzt (siehe MapPage.astro).
    Solange ein Ort mit Terminen offen ist, bleibt alles stehen. */
@@ -253,7 +262,7 @@ const LIFEHTML={
   wv:'<svg class="wv" viewBox="0 0 32 24"><path d="M4 6q4-3 8 0t8 0 8 0"/><path d="M2 12q4.500-3 9 0t9 0 9 0"/><path d="M5 18q4-3 8 0t8 0 6 0"/></svg>' };
 const life=[];
 function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=document.createElement('div'); el.className='life lf-'+k; el.setAttribute('aria-hidden','true'); el.innerHTML=LIFEHTML[k];
-    const m=new maplibregl.Marker({element:el,anchor:'center',opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})}).setLngLat([at[0][1],at[0][0]]).addTo(map);
+    const m=put(el,...at[0],{opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})});
     life.push({el,m,at,box:LIFEBOX[k]}); } }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist. Wer schon tippt, während die Karte noch lädt, bekommt seine Auswahl
    mit den Marken (addMark), deshalb darf hier eine Marke fehlen. */

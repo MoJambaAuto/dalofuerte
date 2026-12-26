@@ -140,7 +140,7 @@
 - [Bristol, Shooting Gallery (Surfen)](https://dalofuerte.de/de/orte/shooting-gallery/): Surfwelle gleich bei Corralejo, sogar vom Ort aus zu sehen. Sie bricht über Lavagestein und ist nur für Geübte. Im Winter ist sie am besten.
 - [Flag Beach (Kitesurfen)](https://dalofuerte.de/de/orte/flag-beach/): Kitestrand bei Corralejo mit Blick auf Lobos. Sandiger Grund und leichter Einstieg, auch für Anfänger. Kiteschulen gibt es in Corralejo.
 - [Playa El Burro (Kitesurfen)](https://dalofuerte.de/de/orte/el-burro/): Ruhiger Kite- und Bodyboardstrand südlich von Corralejo. Für Sprünge beliebt, vor der Küste liegt ein Lavariff. Im Sommer weht der beste Wind.
-- [El Cotillo](https://dalofuerte.de/de/orte/el-cotillo/): Fischerdorf im Nordwesten mit kleinem Hafen, Fischlokalen und Surfschulen. Südlich brechen die Wellen, im Norden liegen ruhige Lagunen.
+- [El Cotillo](https://dalofuerte.de/de/orte/el-cotillo/): Fischerdorf im Nordwesten mit kleinem Hafen, Fischlokalen und Surfschulen. Im Süden brechen die Wellen, im Norden liegen helle Buchten.
 - [Betancuria](https://dalofuerte.de/de/orte/betancuria/): Die alte Hauptstadt, 1404 gegründet und im Tal versteckt, zum Schutz vor Piraten. Kleine Gassen, die Kirche Santa María und zwei Museen.
 - [Pozo Negro](https://dalofuerte.de/de/orte/pozo-negro/): Stilles Fischerdorf an der Ostküste mit dunklem Strand und zwei Lokalen am Wasser. Das Tal dahinter ist von einem alten Lavastrom bedeckt.
 - [Las Playitas](https://dalofuerte.de/de/orte/las-playitas/): Fischerdorf im Südosten mit weißen Häusern, Promenade und frischem Fisch. Daneben liegt ein langer dunkler Strand für Wassersport.
@@ -161,6 +161,13 @@
 - [Markt in Costa Calma](https://dalofuerte.de/de/orte/mercadillo-costa-calma/): Mittwochs und sonntags auf dem Fußweg El Palmeral, zum Teil im Schatten. Die Gemeinde nennt 9 bis 14 Uhr. Komm früh, dann ist es noch angenehm kühl.
 - [Morro del Humilladero](https://dalofuerte.de/de/orte/morro-humilladero/): Fußförmige Zeichen der Ureinwohner im Fels, im Kiefernwald bei Betancuria. Tafeln erklären sie, neue Wege führen dich mit Abstand daran vorbei.
 - [Kalköfen von La Guirra](https://dalofuerte.de/de/orte/kalkoefen-guirra/): Alte Kalköfen direkt an der Promenade bei Caleta de Fuste. Hier wurde früher Kalk gebrannt. Das Denkmal ist geschützt, schau es dir nur von außen an.
+- [Playa Blanca, Puerto del Rosario](https://dalofuerte.de/de/orte/playa-blanca/): Der längste Strand der Inselhauptstadt, stadtnah und mit Dünen dahinter. Er bekam 2026 die Blaue Flagge und hat Stege, Schatten und Duschen.
+- [Puerto Lajas](https://dalofuerte.de/de/orte/puerto-lajas/): Strand in einem alten Fischerort nördlich von Puerto del Rosario. 2026 mit Blauer Flagge und im Verzeichnis der barrierefreien Strände.
+- [Playa de Los Pozos](https://dalofuerte.de/de/orte/los-pozos/): Stadtstrand mitten in Puerto del Rosario. Seine Flaggen tragen Zeichen, damit auch Farbenblinde erkennen, ob das Baden erlaubt ist.
+- [Las Caletillas, El Matorral](https://dalofuerte.de/de/orte/las-caletillas/): Naturnaher Strand beim Flughafen, den die Stadt gerettet hat: Früher fuhren hier Autos, heute halten gepflanzte Büsche den Sand fest.
+- [Los Molinos](https://dalofuerte.de/de/orte/los-molinos/): Kleiner Fischerort mit naturnahem Strand an der Westküste. Im Winter ist die See hier oft stark, dann ist es ein Ort zum Schauen.
+- [Playa de Jarugo](https://dalofuerte.de/de/orte/jarugo/): Der wildeste Strand der Gemeinde Puerto del Rosario, weit weg von allen Orten. Das Meer ist hier laut Stadt gefährlich. Zum Schauen, nicht zum Baden.
+- [Wanderweg Vallebrón](https://dalofuerte.de/de/orte/vallebron-weg/): Von Tindaya durch das Tal von Vallebrón bis Tefía: knapp 16 Kilometer, fünf Stunden, schwer. Mit Blick auf den heiligen Berg der Ureinwohner.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, casi siempre con poco oleaje. Con rampas y pasarelas hasta la arena.
@@ -228,7 +235,7 @@
 - [Bristol, Shooting Gallery (surf)](https://dalofuerte.de/es/lugares/shooting-gallery/): Ola a un paso de Corralejo, visible incluso desde el pueblo. Rompe sobre roca volcánica y es solo para expertos. En invierno está en su mejor momento.
 - [Flag Beach (kitesurf)](https://dalofuerte.de/es/lugares/flag-beach/): Playa de kitesurf en Corralejo, frente a la isla de Lobos. Fondo de arena y entrada fácil, también para principiantes. Hay escuelas en Corralejo.
 - [Playa El Burro (kitesurf)](https://dalofuerte.de/es/lugares/el-burro/): Playa tranquila de kitesurf y bodyboard al sur de Corralejo. Buena para saltos, con un arrecife volcánico delante. El mejor viento, en verano.
-- [El Cotillo](https://dalofuerte.de/es/lugares/el-cotillo/): Pueblo pesquero del noroeste con un pequeño muelle, restaurantes de pescado y escuelas de surf. Olas al sur y lagunas tranquilas al norte.
+- [El Cotillo](https://dalofuerte.de/es/lugares/el-cotillo/): Pueblo pesquero del noroeste con un pequeño muelle, restaurantes de pescado y escuelas de surf. Olas al sur y calas de arena clara al norte.
 - [Betancuria](https://dalofuerte.de/es/lugares/betancuria/): La antigua capital, fundada en 1404 y escondida en un valle para protegerse de los piratas. Calles tranquilas, la iglesia de Santa María y dos museos.
 - [Pozo Negro](https://dalofuerte.de/es/lugares/pozo-negro/): Pueblo marinero y tranquilo de la costa este, con playa oscura y dos restaurantes junto al mar. El valle está cubierto por una antigua colada de lava.
 - [Las Playitas](https://dalofuerte.de/es/lugares/las-playitas/): Pueblo pesquero del sudeste con casas blancas, paseo marítimo y pescado fresco. Al lado, una extensa playa de arena volcánica para deportes náuticos.
@@ -249,6 +256,13 @@
 - [Mercadillo de Costa Calma](https://dalofuerte.de/es/lugares/mercadillo-costa-calma/): Miércoles y domingos en el paseo de El Palmeral, con zonas de sombra. El Ayuntamiento indica de 9 a 14 h. Ve temprano, cuando aún no aprieta el calor.
 - [Morro del Humilladero](https://dalofuerte.de/es/lugares/morro-humilladero/): Grabados en forma de pie de los antiguos habitantes, en el Pinar de Betancuria. Hay paneles y senderos que protegen el yacimiento.
 - [Hornos de Cal de La Guirra](https://dalofuerte.de/es/lugares/kalkoefen-guirra/): Antiguos hornos de cal junto al paseo, cerca de Caleta de Fuste. Aquí se producía cal. Es un monumento protegido: míralo solo desde fuera.
+- [Playa Blanca, Puerto del Rosario](https://dalofuerte.de/es/lugares/playa-blanca/): La playa más extensa de la capital, cerca del centro y con un pequeño campo de dunas. Bandera Azul en 2026, con pasarelas, sombra y duchas.
+- [Puerto Lajas](https://dalofuerte.de/es/lugares/puerto-lajas/): Playa de un antiguo enclave marinero al norte de Puerto del Rosario. Bandera Azul en 2026 e incluida en las guías de playas accesibles.
+- [Playa de Los Pozos](https://dalofuerte.de/es/lugares/los-pozos/): Playa urbana en pleno centro de Puerto del Rosario. Sus banderas llevan pictogramas para que las personas con daltonismo sepan si se permite el baño.
+- [Las Caletillas, El Matorral](https://dalofuerte.de/es/lugares/las-caletillas/): Playa semisalvaje junto al aeropuerto que el municipio recuperó: antes pasaban coches, hoy los tarajales y balancones sujetan la arena.
+- [Puertito de Los Molinos](https://dalofuerte.de/es/lugares/los-molinos/): Pequeño pueblo marinero con playa semisalvaje en la costa oeste. En invierno el mar pega fuerte: entonces es un lugar para mirar.
+- [Playa de Jarugo](https://dalofuerte.de/es/lugares/jarugo/): La playa más salvaje de Puerto del Rosario, lejos de cualquier pueblo. El mar es bravo y peligroso, según el Ayuntamiento. Mejor mirar que bañarse.
+- [Sendero de Vallebrón](https://dalofuerte.de/es/lugares/vallebron-weg/): De Tindaya a Tefía por el valle de Vallebrón: casi 16 kilómetros, cinco horas y dificultad alta, con vistas a la montaña sagrada de los majos.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water, mostly with few waves. Ramps and walkways lead onto the sand.
@@ -316,7 +330,7 @@
 - [Bristol, Shooting Gallery (surfing)](https://dalofuerte.de/en/places/shooting-gallery/): A surf wave right by Corralejo, visible even from the town. It breaks over lava rock and suits experienced surfers only. It is at its best in winter.
 - [Flag Beach (kitesurfing)](https://dalofuerte.de/en/places/flag-beach/): A kitesurfing beach near Corralejo, facing the islet of Lobos. Sandy bottom and an easy way in, for beginners too. Corralejo has kite schools.
 - [Playa El Burro (kitesurfing)](https://dalofuerte.de/en/places/el-burro/): A quiet beach for kitesurfing and bodyboarding south of Corralejo. Popular for jumps, with a lava reef offshore. The best wind blows in summer.
-- [El Cotillo](https://dalofuerte.de/en/places/el-cotillo/): A fishing village in the north-west with a small harbour, fish restaurants and surf schools. Waves to the south, calm lagoons to the north.
+- [El Cotillo](https://dalofuerte.de/en/places/el-cotillo/): A fishing village in the north-west with a small harbour, fish restaurants and surf schools. Waves to the south, pale sandy coves to the north.
 - [Betancuria](https://dalofuerte.de/en/places/betancuria/): The old capital, founded in 1404 and hidden in a valley for protection from pirates. Quiet lanes, the church of Santa María and two museums.
 - [Pozo Negro](https://dalofuerte.de/en/places/pozo-negro/): A quiet fishing village on the east coast with a dark beach and two restaurants by the water. An old lava flow covers the valley behind it.
 - [Las Playitas](https://dalofuerte.de/en/places/las-playitas/): A fishing village in the south-east with white houses, a promenade and fresh fish. Next to it lies a long dark beach for water sports.
@@ -337,6 +351,13 @@
 - [Costa Calma market](https://dalofuerte.de/en/places/mercadillo-costa-calma/): Wednesdays and Sundays on the El Palmeral walkway, partly in the shade. The council gives 9 am to 2 pm. Come early, while it is still pleasantly cool.
 - [Morro del Humilladero](https://dalofuerte.de/en/places/morro-humilladero/): Foot-shaped carvings by the first islanders, in the pine wood near Betancuria. Panels explain them and new paths lead you past at a safe distance.
 - [La Guirra lime kilns](https://dalofuerte.de/en/places/kalkoefen-guirra/): Old lime kilns right by the promenade near Caleta de Fuste. Lime was once made here. The monument is protected, so please look from the outside only.
+- [Playa Blanca, Puerto del Rosario](https://dalofuerte.de/en/places/playa-blanca/): The longest beach in the island capital, close to town with dunes behind it. It has a 2026 Blue Flag, walkways, shade and showers.
+- [Puerto Lajas](https://dalofuerte.de/en/places/puerto-lajas/): A beach in an old fishing village north of Puerto del Rosario. It has a 2026 Blue Flag and is listed in the guides to accessible beaches.
+- [Playa de Los Pozos](https://dalofuerte.de/en/places/los-pozos/): A town beach right in the centre of Puerto del Rosario. Its flags carry symbols, so that colour-blind people can tell whether swimming is allowed.
+- [Las Caletillas, El Matorral](https://dalofuerte.de/en/places/las-caletillas/): A semi-wild beach near the airport that the town rescued: cars once drove across it, today planted shrubs hold the sand in place.
+- [Los Molinos](https://dalofuerte.de/en/places/los-molinos/): A small fishing village with a semi-wild beach on the west coast. In winter the sea can be strong, so it is a place for watching.
+- [Playa de Jarugo](https://dalofuerte.de/en/places/jarugo/): The wildest beach in Puerto del Rosario, far from any village. The town calls the sea here rough and dangerous. Come to look, not to swim.
+- [Vallebrón trail](https://dalofuerte.de/en/places/vallebron-weg/): From Tindaya through the valley of Vallebrón to Tefía: almost 16 kilometres, five hours, hard. With views of the mountain sacred to the first islanders.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
