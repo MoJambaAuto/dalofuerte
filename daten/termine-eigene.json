@@ -492,13 +492,45 @@
         "2027-02-02",
         "2027-07-16"
       ],
-      "from": "10:00",
-      "to": "14:00",
+      "from": "09:00",
+      "to": "13:30",
+      "venue": "Mercado de las Tradiciones",
       "town": "La Oliva",
       "text": {
-        "de": "Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse neben dem Schwimmbad.",
-        "en": "Crafts, mojo sauces, jams, fruit and vegetables next to the swimming pool.",
-        "es": "Artesanía, mojos, mermeladas, fruta y verdura junto a la piscina."
+        "de": "Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse nahe dem Schwimmbad.",
+        "en": "Crafts, mojo sauces, jams, fruit and vegetables near the swimming pool.",
+        "es": "Artesanía, mojos, mermeladas, fruta y verdura cerca de la piscina."
+      }
+    },
+    {
+      "place": "morro-jable",
+      "days": [
+        4
+      ],
+      "from": "09:00",
+      "to": "14:00",
+      "venue": "Mercadillo Morro Jable",
+      "town": "Morro Jable",
+      "text": {
+        "de": "Wochenmarkt an der Avenida del Saladar, nahe am Strand. Laut Gemeinde ist auch montags Markt.",
+        "en": "Weekly market on Avenida del Saladar, near the beach. According to the council there is one on Mondays too.",
+        "es": "Mercadillo semanal en la Avenida del Saladar, cerca de la playa. Según el Ayuntamiento, también los lunes."
+      }
+    },
+    {
+      "place": "mercadillo-costa-calma",
+      "days": [
+        3,
+        7
+      ],
+      "from": "09:00",
+      "to": "14:00",
+      "venue": "Mercadillo de Costa Calma",
+      "town": "Costa Calma",
+      "text": {
+        "de": "Wochenmarkt auf dem Fußweg El Palmeral, zum Teil im Schatten. Früh ist es noch angenehm kühl.",
+        "en": "Weekly market on the El Palmeral walkway, partly in the shade. It is still pleasantly cool early on.",
+        "es": "Mercadillo semanal en el paseo de El Palmeral, con zonas de sombra. A primera hora aún no aprieta el calor."
       }
     },
     {
@@ -511,6 +543,7 @@
         "en": "in the morning",
         "es": "por la mañana"
       },
+      "venue": "Estación de Guaguas",
       "town": "Puerto del Rosario",
       "text": {
         "de": "Obst, Gemüse, Käse, Honig und Öl direkt von den Höfen der Insel, an der Busstation.",
@@ -523,6 +556,7 @@
       "days": [
         7
       ],
+      "venue": "Oasis Wildlife",
       "town": "La Lajita",
       "text": {
         "de": "Über 80 Stände mit Kunsthandwerk, Erzeugnissen der Insel und Gebäck, sagt der Betreiber. Beim Tierpark Oasis Wildlife.",

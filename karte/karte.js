@@ -1,6 +1,11 @@
-/* Reliefkarte von Fuerteventura. Daten kommen aus window.KARTE (siehe src/components/MapPage.astro). */
+/* Reliefkarte von Fuerteventura für die Website (src/components/MapPage.astro) und für die App (apps/mobile/map/pack.js).
+   Orte und Wörter kommen aus window.KARTE. Die App gibt dort außerdem mit:
+     tile(schlüssel)     Adresse einer Höhenkachel, denn sie hat alle Kacheln in der Datei
+     open                Ort, der gleich beim Öffnen gezeigt wird
+     show(id), hide()    ein Ort ist gewählt oder abgewählt; die App zeigt dazu ihre eigene Ortskarte statt der hiesigen
+     ready()             die Karte steht
+   Zurück bekommt sie KARTE.select(id), KARTE.fly(padding, view), KARTE.close() und KARTE.setDates(liste). */
 const K=window.KARTE, S=K.s, PLACES=K.places, HAVE=new Set(K.tiles);
-if(window.ReactNativeWebView) for(const p of PLACES) if(p.o) p.o[1]=p.o[1].replace('&src=web','&src=app');
 const KINDS={beach:[S.kinds.beach[0],S.kinds.beach[1],'<path d="M3 9c2.200 0 2.200 2 4.500 2s2.300-2 4.500-2 2.200 2 4.500 2 2.300-2 4.500-2M3 15c2.200 0 2.200 2 4.500 2s2.300-2 4.500-2 2.200 2 4.500 2 2.300-2 4.500-2"/>'],
   view:[S.kinds.view[0],S.kinds.view[1],'<path d="M2.500 12s3.500-6 9.500-6 9.500 6 9.500 6-3.500 6-9.500 6-9.500-6-9.500-6z"/><circle cx="12" cy="12" r="2.600"/>'],
   nature:[S.kinds.nature[0],S.kinds.nature[1],'<path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"/>'],
@@ -30,7 +35,8 @@ let deepTile;
 const blobBytes=c=>new Promise(r=>c.toBlob(b=>b.arrayBuffer().then(r),'image/png'));
 function deep(){ if(!deepTile){const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.fillStyle='rgb(114,84,0)';g.fillRect(0,0,256,256);deepTile=blobBytes(c);} return deepTile; }
 const cache=new Map();
-const raw=key=>fetch('/karte/t/'+key+'.png').then(r=>{if(!r.ok)throw new Error('tile '+key);return r.arrayBuffer()});
+const tileUrl=K.tile||(key=>'/karte/t/'+key+'.webp');
+const raw=key=>fetch(tileUrl(key)).then(r=>{if(!r.ok)throw new Error('tile '+key);return r.arrayBuffer()});
 function tile(key){ if(!cache.has(key)) cache.set(key, HAVE.has(key)?raw(key):deep()); return cache.get(key).then(b=>b.slice(0)); }
 const landCache=new Map();
 async function landTile(key){ /* Meer auf Höhe 0 glätten, damit das Relief nur die Insel formt */
@@ -45,7 +51,7 @@ const keyOf=u=>u.replace(/^[a-z]+:\/\/(?:[^/]*\/)?(\d+\/\d+\/\d+).*$/,'$1');
 maplibregl.addProtocol('full',async p=>({data:await tile(keyOf(p.url))}));
 maplibregl.addProtocol('land',async p=>{const k=keyOf(p.url); if(!landCache.has(k)) landCache.set(k,landTile(k)); return {data:(await landCache.get(k)).slice(0)};});
 const realFetch=window.fetch.bind(window);
-window.fetch=(u,o)=>{const s=typeof u==='string'?u:(u&&u.url)||''; if(s.startsWith('https://hoehen.invalid/')) return tile(keyOf(s)).then(b=>new Response(b,{headers:{'content-type':'image/png'}})); return realFetch(u,o);};
+window.fetch=(u,o)=>{const s=typeof u==='string'?u:(u&&u.url)||''; if(s.startsWith('https://hoehen.invalid/')) return tile(keyOf(s)).then(b=>new Response(b)); return realFetch(u,o);};
 const dem=new mlcontour.DemSource({url:'https://hoehen.invalid/{z}/{x}/{y}.png',encoding:'terrarium',maxzoom:12,worker:false,cacheSize:120});
 dem.setupMaplibre(maplibregl);
 /* Höhenlinien-Kacheln als Kopie abgeben, sonst sind sie beim zweiten Abruf leer */
@@ -71,30 +77,52 @@ const ISLAND=[[-14.510,28.045],[-13.810,28.770]];
 /* Bildpunkt → Länge/Breite auf Meereshöhe, ohne das Gelände aus dem Grafikspeicher zu lesen (für Land oder Meer unter einem Namen genau genug) */
 const flat=(x,y)=>map.transform.screenPointToLocation(new maplibregl.Point(x,y));
 const T0=()=>$('map').getBoundingClientRect().top;
-const pad=()=>EMBED?{top:40,bottom:40,left:30,right:30}:innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
+/* So breit ist die Seite. innerWidth wächst am Handy mit, sobald irgendetwas über den Rand ragt. */
+const W=()=>root.clientWidth;
+/* Ein quer gehaltenes Handy: breit, aber wenig Höhe. */
+const flatPhone=()=>!EMBED&&innerWidth>innerHeight&&innerHeight<480;
+const pad=()=>EMBED?{top:40,bottom:40,left:30,right:30}:flatPhone()?{top:8,bottom:8,left:8,right:8}:innerWidth<760?{top:64,bottom:64,left:0,right:0}:{top:70,bottom:40,left:60,right:60};
 const map=new maplibregl.Map({container:'map',style,bounds:ISLAND,fitBoundsOptions:{padding:pad()},minZoom:7.800,maxZoom:12.800,maxPitch:68,
   maxBounds:[[-15.300,27.500],[-13.000,29.300]],attributionControl:false,cooperativeGestures:EMBED,dragRotate:true,pitchWithRotate:true,fadeDuration:200,pixelRatio:Math.min(window.devicePixelRatio||1,2)});
 map.touchZoomRotate.enable(); map.keyboard.enable();
-const pose=()=>innerWidth<760?{pitch:38,bearing:36}:{pitch:48,bearing:-8};
+/* Die Insel ist lang und schmal. Am aufrecht gehaltenen Handy steht sie im Bild, am quer gehaltenen liegt sie, sonst zeigt Norden nach oben. */
+const upright=()=>innerWidth<760&&innerHeight>innerWidth;
+const pose=()=>upright()?{pitch:38,bearing:36}:flatPhone()?{pitch:54,bearing:-54}:{pitch:48,bearing:-8};
 /* Handy: so nah wie möglich, aber kein Ort liegt beim ersten Blick außerhalb oder unter einem Knopf. Einmal je Fenstergröße gemessen. */
 const FIT={};
 function fit(c,P){const key=innerWidth+'x'+innerHeight; if(FIT[key]) return FIT[key];
-  const phone=innerWidth<760, keep={center:map.getCenter(),zoom:map.getZoom(),pitch:map.getPitch(),bearing:map.getBearing()}, m=$('map').getBoundingClientRect();
+  const phone=upright(), keep={center:map.getCenter(),zoom:map.getZoom(),pitch:map.getPitch(),bearing:map.getBearing()}, m=$('map').getBoundingClientRect();
   const ctl=[...document.querySelectorAll('.bar .pill,.chip,#north')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
-  const mids=phone?[[-14.020,28.385],[-14.060,28.360],[-14.100,28.335],[-14.140,28.310]]:[[c.center.lng,c.center.lat]];
+  const roof=flatPhone()?$('chips').getBoundingClientRect().bottom:m.top;
   const hid=()=>PLACES.filter(p=>!hidden(p)).filter(p=>{const q=map.project([p.lon,p.lat]), x=q.x+m.left, y=q.y+m.top;
-    return !(x>m.left+14&&x<m.right-14&&y>m.top+14&&y<m.bottom-14&&!ctl.some(r=>x>r.left-12&&x<r.right+12&&y>r.top-12&&y<r.bottom+12));}).length;
+    return !(x>m.left+14&&x<m.right-14&&y>roof+14&&y<m.bottom-14&&!ctl.some(r=>x>r.left-12&&x<r.right+12&&y>r.top-12&&y<r.bottom+12));}).length;
+  let from=phone?0.560:0.350, mids=phone?[[-14.020,28.385],[-14.060,28.360],[-14.100,28.335],[-14.140,28.310]]:[[c.center.lng,c.center.lat]];
+  if(flatPhone()){ const spot=fill(c,P,m,{left:16,right:m.width-16,top:roof-m.top+16,bottom:m.height-16}); from=spot.zoom-c.zoom; mids=[spot.center]; }
   let best=null, least=1e9;
-  seek: for(let z=phone?0.560:0.350;z>-0.650;z-=0.080) for(const mid of mids){ map.jumpTo({center:mid,zoom:c.zoom+z,...P}); const n=hid(); if(n<least){least=n;best={center:mid,zoom:c.zoom+z};} if(!n)break seek; }
+  seek: for(let z=from;z>-0.650;z-=0.080) for(const mid of mids){ map.jumpTo({center:mid,zoom:c.zoom+z,...P}); const n=hid(); if(n<least){least=n;best={center:mid,zoom:c.zoom+z};} if(!n)break seek; }
   map.jumpTo(keep); return FIT[key]=best; }
-function overview(ms){const P=pose(), c=map.cameraForBounds(ISLAND,{padding:pad(),bearing:P.bearing}); if(!c)return; Object.assign(c,fit(c,P)); map.easeTo({...c,...P,duration:calm?0:ms,easing:t=>1-Math.pow(1-t,3)}); root.classList.remove('moved');}
+/* So weit heran, dass alle Orte den freien Platz ausfüllen, und mitten hinein. Die Karte ist geneigt, darum wird mehrmals gemessen. */
+function fill(c,P,m,free){let at={center:c.center,zoom:c.zoom};
+  for(let i=0;i<4;i++){ map.jumpTo({...at,...P});
+    const q=PLACES.filter(p=>!hidden(p)).map(p=>map.project([p.lon,p.lat])), x=q.map(p=>p.x), y=q.map(p=>p.y);
+    const box={left:Math.min(...x),right:Math.max(...x),top:Math.min(...y),bottom:Math.max(...y)};
+    const grow=Math.min((free.right-free.left)/(box.right-box.left),(free.bottom-free.top)/(box.bottom-box.top));
+    const to=(a,b,size)=>(box[a]+box[b])/2-((free[a]+free[b])/2-size/2)/grow;
+    at={center:flat(to('left','right',m.width),to('top','bottom',m.height)),zoom:map.getZoom()+Math.log2(grow)}; }
+  return at; }
+/* Der Platz, den eine Ortskarte freigehalten hat, zählt für die ganze Insel nicht mehr. */
+const FREE={top:0,bottom:0,left:0,right:0};
+function overview(ms){const P=pose(), held=map.getPadding(); map.setPadding(FREE);
+  const c=map.cameraForBounds(ISLAND,{padding:pad(),bearing:P.bearing}); if(c) Object.assign(c,fit(c,P)); map.setPadding(held); if(!c)return;
+  map.easeTo({...c,...P,padding:FREE,duration:calm?0:ms,easing:t=>1-Math.pow(1-t,3)}); root.classList.remove('moved');}
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
   addMarkers(); ready=true; addLife(); zoomClass(); declutter();
   /* Aufruf von einer Ort-Seite (?o=<id>) öffnet gleich diesen Ort */
-  const want=PLACES.find(p=>p.id===new URLSearchParams(location.search).get('o'));
+  const open=K.open||new URLSearchParams(location.search).get('o'), want=PLACES.find(p=>p.id===open);
   if(want) setTimeout(()=>select(want),350); else setTimeout(()=>overview(2800),350);
+  if(K.ready) K.ready();
 });
 map.on('zoom',zoomClass);
 /* Namen neu setzen, wenn sich die Karte bewegt oder Höhendaten nachgeladen sind (gedrosselt) */
@@ -114,7 +142,7 @@ const towns=[];
 const NEAR=['r','e','f','b','t','l','g','h'];
 /* Landmaske aus den vier groben Höhenkacheln (Stufe 8): unabhängig von Zoom und Ladezustand des Geländes */
 let mask=null;
-Promise.all([[117,106],[117,107],[118,106],[118,107]].map(([x,y])=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok([i,x,y]);i.onerror=no;i.src='/karte/t/8/'+x+'/'+y+'.png';})))
+Promise.all([[117,106],[117,107],[118,106],[118,107]].map(([x,y])=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok([i,x,y]);i.onerror=no;i.src=tileUrl('8/'+x+'/'+y);})))
   .then(ts=>{const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d',{willReadFrequently:true});
     for(const [i,x,y] of ts) g.drawImage(i,(x-117)*256,(y-106)*256); mask=g.getImageData(0,0,512,512).data; declutter(); }).catch(()=>{});
 function isLand(ll){ if(!mask) return false;
@@ -134,13 +162,13 @@ function placeTowns(){
   const named=[];
   for(const t of towns){ const l=t.label; l.classList.remove('none');
     if(t.el.offsetParent===null) continue;
-    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>innerWidth||a.top<T0()||a.top>innerHeight){l.classList.add('none');continue;}
+    const a=t.el.getBoundingClientRect(); if(a.left<0||a.left>W()||a.top<T0()||a.top>innerHeight){l.classList.add('none');continue;}
     const tries=[]; for(const far of t.key?[0,1,2]:[0,1]) for(const two of t.two?[0,1]:[0]) for(const s of t.sides) tries.push([s,two,far]);
     let ok=false;
     /* Die Standorte bekommen weitere Durchgänge: erst weicht ein Meer-Zeichen (es kommt beim Hineinzoomen wieder), dann ein anderer Ortsname */
     for(const pass of t.key?[0,1,2]:[0]){
       for(const [s,two,far] of tries){ l.className='town s-'+s+(two?' two':'')+(far?' far'+far:''); l.textContent=two?t.two:t.name; const r=l.getBoundingClientRect();
-        if(r.left<6||r.right>innerWidth-6||r.top<T0()+6||r.bottom>innerHeight-6||knobs.some(q=>hits(r,q,3))) continue;
+        if(r.left<6||r.right>W()-6||r.top<T0()+6||r.bottom>innerHeight-6||knobs.some(q=>hits(r,q,3))) continue;
         if(busy.some(q=>!q.gone&&hits(r,q.r,2)&&!(pass&&q.sea))) continue;
         if(pass<2&&named.some(q=>hits(r,q.r,3))) continue;
         for(const q of busy) if(q.sea&&!q.gone&&hits(r,q.r,3)){ q.sea.classList.add('cov'); for(const o of busy) if(o.sea===q.sea) o.gone=true; }
@@ -152,7 +180,7 @@ function placeTowns(){
   const c0=map.getContainer().getBoundingClientRect(), set=[];
   for(const w of life){ let free=null, fr=null;
     for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
-      if(rs.some(r=>r.left<4||r.right>innerWidth-4||r.top<T0()+4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
+      if(rs.some(r=>r.left<4||r.right>W()-4||r.top<T0()+4||r.bottom>innerHeight-4||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
     w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
@@ -203,15 +231,31 @@ const life=[];
 function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=document.createElement('div'); el.className='life lf-'+k; el.setAttribute('aria-hidden','true'); el.innerHTML=LIFEHTML[k];
     const m=new maplibregl.Marker({element:el,anchor:'center',opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})}).setLngLat([at[0][1],at[0][0]]).addTo(map);
     life.push({el,m,at,box:LIFEBOX[k]}); } }
-/* Supermärkte erscheinen nur, solange ihr Filter gewählt ist */
-function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES) marks.get(p.id).el.classList.toggle('off',off(p)); root.classList.toggle('dated',filter==='events'); declutter(); }
+/* Supermärkte erscheinen nur, solange ihr Filter gewählt ist. Wer schon tippt, während die Karte noch lädt, bekommt seine Auswahl
+   mit den Marken (addMark), deshalb darf hier eine Marke fehlen. */
+function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES){ const mark=marks.get(p.id); if(mark) mark.el.classList.toggle('off',off(p)); } root.classList.toggle('dated',filter==='events'); declutter(); }
 
-/* Ortskarte */
+/* Ein Ort ist gewählt: Marke groß, Ortskarte auf, Fahrt dorthin. Unten bleibt so viel frei, wie die Ortskarte hoch ist;
+   die App misst ihre eigene und ruft fly selbst. */
 const $=id=>document.getElementById(id);
+/* Die Quellen klappen über der Leiste auf. Ein Tipp auf die Karte, einen Ort oder einen Filter klappt sie wieder zu. */
+const sources=open=>{ $('src').classList.toggle('open',open); $('srcB').setAttribute('aria-expanded',open); };
 function select(p){
-  const dates=p.k==='events';
   if(current) marks.get(current.id).el.classList.remove('on');
   current=p; marks.get(p.id).el.classList.add('on'); applyFilter();
+  if(!K.show) fillSheet(p);
+  root.classList.add('sel','moved'); sources(false);
+  if(K.show) K.show(p.id); else K.fly(flatPhone()?{top:66,bottom:0,left:$('sheet').offsetWidth+16,right:0}:innerWidth<760?{top:70,bottom:$('sheet').offsetHeight+10,left:0,right:0}:{top:0,bottom:0,left:440,right:0});
+}
+K.select=id=>{ const p=PLACES.find(p=>p.id===id); if(p) select(p); };
+/* padding: so viel bleibt für die Ortskarte frei. view: Höhe und Neigung (zoom, pitch), wenn es andere sein sollen als hier. */
+K.fly=(padding,view)=>{ const p=current; if(!p) return;
+  let hash=0; for(const ch of p.id) hash=(hash*31+ch.charCodeAt(0))%97;
+  map.flyTo({center:[p.lon,p.lat],...(view||(p.k==='sea'?{zoom:10.600,pitch:46}:{zoom:11.900,pitch:58})),bearing:pose().bearing-25+hash%50,duration:calm?0:2600,curve:1.250,padding,essential:true}); };
+
+/* Ortskarte der Website */
+function fillSheet(p){
+  const dates=p.k==='events'; $('sheet').scrollTop=0;
   $('sK').innerHTML=svg(KINDS[p.k][2])+KINDS[p.k][1]; $('sK').style.setProperty('--c','var(--k-'+p.k+')'); $('sK').classList.toggle('events',dates);
   $('sG').hidden=!p.sg; if(p.sg) $('sG').innerHTML=svg(KINDS.nature[2])+S.reserve;
   $('sT').textContent=p.t;
@@ -225,10 +269,6 @@ function select(p){
   const dest=p.q||p.lat+','+p.lon;
   $('sR').href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(dest);
   const has=!!p.href&&!(EMBED&&new URL(p.href,location.href).pathname===parent.location.pathname); $('sM').hidden=!has; $('sM').style.display=has?'':'none'; if(has) $('sM').href=p.href;
-  root.classList.add('sel','moved'); $('src').classList.remove('open');
-  const phone=innerWidth<760, h=$('sheet').offsetHeight;
-  let hash=0; for(const ch of p.id) hash=(hash*31+ch.charCodeAt(0))%97;
-  map.flyTo({center:[p.lon,p.lat],zoom:p.k==='sea'?10.600:11.900,pitch:p.k==='sea'?46:58,bearing:pose().bearing-25+hash%50,duration:calm?0:2600,curve:1.250,padding:phone?{top:70,bottom:h+10,left:0,right:0}:{top:0,bottom:0,left:440,right:0},essential:true});
 }
 /* Titel und Orte stammen zum Teil aus dem amtlichen Kalender: nur als Text einsetzen, nie als HTML */
 function listDates(dates){ const add=(tag,text,to)=>{const e=document.createElement(tag); e.textContent=text; to.append(e); return e;};
@@ -236,24 +276,21 @@ function listDates(dates){ const add=(tag,text,to)=>{const e=document.createElem
     a.href=d.href; day.className='day '+d.tone+(d.span?' span':''); d.when.forEach((w,i)=>w&&add(d.week||i===1?'b':'span',w,day));
     const title=add('strong',d.title,txt); if(d.es) title.lang='es'; add('small',d.info,txt); a.append(day,txt); li.append(a); return li; }));
   $('sE').scrollTop=0; }
-function closeSheet(){ if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; if(waiting) K.setDates(waiting); applyFilter(); root.classList.remove('sel'); }
-$('sX').addEventListener('click',closeSheet);
+const closeSheet=K.close=()=>{ sources(false); if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; if(waiting) K.setDates(waiting); applyFilter(); root.classList.remove('sel'); if(K.hide) K.hide(); };
+if(!K.show) $('sX').addEventListener('click',closeSheet);
 if(EMBED) $('sM').target='_top';
-/* In der App öffnet „Mehr lesen“ den Ort in der App statt im Browser */
-$('sM').addEventListener('click',e=>{ if(window.ReactNativeWebView&&current){e.preventDefault();window.ReactNativeWebView.postMessage(JSON.stringify({type:'place',id:current.id}));} });
 $('north').addEventListener('click',()=>{map.easeTo({bearing:0,duration:calm?0:900});root.classList.add('moved');});
 map.on('click',closeSheet);
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
 $('home').addEventListener('click',()=>{closeSheet();overview(2200);});
-$('srcB').addEventListener('click',()=>{const o=$('src').classList.toggle('open');$('srcB').setAttribute('aria-expanded',o);});
+$('srcB').addEventListener('click',()=>sources(!$('src').classList.contains('open')));
 
 /* Filter */
 const chips=$('chips');
 function chip(label,k){const b=document.createElement('button');b.type='button';b.className='chip'+(k?'':' all')+(k==='events'?' events':'');b.setAttribute('aria-pressed',String(filter===k));
   if(k){b.style.setProperty('--c','var(--k-'+k+')');b.innerHTML='<i></i>';} b.append(label);
-  b.addEventListener('click',()=>{filter=k;applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
+  b.addEventListener('click',()=>{filter=k;sources(false);applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
   chips.append(b);}
 chip(S.all,null); for(const k of ['events','beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
 
 addEventListener('resize',()=>{ if(!root.classList.contains('moved')) overview(0); });
-if(window.ReactNativeWebView) document.documentElement.classList.add('app');
