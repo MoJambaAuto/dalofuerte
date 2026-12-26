@@ -92,10 +92,11 @@ export const believable = (before, events, now) => {
   return events.length * 2 >= coming.length || now - Date.parse(before.stand) > 3 * day;
 };
 
-/** Text of the file, or null when nothing changed and the last check is younger than 20 hours. */
+/** Text of the file, or null when nothing changed and the last check is younger than 6 hours, so that both
+ * runs of a day publish when they looked. */
 export const nextFile = (before, events, now) => {
   const same = JSON.stringify(before?.termine) === JSON.stringify(events);
-  if (same && now - Date.parse(before.stand) < 20 * 36e5) return null;
+  if (same && now - Date.parse(before.stand) < 6 * 36e5) return null;
   const stand = now.toISOString().slice(0, 16) + 'Z';
   const lines = events.map(event => '  ' + JSON.stringify(event)).join(',\n');
   return `{\n "stand": "${stand}",\n "quelle": "${origin}/eventos/",\n "termine": [\n${lines}\n ]\n}\n`;
