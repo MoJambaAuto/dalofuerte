@@ -1,10 +1,11 @@
 {
- "stand": "2026-12-26T11:38Z",
+ "stand": "2026-12-26T12:19Z",
  "quelle": "https://culturafuerteventura.es/eventos/",
  "termine": [
   {"id":"c25042","title":"I Bienal Internacional de Acuarela","start":"2026-11-13","end":"2026-12-31","price":0,"cat":["exposiciones"],"url":"https://culturafuerteventura.es/evento/inauguracion-i-bienal-internacional-de-acuarela/"},
   {"id":"c25613","title":"Fuerteventura en texturas","start":"2026-11-20","end":"2027-01-01","venue":"Complejo Cultural Patrimonial de La Ampuyenta","town":"La Ampuyenta","price":0,"cat":["museos"],"url":"https://culturafuerteventura.es/evento/fuerteventura-en-texturas/"},
   {"id":"c25667","title":"Fragmentos de una colección","start":"2026-12-03","end":"2027-02-13","venue":"Centro de Arte Juan Ismael","town":"Puerto del Rosario","price":0,"cat":["museos"],"url":"https://culturafuerteventura.es/evento/fragmentos/"},
+  {"id":"c25825","title":"Supersaurio","start":"2026-12-26","from":"20:30","venue":"Auditorio de Antigua","town":"Antigua","price":0,"cat":[],"url":"https://culturafuerteventura.es/evento/supersaurio-2/","tickets":"https://ecoentradas.com/elegirsesion/supersaurio-2026-12-26"},
   {"id":"c25092","title":"Raul Magic – La magia de soñar","start":"2026-12-27","from":"17:00","venue":"Auditorio Insular de Fuerteventura","town":"Puerto del Rosario","price":15,"cat":[],"url":"https://culturafuerteventura.es/evento/raul-magic-la-magia-de-sonar/","tickets":"https://ecoentradas.com/elegirzona/4021"},
   {"id":"c25861","title":"Joven Orquesta de Canarias (JOCAN) – Concierto de Año Nuevo","start":"2027-01-03","from":"19:30","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":10,"cat":[],"url":"https://culturafuerteventura.es/evento/joven-orquesta-de-canarias-jocan-concierto-de-ano-nuevo/","tickets":"https://ecoentradas.com/elegirsesion/concierto-de-ano-nuevo-2027-01-03"},
   {"id":"c25783","title":"Camerata Iberia","start":"2027-01-11","from":"20:30","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":15,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/camerata-iberia/","tickets":"https://ecoentradas.com/elegirsesion/camerata-iberia-2027-01-11"},
