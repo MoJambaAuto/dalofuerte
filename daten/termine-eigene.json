@@ -492,14 +492,14 @@
         "2027-02-02",
         "2027-07-16"
       ],
-      "from": "10:00",
-      "to": "14:00",
+      "from": "09:00",
+      "to": "13:30",
       "venue": "Mercado de las Tradiciones",
       "town": "La Oliva",
       "text": {
-        "de": "Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse neben dem Schwimmbad.",
-        "en": "Crafts, mojo sauces, jams, fruit and vegetables next to the swimming pool.",
-        "es": "Artesanía, mojos, mermeladas, fruta y verdura junto a la piscina."
+        "de": "Kunsthandwerk, Mojos, Marmeladen, Obst und Gemüse nahe dem Schwimmbad.",
+        "en": "Crafts, mojo sauces, jams, fruit and vegetables near the swimming pool.",
+        "es": "Artesanía, mojos, mermeladas, fruta y verdura cerca de la piscina."
       }
     },
     {
