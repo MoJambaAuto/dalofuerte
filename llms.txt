@@ -96,7 +96,7 @@
 - [Mirador del Salmo](https://dalofuerte.de/de/orte/salmo/): Blick von oben auf die Lagune von Sotavento im Süden. Mit den Gezeiten ändert sie Farben und Formen. Bekannt ist die Bank in Regenbogenfarben.
 - [Sicasumbre](https://dalofuerte.de/de/orte/sicasumbre/): Aussichtspunkt für den Sternenhimmel im Süden, Gemeinde Pájara. Mit Parkplatz, Sternbild-Tafeln, Sonnenuhr und Halterungen für eigene Teleskope.
 - [Las Peñitas](https://dalofuerte.de/de/orte/las-penitas/): Ein grünes Tal mitten in der trockenen Landschaft bei Betancuria: Vom Aussichtspunkt siehst du den kleinen See und das Grün in der Schlucht Las Peñitas.
-- [Faro del Tostón](https://dalofuerte.de/de/orte/faro-toston/): Drei Leuchttürme aus drei Zeiten, Lagunen und Sonnenuntergang bei El Cotillo. Das Museum im Leuchtturm ist vorübergehend geschlossen (Stand 25.12.2026).
+- [Faro del Tostón](https://dalofuerte.de/de/orte/faro-toston/): Drei Leuchttürme aus drei Zeiten, Buchten und Sonnenuntergang bei El Cotillo. Das Museum im Leuchtturm ist vorübergehend geschlossen (Stand 25.12.2026).
 - [Mirador de Los Canarios](https://dalofuerte.de/de/orte/los-canarios/): Nur zu Fuß erreichbar: Vom Bergsattel Los Canarios im Naturpark Jandía blickst du auf Cofete und an klaren Tagen weit die Westküste hinauf.
 - [Calderón Hondo](https://dalofuerte.de/de/orte/calderon-hondo/): Leichte Rundwanderung von etwa eineinhalb Stunden bei Lajares: Am Kraterrand auf 278 Metern siehst du Vulkane, Lavafelder und Lanzarote.
 - [Archäologisches Museum](https://dalofuerte.de/de/orte/museo-arqueologico/): In Betancuria zeigt das Inselmuseum, wie die Mahos lebten, die Ureinwohner Fuerteventuras.
@@ -169,6 +169,10 @@
 - [Playa de Jarugo](https://dalofuerte.de/de/orte/jarugo/): Der wildeste Strand der Gemeinde Puerto del Rosario, weit weg von allen Orten. Das Meer ist hier laut Stadt gefährlich. Zum Schauen, nicht zum Baden.
 - [Wanderweg Vallebrón](https://dalofuerte.de/de/orte/vallebron-weg/): Von Tindaya durch das Tal von Vallebrón bis Tefía: knapp 16 Kilometer, fünf Stunden, schwer. Mit Blick auf den heiligen Berg der Ureinwohner.
 - [Villa Winter (Casa Winter)](https://dalofuerte.de/de/orte/villa-winter/): Ein einsames Haus mit rundem Turm über dem Strand von Cofete, umgeben von Legenden. Hier steht, was belegt ist und was nur erzählt wird.
+- [Markt im El Campanario](https://dalofuerte.de/de/orte/markt-campanario/): Donnerstags und sonntags Kunsthandwerk und Livemusik in Corralejo, 9 bis 14 Uhr. Der Betreiber zählt über 90 Kunsthandwerker.
+- [Markt in Caleta de Fuste](https://dalofuerte.de/de/orte/markt-caleta/): Dienstags und samstags am Vormittag: gemischter Markt mit über 50 Händlern an der Avenida Virgen de la Peña, seit mehr als 20 Jahren.
+- [Kunstmarkt in Lajares](https://dalofuerte.de/de/orte/markt-lajares/): Samstags von 10 bis 14 Uhr verkaufen Kunsthandwerker der Insel auf dem Dorfplatz von Lajares, was sie selbst machen. Dazu spielt Livemusik.
+- [Pico de la Zarza](https://dalofuerte.de/de/orte/pico-zarza/): Der höchste Gipfel der Insel: 807 Meter, rund fünf Stunden hin und zurück ab Morro Jable. Oben schaust du bei klarer Sicht auf Cofete.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, casi siempre con poco oleaje. Con rampas y pasarelas hasta la arena.
@@ -192,7 +196,7 @@
 - [Mirador del Salmo](https://dalofuerte.de/es/lugares/salmo/): Vista desde lo alto de la laguna de Sotavento, en el sur. Con la marea cambia de colores y formas. Es conocido el banco con los colores del arcoíris.
 - [Sicasumbre](https://dalofuerte.de/es/lugares/sicasumbre/): Mirador para observar el cielo en el sur, en Pájara. Con aparcamiento, paneles de constelaciones, reloj solar y soportes para telescopios propios.
 - [Las Peñitas](https://dalofuerte.de/es/lugares/las-penitas/): Un valle verde en medio del paisaje seco de Betancuria: desde el mirador se ve el pequeño lago y el verdor del barranco de Las Peñitas.
-- [Faro del Tostón](https://dalofuerte.de/es/lugares/faro-toston/): Tres faros de tres épocas, lagunas y puestas de sol cerca de El Cotillo. El museo del faro está cerrado temporalmente por obras (a 25.12.2026).
+- [Faro del Tostón](https://dalofuerte.de/es/lugares/faro-toston/): Tres faros de tres épocas, calas y puestas de sol cerca de El Cotillo. El museo del faro está cerrado temporalmente por obras (a 25.12.2026).
 - [Mirador de Los Canarios](https://dalofuerte.de/es/lugares/los-canarios/): Solo se llega caminando: desde la degollada de Los Canarios, en el Parque Natural de Jandía, se ve Cofete y, si está claro, la costa oeste.
 - [Calderón Hondo](https://dalofuerte.de/es/lugares/calderon-hondo/): Ruta circular fácil, de hora y media, cerca de Lajares: desde el borde del cráter, a 278 metros, se ven volcanes, malpaíses y Lanzarote.
 - [Museo Arqueológico](https://dalofuerte.de/es/lugares/museo-arqueologico/): En Betancuria, el museo insular muestra cómo vivían los mahos, los aborígenes de Fuerteventura.
@@ -265,6 +269,10 @@
 - [Playa de Jarugo](https://dalofuerte.de/es/lugares/jarugo/): La playa más salvaje de Puerto del Rosario, lejos de cualquier pueblo. El mar es bravo y peligroso, según el Ayuntamiento. Mejor mirar que bañarse.
 - [Sendero de Vallebrón](https://dalofuerte.de/es/lugares/vallebron-weg/): De Tindaya a Tefía por el valle de Vallebrón: casi 16 kilómetros, cinco horas y dificultad alta, con vistas a la montaña sagrada de los majos.
 - [Casa Winter (Villa Winter)](https://dalofuerte.de/es/lugares/villa-winter/): Una casa solitaria con torre redonda sobre la playa de Cofete, rodeada de leyendas. Aquí lees qué está documentado y qué es solo relato.
+- [Mercadillo de El Campanario](https://dalofuerte.de/es/lugares/markt-campanario/): Jueves y domingos, artesanía y música en vivo en Corralejo, de 9 a 14 h. Según el centro participan más de 90 artesanos de la isla.
+- [Mercadillo de Caleta de Fuste](https://dalofuerte.de/es/lugares/markt-caleta/): Martes y sábados por la mañana: mercadillo variado con más de 50 vendedores en la avenida Virgen de la Peña, desde hace más de 20 años.
+- [Mercado artesanal de Lajares](https://dalofuerte.de/es/lugares/markt-lajares/): Los sábados, de 10 a 14 h, artesanos de la isla venden sus propias piezas en la plaza de Lajares, con música en vivo.
+- [Pico de la Zarza](https://dalofuerte.de/es/lugares/pico-zarza/): La cumbre más alta de la isla: 807 metros, unas cinco horas de ida y vuelta desde Morro Jable. Con buen tiempo se ve Cofete desde arriba.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water, mostly with few waves. Ramps and walkways lead onto the sand.
@@ -288,7 +296,7 @@
 - [Mirador del Salmo](https://dalofuerte.de/en/places/salmo/): A view from above over the Sotavento lagoon in the south. It changes colour and shape with the tide. The rainbow-coloured bench is well known.
 - [Sicasumbre](https://dalofuerte.de/en/places/sicasumbre/): A stargazing viewpoint in the south, in Pájara. It has parking, constellation panels, a sundial and mounts for your own telescope or camera.
 - [Las Peñitas](https://dalofuerte.de/en/places/las-penitas/): A green valley in the middle of the dry landscape near Betancuria: from the viewpoint you see the small lake and the greenery of the Las Peñitas ravine.
-- [Faro del Tostón](https://dalofuerte.de/en/places/faro-toston/): Three lighthouses from three eras, lagoons and sunsets near El Cotillo. The museum in the lighthouse is temporarily closed (as of 25 December 2026).
+- [Faro del Tostón](https://dalofuerte.de/en/places/faro-toston/): Three lighthouses from three eras, coves and sunsets near El Cotillo. The museum in the lighthouse is temporarily closed (as of 25 December 2026).
 - [Mirador de Los Canarios](https://dalofuerte.de/en/places/los-canarios/): Reachable only on foot: from the Los Canarios saddle in Jandía nature park you look down on Cofete and, on clear days, far up the west coast.
 - [Calderón Hondo](https://dalofuerte.de/en/places/calderon-hondo/): An easy circular walk of about an hour and a half near Lajares: from the crater rim at 278 metres you see volcanoes, lava fields and Lanzarote.
 - [Archaeological Museum](https://dalofuerte.de/en/places/museo-arqueologico/): In Betancuria the island museum shows how the Mahos lived, Fuerteventura’s first inhabitants.
@@ -361,6 +369,10 @@
 - [Playa de Jarugo](https://dalofuerte.de/en/places/jarugo/): The wildest beach in Puerto del Rosario, far from any village. The town calls the sea here rough and dangerous. Come to look, not to swim.
 - [Vallebrón trail](https://dalofuerte.de/en/places/vallebron-weg/): From Tindaya through the valley of Vallebrón to Tefía: almost 16 kilometres, five hours, hard. With views of the mountain sacred to the first islanders.
 - [Villa Winter (Casa Winter)](https://dalofuerte.de/en/places/villa-winter/): A lonely house with a round tower above Cofete beach, surrounded by legends. Here is what is documented and what is only a story.
+- [El Campanario market](https://dalofuerte.de/en/places/markt-campanario/): Crafts and live music in Corralejo on Thursdays and Sundays, 9 am to 2 pm. The centre counts more than 90 craftspeople.
+- [Caleta de Fuste market](https://dalofuerte.de/en/places/markt-caleta/): Tuesday and Saturday mornings: a mixed market with more than 50 traders on Avenida Virgen de la Peña, held for over 20 years.
+- [Lajares craft market](https://dalofuerte.de/en/places/markt-lajares/): On Saturdays from 10 am to 2 pm, craftspeople from the island sell what they make on the village square in Lajares, with live music.
+- [Pico de la Zarza](https://dalofuerte.de/en/places/pico-zarza/): The highest peak on the island: 807 metres, about five hours there and back from Morro Jable. On a clear day you look down on Cofete.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
