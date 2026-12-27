@@ -1,0 +1,1 @@
+import{n as e}from"./partnerCounter.tg4xNO34.js";var t=document.querySelector(`.pa`),n=new Intl.DateTimeFormat(`en-CA`,{timeZone:`Atlantic/Canary`}).format(new Date),r=(new Date(n+`T12:00:00Z`).getUTCDay()+6)%7;t.querySelectorAll(`.pa-hours tr`)[r].setAttribute(`aria-current`,`date`);var i=t.querySelector(`.pa-offer`);i&&(i.hidden=n>i.dataset.to),e(t);
