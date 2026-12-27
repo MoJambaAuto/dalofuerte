@@ -259,7 +259,7 @@
       },
       "url": "https://www.sansilvestrecorralejo.com/reglamento/",
       "source": "San Silvestre Corralejo",
-      "checked": "2026-12-23"
+      "checked": "2026-12-27"
     },
     {
       "id": "quadrantiden",
@@ -285,7 +285,7 @@
       },
       "url": "https://astronomia.ign.es/cuadrantidas",
       "source": "Instituto Geográfico Nacional",
-      "checked": "2026-12-24"
+      "checked": "2026-12-27"
     },
     {
       "id": "el-peso-del-tiempo",
@@ -835,6 +835,51 @@
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
       "checked": "2026-12-27"
+    },
+    {
+      "id": "zirkus-puerto",
+      "kind": "show",
+      "start": "2026-12-30",
+      "from": "18:00",
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Zirkus und Riesenseifenblasen",
+        "en": "Circus and giant soap bubbles",
+        "es": "Circo y pompas gigantes"
+      },
+      "text": {
+        "de": "Um 18 Uhr die Zirkusshow „The Wall“, um 20 Uhr Riesenseifenblasen. Auf dem Mercado Puerto Mágico neben der Riesenkrippe.",
+        "en": "The circus show “The Wall” at 6 pm, giant soap bubbles at 8 pm. At the Mercado Puerto Mágico next to the giant nativity scene.",
+        "es": "A las 18 h, el espectáculo de circo «The Wall»; a las 20 h, pompas gigantes. En el Mercado Puerto Mágico, junto al Belén Gigante."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "puppen-puerto",
+      "kind": "show",
+      "start": "2027-01-01",
+      "from": "18:00",
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Puppentheater: Alf und der Schneemann",
+        "en": "Puppet theatre: Alf and the snowman",
+        "es": "Títeres: Alf y el muñeco de nieve"
+      },
+      "text": {
+        "de": "Am Neujahrstag auf dem Mercado Puerto Mágico neben der Riesenkrippe.",
+        "en": "On New Year’s Day at the Mercado Puerto Mágico next to the giant nativity scene.",
+        "es": "El día de Año Nuevo en el Mercado Puerto Mágico, junto al Belén Gigante."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27",
+      "spanish": true
     }
   ],
   "weekly": [
@@ -918,6 +963,56 @@
         "de": "Über 80 Stände mit Kunsthandwerk, Erzeugnissen der Insel und Gebäck, sagt der Betreiber. Beim Tierpark Oasis Wildlife.",
         "en": "More than 80 stalls with crafts, island produce and pastries, says the operator. Next to the Oasis Wildlife park.",
         "es": "Más de 80 puestos de artesanía, productos de la isla y repostería, según el organizador. Junto al parque Oasis Wildlife."
+      }
+    },
+    {
+      "place": "markt-campanario",
+      "days": [
+        4,
+        7
+      ],
+      "from": "09:00",
+      "to": "14:00",
+      "venue": "Villa Comercial El Campanario",
+      "town": "Corralejo",
+      "text": {
+        "de": "Schmuck, Keramik, Leder und Aquarelle in den Gassen des El Campanario, dazu Livemusik.",
+        "en": "Jewellery, ceramics, leather and watercolours in the lanes of El Campanario, with live music.",
+        "es": "Joyas, cerámica, cuero y acuarelas en las calles de El Campanario, con música en vivo."
+      }
+    },
+    {
+      "place": "markt-caleta",
+      "days": [
+        2,
+        6
+      ],
+      "clock": {
+        "de": "vormittags",
+        "en": "in the morning",
+        "es": "por la mañana"
+      },
+      "venue": "Mercadillo de Caleta de Fuste",
+      "town": "Caleta de Fuste",
+      "text": {
+        "de": "Gemischter Markt mit über 50 Händlern an der Avenida Virgen de la Peña.",
+        "en": "Mixed market with more than 50 traders on Avenida Virgen de la Peña.",
+        "es": "Mercadillo variado con más de 50 vendedores en la avenida Virgen de la Peña."
+      }
+    },
+    {
+      "place": "markt-lajares",
+      "days": [
+        6
+      ],
+      "from": "10:00",
+      "to": "14:00",
+      "venue": "Mercado Artesanal Los Lajares",
+      "town": "Lajares",
+      "text": {
+        "de": "Handgemachtes von der Insel auf dem Dorfplatz, dazu Livemusik.",
+        "en": "Handmade goods from the island on the village square, with live music.",
+        "es": "Artesanía de la isla en la plaza del pueblo, con música en vivo."
       }
     }
   ],
