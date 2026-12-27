@@ -262,48 +262,6 @@
       "checked": "2026-12-23"
     },
     {
-      "id": "en-busca-de-la-magia",
-      "kind": "show",
-      "start": "2026-12-28",
-      "spanish": true,
-      "town": "Pájara",
-      "title": {
-        "de": "En busca de la magia",
-        "en": "En busca de la magia",
-        "es": "En busca de la magia"
-      },
-      "text": {
-        "de": "Musikalische Show im Weihnachtsprogramm der Gemeinde Pájara. Ort und Uhrzeit sind noch nicht genannt.",
-        "en": "A musical show in the Christmas programme of Pájara. Place and time have not been announced yet.",
-        "es": "Espectáculo musical del programa navideño de Pájara. El lugar y la hora aún no se han anunciado."
-      },
-      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
-      "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-26"
-    },
-    {
-      "id": "silvester-sued",
-      "kind": "fiesta",
-      "start": "2026-12-31",
-      "towns": [
-        "Pájara",
-        "Morro Jable"
-      ],
-      "title": {
-        "de": "Silvester im Süden",
-        "en": "New Year’s Eve in the south",
-        "es": "Fin de Año en el sur"
-      },
-      "text": {
-        "de": "„Campanadas al solajero“ in Pájara und eine Party in Morro Jable mit La Banda del Cuco, Nuevo Klan und Kandela. Uhrzeiten sind noch nicht genannt.",
-        "en": "“Campanadas al solajero” in Pájara and a party in Morro Jable with La Banda del Cuco, Nuevo Klan and Kandela. Times have not been announced yet.",
-        "es": "Campanadas al solajero en Pájara y fiesta en Morro Jable con La Banda del Cuco, Nuevo Klan y Kandela. Las horas aún no se han anunciado."
-      },
-      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
-      "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-26"
-    },
-    {
       "id": "quadrantiden",
       "kind": "sky",
       "start": "2027-01-03",
@@ -328,52 +286,6 @@
       "url": "https://astronomia.ign.es/cuadrantidas",
       "source": "Instituto Geográfico Nacional",
       "checked": "2026-12-24"
-    },
-    {
-      "id": "reyes-puerto",
-      "kind": "fiesta",
-      "start": "2027-01-05",
-      "price": 0,
-      "kids": true,
-      "town": "Puerto del Rosario",
-      "title": {
-        "de": "Umzug der Heiligen Drei Könige",
-        "en": "Three Kings parade",
-        "es": "Cabalgata de Reyes"
-      },
-      "text": {
-        "de": "Die Könige ziehen mit Wagen, Musik und Tanz durch die Inselhauptstadt und werfen Bonbons. Die Uhrzeit ist noch nicht genannt.",
-        "en": "The Three Kings cross the island capital with floats, music and dance and throw sweets. The time has not been announced yet.",
-        "es": "Los Reyes Magos recorren la capital con carrozas, música y danzas y lanzan caramelos. La hora aún no se ha anunciado."
-      },
-      "url": "https://www.visitfuerteventura.com/eventos/fuerteventura/cabalgata-de-reyes-del-puerto-del-rosario/",
-      "source": "Patronato de Turismo de Fuerteventura",
-      "checked": "2026-12-23"
-    },
-    {
-      "id": "reyes-sued",
-      "kind": "fiesta",
-      "start": "2027-01-05",
-      "kids": true,
-      "towns": [
-        "La Lajita",
-        "Pájara",
-        "Morro Jable",
-        "Costa Calma"
-      ],
-      "title": {
-        "de": "Die Heiligen Drei Könige im Süden",
-        "en": "The Three Kings in the south",
-        "es": "Los Reyes Magos en el sur"
-      },
-      "text": {
-        "de": "Vormittags in La Lajita, Cardón und Ajuy, nachmittags in Toto, Pájara, Morro Jable und Costa Calma.",
-        "en": "In the morning in La Lajita, Cardón and Ajuy, in the afternoon in Toto, Pájara, Morro Jable and Costa Calma.",
-        "es": "Por la mañana en La Lajita, Cardón y Ajuy; por la tarde en Toto, Pájara, Morro Jable y Costa Calma."
-      },
-      "url": "https://www.pajara.es/conciertos-talleres-mercadillos-y-actividades-para-toda-la-familia-los-protagonistas-de-la-navidad-en-pajara/",
-      "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-26"
     },
     {
       "id": "el-peso-del-tiempo",
@@ -479,6 +391,450 @@
       "url": "https://eclipses.ign.es/src/img/eclipse-27/infografia/35017_Puerto_del_Rosario_Las_Palmas.jpg",
       "source": "Instituto Geográfico Nacional",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "puerto-magico",
+      "kind": "market",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "from": "17:30",
+      "to": "21:30",
+      "daily": true,
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Mercado Puerto Mágico",
+        "en": "Mercado Puerto Mágico",
+        "es": "Mercado Puerto Mágico"
+      },
+      "text": {
+        "de": "Weihnachtsmarkt neben der Riesenkrippe, mit Kunsthandwerk, Essen, Fahrgeschäften und Hüpfburgen.",
+        "en": "Christmas market next to the giant nativity scene, with crafts, food, rides and bouncy castles.",
+        "es": "Mercado navideño junto al Belén Gigante, con artesanía, zona gastronómica, atracciones e hinchables."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "puerto-magico-silvester",
+      "kind": "market",
+      "start": "2026-12-31",
+      "from": "10:30",
+      "to": "13:30",
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Mercado Puerto Mágico",
+        "en": "Mercado Puerto Mágico",
+        "es": "Mercado Puerto Mágico"
+      },
+      "text": {
+        "de": "An Silvester nur vormittags geöffnet. Um 12 Uhr feiern die Kinder schon einmal Silvester.",
+        "en": "On New Year’s Eve open in the morning only. At noon the children celebrate New Year early.",
+        "es": "El 31 de diciembre abre solo por la mañana. A las 12 h, Fin de Año infantil."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "puerto-magico-reyes",
+      "kind": "market",
+      "start": "2027-01-01",
+      "end": "2027-01-05",
+      "from": "17:30",
+      "to": "21:30",
+      "daily": true,
+      "kids": true,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Mercado Puerto Mágico",
+        "en": "Mercado Puerto Mágico",
+        "es": "Mercado Puerto Mágico"
+      },
+      "text": {
+        "de": "Weihnachtsmarkt neben der Riesenkrippe, bis zum 5. Januar mit wechselndem Programm auf der Bühne. An den Tagen vor Dreikönig nimmt ein Page der Könige die Wunschbriefe der Kinder an.",
+        "en": "Christmas market next to the giant nativity scene, with changing stage shows until 5 January. In the days before Three Kings a royal page collects the children’s letters.",
+        "es": "Mercado navideño junto al Belén Gigante, con actuaciones hasta el 5 de enero. En los días previos a Reyes, el Paje Real recoge las cartas de los niños."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "campanadas-pajara",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "from": "11:30",
+      "venue": "Plaza de la Iglesia",
+      "town": "Pájara",
+      "title": {
+        "de": "Silvester mittags in Pájara",
+        "en": "New Year’s Eve at midday in Pájara",
+        "es": "Campanadas al Solajero"
+      },
+      "text": {
+        "de": "Musik und die zwölf Glockenschläge schon am hellen Tag, auf dem Platz vor der Kirche.",
+        "en": "Music and the twelve strokes of the bell in broad daylight, on the square by the church.",
+        "es": "Música y campanadas de Fin de Año a pleno día, en la plaza de la iglesia."
+      },
+      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "silvester-corralejo",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "from": "20:00",
+      "to": "05:30",
+      "price": 0,
+      "venue": "Avenida Nuestra Señora del Carmen",
+      "town": "Corralejo",
+      "title": {
+        "de": "Silvester in Corralejo",
+        "en": "New Year’s Eve in Corralejo",
+        "es": "Fin de Año en Corralejo"
+      },
+      "text": {
+        "de": "Die große Feier auf der Avenida Nuestra Señora del Carmen, mit fünf Bands, Glockenschlägen und Feuerwerk.",
+        "en": "The big party on Avenida Nuestra Señora del Carmen, with five acts, the bells and fireworks.",
+        "es": "Gran fiesta en la avenida Nuestra Señora del Carmen, con cinco actuaciones, campanadas y fuegos artificiales."
+      },
+      "url": "https://fuerteagenda.com/wp-content/uploads/2026/12/958216579_18093834539705336_749989678222173092_n-819x1024.jpg",
+      "source": "Ayuntamiento de La Oliva",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "silvester-morro-jable",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "from": "23:30",
+      "venue": "Plaza de los Pescadores",
+      "town": "Morro Jable",
+      "title": {
+        "de": "Silvester in Morro Jable",
+        "en": "New Year’s Eve in Morro Jable",
+        "es": "Fin de Año en Morro Jable"
+      },
+      "text": {
+        "de": "Ins neue Jahr mit La Banda del Cuco, Nuevo Klan und Kandela.",
+        "en": "Into the new year with La Banda del Cuco, Nuevo Klan and Kandela.",
+        "es": "Bienvenida al año nuevo con La Banda del Cuco, Nuevo Klan y Kandela."
+      },
+      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "silvester-puerto",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "clock": {
+        "de": "nach Mitternacht, 0:30 bis 5 Uhr",
+        "en": "after midnight, 12.30 am to 5 am",
+        "es": "después de medianoche, de 0:30 a 5 h"
+      },
+      "venue": "Plaza de la Paz",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Silvesterparty in Puerto del Rosario",
+        "en": "New Year’s party in Puerto del Rosario",
+        "es": "Fiesta de Fin de Año en Puerto del Rosario"
+      },
+      "text": {
+        "de": "Musik in der Silvesternacht mit DJ Alesutro, Kalibre und Nklave.",
+        "en": "Music into the new year with DJ Alesutro, Kalibre and Nklave.",
+        "es": "Música para empezar el año con DJ Alesutro, Kalibre y Nklave."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "silvester-gran-tarajal",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "clock": {
+        "de": "kurz nach Mitternacht",
+        "en": "shortly after midnight",
+        "es": "poco después de medianoche"
+      },
+      "price": 0,
+      "venue": "Plaza Tran Tran",
+      "town": "Gran Tarajal",
+      "title": {
+        "de": "Neujahrsparty in Gran Tarajal",
+        "en": "New Year’s party in Gran Tarajal",
+        "es": "Fiesta de Año Nuevo en Gran Tarajal"
+      },
+      "text": {
+        "de": "Mit DJ Abian Reyes und Gente Nueva.",
+        "en": "With DJ Abian Reyes and Gente Nueva.",
+        "es": "Con DJ Abian Reyes y Gente Nueva."
+      },
+      "url": "https://admin.radioinsular.es/wp-content/uploads/2026/12/ACTUACIONES-GRAN-TARAJAL-818x1024.jpg",
+      "source": "Ayuntamiento de Tuineje",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-lajita",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "10:00",
+      "kids": true,
+      "town": "La Lajita",
+      "title": {
+        "de": "Die Heiligen Drei Könige am Vormittag",
+        "en": "The Three Kings in the morning",
+        "es": "Los Reyes Magos por la mañana"
+      },
+      "text": {
+        "de": "Die Könige ziehen durch La Lajita, Cardón und Ajuy.",
+        "en": "The Three Kings pass through La Lajita, Cardón and Ajuy.",
+        "es": "Los Reyes Magos recorren La Lajita, Cardón y Ajuy."
+      },
+      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-sued",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "17:00",
+      "kids": true,
+      "towns": [
+        "Morro Jable",
+        "Costa Calma",
+        "Pájara"
+      ],
+      "title": {
+        "de": "Die Heiligen Drei Könige im Süden",
+        "en": "The Three Kings in the south",
+        "es": "Los Reyes Magos en el sur"
+      },
+      "text": {
+        "de": "In Morro Jable ab der Avenida del Saladar, in Costa Calma ab dem Centro Cultural. Nach Pájara kommen die Könige über Toto. Zum Schluss gibt es Schokolade und Gebäck.",
+        "en": "In Morro Jable from Avenida del Saladar, in Costa Calma from the Centro Cultural. The Kings reach Pájara by way of Toto. It ends with hot chocolate and sweets.",
+        "es": "En Morro Jable desde la avenida del Saladar, en Costa Calma desde el Centro Cultural. A Pájara llegan pasando por Toto. Al final, chocolate y dulces."
+      },
+      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-tuineje",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "17:00",
+      "kids": true,
+      "town": "Tuineje",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige in Tuineje",
+        "en": "Three Kings parade in Tuineje",
+        "es": "Cabalgata de Reyes en Tuineje"
+      },
+      "text": {
+        "de": "Ab 9 Uhr besuchen die Könige schon die Dörfer der Gemeinde.",
+        "en": "From 9 am the Kings already visit the villages of the municipality.",
+        "es": "Desde las 9 h, los Reyes ya recorren los pueblos del municipio."
+      },
+      "url": "https://www.instagram.com/p/Dgu-4RJsf-Q/",
+      "source": "Ayuntamiento de Tuineje",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-gran-tarajal",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "18:00",
+      "kids": true,
+      "town": "Gran Tarajal",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige in Gran Tarajal",
+        "en": "Three Kings parade in Gran Tarajal",
+        "es": "Cabalgata de Reyes en Gran Tarajal"
+      },
+      "text": {
+        "de": "Eine Stunde nach dem Umzug in Tuineje sind die Könige hier.",
+        "en": "The Kings are here one hour after the parade in Tuineje.",
+        "es": "Los Reyes llegan aquí una hora después de la cabalgata de Tuineje."
+      },
+      "url": "https://www.instagram.com/p/Dgu-4RJsf-Q/",
+      "source": "Ayuntamiento de Tuineje",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-betancuria",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "clock": {
+        "de": "nachmittags",
+        "en": "in the afternoon",
+        "es": "por la tarde"
+      },
+      "kids": true,
+      "town": "Betancuria",
+      "title": {
+        "de": "Die Heiligen Drei Könige in Betancuria",
+        "en": "The Three Kings in Betancuria",
+        "es": "Los Reyes Magos en Betancuria"
+      },
+      "text": {
+        "de": "Die Könige ziehen durch die drei Dörfer der Gemeinde und werden dann auf der Plaza empfangen.",
+        "en": "The Kings pass through the three villages of the municipality and are then welcomed on the square.",
+        "es": "Los Reyes recorren los tres pueblos del municipio, con recepción en la plaza."
+      },
+      "url": "https://www.instagram.com/p/DhLwlM-hnfZ/",
+      "source": "Ayuntamiento de Betancuria",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "karneval-corralejo",
+      "kind": "fiesta",
+      "start": "2027-03-04",
+      "end": "2027-03-14",
+      "town": "Corralejo",
+      "title": {
+        "de": "Karneval in Corralejo",
+        "en": "Carnival in Corralejo",
+        "es": "Carnaval de Corralejo"
+      },
+      "text": {
+        "de": "Das Motto 2027 ist der Zirkus, die Leute haben es selbst gewählt.",
+        "en": "The theme for 2027 is the circus, chosen by popular vote.",
+        "es": "El tema de 2027 es el circo, elegido por votación popular."
+      },
+      "url": "https://laoliva.es/archivo/3122",
+      "source": "Ayuntamiento de La Oliva",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "karneval-lajita",
+      "kind": "fiesta",
+      "start": "2027-03-05",
+      "town": "La Lajita",
+      "title": {
+        "de": "Karneval in La Lajita",
+        "en": "Carnival in La Lajita",
+        "es": "Carnaval en La Lajita"
+      },
+      "text": {
+        "de": "Das Motto 2027 sind die alten Hochkulturen.",
+        "en": "The theme for 2027 is ancient civilisations.",
+        "es": "El tema de 2027 son las civilizaciones antiguas."
+      },
+      "url": "https://www.facebook.com/municipiopajara/posts/p%C3%A1jara-ya-se-prepara-para-el-carnaval-2027-desde-la-concejal%C3%ADa-de-festejos-que-d/1775572607943189/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "karneval-pajara",
+      "kind": "fiesta",
+      "start": "2027-03-06",
+      "town": "Pájara",
+      "title": {
+        "de": "Karneval in Pájara",
+        "en": "Carnival in Pájara",
+        "es": "Carnaval en Pájara"
+      },
+      "text": {
+        "de": "Das Motto 2027 sind die alten Hochkulturen.",
+        "en": "The theme for 2027 is ancient civilisations.",
+        "es": "El tema de 2027 son las civilizaciones antiguas."
+      },
+      "url": "https://www.facebook.com/municipiopajara/posts/p%C3%A1jara-ya-se-prepara-para-el-carnaval-2027-desde-la-concejal%C3%ADa-de-festejos-que-d/1775572607943189/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "karneval-costa-calma",
+      "kind": "fiesta",
+      "start": "2027-03-07",
+      "town": "Costa Calma",
+      "title": {
+        "de": "Karneval in Costa Calma",
+        "en": "Carnival in Costa Calma",
+        "es": "Carnaval en Costa Calma"
+      },
+      "text": {
+        "de": "Das Motto 2027 sind die alten Hochkulturen.",
+        "en": "The theme for 2027 is ancient civilisations.",
+        "es": "El tema de 2027 son las civilizaciones antiguas."
+      },
+      "url": "https://www.facebook.com/municipiopajara/posts/p%C3%A1jara-ya-se-prepara-para-el-carnaval-2027-desde-la-concejal%C3%ADa-de-festejos-que-d/1775572607943189/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "karneval-morro-jable",
+      "kind": "fiesta",
+      "start": "2027-03-08",
+      "end": "2027-03-21",
+      "town": "Morro Jable",
+      "title": {
+        "de": "Karneval in Morro Jable",
+        "en": "Carnival in Morro Jable",
+        "es": "Carnaval en Morro Jable"
+      },
+      "text": {
+        "de": "Das Motto 2027 sind die alten Hochkulturen.",
+        "en": "The theme for 2027 is ancient civilisations.",
+        "es": "El tema de 2027 son las civilizaciones antiguas."
+      },
+      "url": "https://www.facebook.com/municipiopajara/posts/p%C3%A1jara-ya-se-prepara-para-el-carnaval-2027-desde-la-concejal%C3%ADa-de-festejos-que-d/1775572607943189/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "en-busca-de-la-magia",
+      "kind": "show",
+      "start": "2026-12-28",
+      "from": "18:00",
+      "kids": true,
+      "spanish": true,
+      "venue": "Plaza de los Pescadores",
+      "town": "Morro Jable",
+      "title": {
+        "de": "En busca de la magia",
+        "en": "En busca de la magia",
+        "es": "En busca de la magia"
+      },
+      "text": {
+        "de": "Musikalische Show für die ganze Familie, im Weihnachtsprogramm der Gemeinde.",
+        "en": "A musical show for the whole family, part of the Christmas programme.",
+        "es": "Espectáculo musical para toda la familia, del programa navideño municipal."
+      },
+      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "source": "Ayuntamiento de Pájara",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "reyes-puerto",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "17:30",
+      "price": 0,
+      "kids": true,
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige",
+        "en": "Three Kings parade",
+        "es": "Cabalgata de Reyes"
+      },
+      "text": {
+        "de": "Vom Palacio de Formación y Congresos durch die Calle Segundino Alonso bis zur Riesenkrippe.",
+        "en": "From the Palacio de Formación y Congresos along Calle Segundino Alonso to the giant nativity scene.",
+        "es": "Desde el Palacio de Formación y Congresos, por la calle Segundino Alonso, hasta el Belén Gigante."
+      },
+      "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2026-12-27"
     }
   ],
   "weekly": [
