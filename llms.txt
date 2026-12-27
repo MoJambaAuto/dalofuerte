@@ -168,6 +168,7 @@
 - [Los Molinos](https://dalofuerte.de/de/orte/los-molinos/): Kleiner Fischerort mit naturnahem Strand an der Westküste. Im Winter ist die See hier oft stark, dann ist es ein Ort zum Schauen.
 - [Playa de Jarugo](https://dalofuerte.de/de/orte/jarugo/): Der wildeste Strand der Gemeinde Puerto del Rosario, weit weg von allen Orten. Das Meer ist hier laut Stadt gefährlich. Zum Schauen, nicht zum Baden.
 - [Wanderweg Vallebrón](https://dalofuerte.de/de/orte/vallebron-weg/): Von Tindaya durch das Tal von Vallebrón bis Tefía: knapp 16 Kilometer, fünf Stunden, schwer. Mit Blick auf den heiligen Berg der Ureinwohner.
+- [Villa Winter (Casa Winter)](https://dalofuerte.de/de/orte/villa-winter/): Ein einsames Haus mit rundem Turm über dem Strand von Cofete, umgeben von Legenden. Hier steht, was belegt ist und was nur erzählt wird.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, casi siempre con poco oleaje. Con rampas y pasarelas hasta la arena.
@@ -263,6 +264,7 @@
 - [Puertito de Los Molinos](https://dalofuerte.de/es/lugares/los-molinos/): Pequeño pueblo marinero con playa semisalvaje en la costa oeste. En invierno el mar pega fuerte: entonces es un lugar para mirar.
 - [Playa de Jarugo](https://dalofuerte.de/es/lugares/jarugo/): La playa más salvaje de Puerto del Rosario, lejos de cualquier pueblo. El mar es bravo y peligroso, según el Ayuntamiento. Mejor mirar que bañarse.
 - [Sendero de Vallebrón](https://dalofuerte.de/es/lugares/vallebron-weg/): De Tindaya a Tefía por el valle de Vallebrón: casi 16 kilómetros, cinco horas y dificultad alta, con vistas a la montaña sagrada de los majos.
+- [Casa Winter (Villa Winter)](https://dalofuerte.de/es/lugares/villa-winter/): Una casa solitaria con torre redonda sobre la playa de Cofete, rodeada de leyendas. Aquí lees qué está documentado y qué es solo relato.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water, mostly with few waves. Ramps and walkways lead onto the sand.
@@ -358,6 +360,7 @@
 - [Los Molinos](https://dalofuerte.de/en/places/los-molinos/): A small fishing village with a semi-wild beach on the west coast. In winter the sea can be strong, so it is a place for watching.
 - [Playa de Jarugo](https://dalofuerte.de/en/places/jarugo/): The wildest beach in Puerto del Rosario, far from any village. The town calls the sea here rough and dangerous. Come to look, not to swim.
 - [Vallebrón trail](https://dalofuerte.de/en/places/vallebron-weg/): From Tindaya through the valley of Vallebrón to Tefía: almost 16 kilometres, five hours, hard. With views of the mountain sacred to the first islanders.
+- [Villa Winter (Casa Winter)](https://dalofuerte.de/en/places/villa-winter/): A lonely house with a round tower above Cofete beach, surrounded by legends. Here is what is documented and what is only a story.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
