@@ -92,6 +92,7 @@
     },
     "c25758": {
       "kind": "music",
+      "price": 25,
       "title": "Sinfónica de Tenerife",
       "de": "Mit dem Trompeter Pacho Flores: Barock, Klassik und Musik aus Lateinamerika.",
       "en": "With trumpeter Pacho Flores: baroque, classical and Latin American music.",
@@ -482,9 +483,9 @@
         "en": "Music and the twelve strokes of the bell in broad daylight, on the square by the church.",
         "es": "Música y campanadas de Fin de Año a pleno día, en la plaza de la iglesia."
       },
-      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "url": "https://www.pajara.es/el-municipio-de-pajara-despide-2026-con-sus-tradicionales-fiestas-de-fin-de-ano/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "silvester-corralejo",
@@ -526,9 +527,9 @@
         "en": "Into the new year with La Banda del Cuco, Nuevo Klan and Kandela.",
         "es": "Bienvenida al año nuevo con La Banda del Cuco, Nuevo Klan y Kandela."
       },
-      "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
+      "url": "https://www.pajara.es/el-municipio-de-pajara-despide-2026-con-sus-tradicionales-fiestas-de-fin-de-ano/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "silvester-puerto",
