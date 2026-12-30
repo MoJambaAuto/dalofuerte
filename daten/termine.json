@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T21:11Z",
+ "stand": "2026-12-30T12:47Z",
  "quelle": "https://culturafuerteventura.es/eventos/",
  "termine": [
   {"id":"c25042","title":"I Bienal Internacional de Acuarela","start":"2026-11-13","end":"2026-12-31","price":0,"cat":["exposiciones"],"url":"https://culturafuerteventura.es/evento/inauguracion-i-bienal-internacional-de-acuarela/"},
@@ -9,7 +9,7 @@
   {"id":"c25783","title":"Camerata Iberia","start":"2027-01-11","from":"20:30","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":15,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/camerata-iberia/","tickets":"https://ecoentradas.com/elegirsesion/camerata-iberia-2027-01-11"},
   {"id":"c25750","title":"PERINKÉ BIG BAND","start":"2027-01-15","from":"19:00","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":5,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/perinke-big-band/","tickets":"https://ecoentradas.com/elegirsesion/perinke-big-band-2027-01-15"},
   {"id":"c25882","title":"IV CONCURSO DE POESÍA Y MICRORRELATO DOCTOR MENA","start":"2027-01-15","from":"19:00","venue":"Ermita de San Pedro Alcantara de Ampuyenta","price":0,"cat":["concurso-poesia"],"url":"https://culturafuerteventura.es/evento/iv-concurso-de-poesia-y-microrrelato-doctor-mena/"},
-  {"id":"c25897","title":"Rocío Dúrcal es inolvidable","start":"2027-01-17","from":"19:30","venue":"Auditorio Insular de Fuerteventura","town":"Puerto del Rosario","price":15,"cat":[],"url":"https://culturafuerteventura.es/evento/rocio-durcal-es-inolvidable/","tickets":"https://ecoentradas.com/elegirsesion/rocio-durcal-inolvidable"},
+  {"id":"c25897","title":"Rocío Dúrcal es inolvidable","start":"2027-01-17","from":"19:00","venue":"Auditorio Insular de Fuerteventura","town":"Puerto del Rosario","price":15,"cat":[],"url":"https://culturafuerteventura.es/evento/rocio-durcal-es-inolvidable/","tickets":"https://ecoentradas.com/elegirsesion/rocio-durcal-inolvidable"},
   {"id":"c25153","title":"El Palacio del pecado – Juan Dávila","start":"2027-01-22","end":"2027-01-24","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","cat":["humor"],"url":"https://culturafuerteventura.es/evento/el-palacio-del-pecado-juan-davila-2/"},
   {"id":"c25765","title":"On air","start":"2027-01-24","from":"20:30","venue":"Auditorio Insular de Fuerteventura","town":"Puerto del Rosario","price":15,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/on-air/","tickets":"https://ecoentradas.com/elegirsesion/on-air"},
   {"id":"c25758","title":"SINFÓNICA DE TENERIFE- II","start":"2027-01-29","from":"20:00","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":5,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/sinfonica-de-tenerife-ii/","tickets":"https://ecoentradas.com/elegirsesion/sinfonica-de-tenerife-ii-2027-01-29"},
