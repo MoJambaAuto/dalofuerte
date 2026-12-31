@@ -286,7 +286,7 @@
       },
       "url": "https://astronomia.ign.es/cuadrantidas",
       "source": "Instituto Geográfico Nacional",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "el-peso-del-tiempo",
@@ -439,7 +439,7 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "puerto-magico-reyes",
@@ -464,7 +464,7 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "campanadas-pajara",
@@ -485,7 +485,7 @@
       },
       "url": "https://www.pajara.es/el-municipio-de-pajara-despide-2026-con-sus-tradicionales-fiestas-de-fin-de-ano/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "id": "silvester-corralejo",
@@ -508,7 +508,7 @@
       },
       "url": "https://fuerteagenda.com/wp-content/uploads/2026/12/958216579_18093834539705336_749989678222173092_n-819x1024.jpg",
       "source": "Ayuntamiento de La Oliva",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "silvester-morro-jable",
@@ -529,7 +529,7 @@
       },
       "url": "https://www.pajara.es/el-municipio-de-pajara-despide-2026-con-sus-tradicionales-fiestas-de-fin-de-ano/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-28"
+      "checked": "2026-12-31"
     },
     {
       "id": "silvester-puerto",
@@ -554,16 +554,16 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "silvester-gran-tarajal",
       "kind": "fiesta",
       "start": "2026-12-31",
       "clock": {
-        "de": "kurz nach Mitternacht",
-        "en": "shortly after midnight",
-        "es": "poco después de medianoche"
+        "de": "nach Mitternacht, ab 0:30 Uhr",
+        "en": "after midnight, from 12.30 am",
+        "es": "después de medianoche, desde las 0:30 h"
       },
       "price": 0,
       "venue": "Plaza Tran Tran",
@@ -580,7 +580,99 @@
       },
       "url": "https://admin.radioinsular.es/wp-content/uploads/2026/12/ACTUACIONES-GRAN-TARAJAL-818x1024.jpg",
       "source": "Ayuntamiento de Tuineje",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "nochevieja-al-sol-antigua",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "from": "12:00",
+      "to": "19:00",
+      "price": 0,
+      "kids": true,
+      "venue": "Plaza de Antigua",
+      "town": "Antigua",
+      "title": {
+        "de": "Silvester in der Sonne in Antigua",
+        "en": "New Year’s Eve in the sun in Antigua",
+        "es": "Nochevieja al Sol en Antigua"
+      },
+      "text": {
+        "de": "Um 14 Uhr schlagen die Glocken schon einmal. Dazu Live-Musik und Hüpfburgen für die Kinder.",
+        "en": "The bells already ring at 2 pm. With live music and bouncy castles for the children.",
+        "es": "Campanadas a las 14 h, música en directo e hinchables para los niños."
+      },
+      "url": "https://ayto-antigua.es/agenda/noche-vieja-al-sol/",
+      "source": "Ayuntamiento de Antigua",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "silvester-caleta",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "from": "21:30",
+      "to": "03:00",
+      "price": 0,
+      "venue": "Plaza de Caleta de Fuste",
+      "town": "Caleta de Fuste",
+      "title": {
+        "de": "Silvester in Caleta de Fuste",
+        "en": "New Year’s Eve in Caleta de Fuste",
+        "es": "Fin de Año en Caleta de Fuste"
+      },
+      "text": {
+        "de": "Mit El Coyote Cojo, Tío Matt Divertido, Kalibre und DJ Naupe. Die Glockenschläge laufen auf großer Leinwand, dazu gibt es Glückstrauben und eine Lichtshow.",
+        "en": "With El Coyote Cojo, Tío Matt Divertido, Kalibre and DJ Naupe. The midnight bells are shown on a big screen, with lucky grapes and a light show.",
+        "es": "Con El Coyote Cojo, Tío Matt Divertido, Kalibre y DJ Naupe. Campanadas en pantalla grande, uvas de la suerte y espectáculo de luces."
+      },
+      "url": "https://diariodefuerteventura.com/noticia/caleta-de-fuste-celebra-fin-de-a%C3%B1o-con-campanadas-cotill%C3%B3n-y-mucho-ritmo",
+      "source": "Diario de Fuerteventura",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "silvester-antigua",
+      "kind": "fiesta",
+      "start": "2026-12-31",
+      "clock": {
+        "de": "nach Mitternacht, ab 0:30 Uhr",
+        "en": "after midnight, from 12.30 am",
+        "es": "después de medianoche, desde las 0:30 h"
+      },
+      "town": "Antigua",
+      "title": {
+        "de": "Silvesterparty in Antigua",
+        "en": "New Year’s party in Antigua",
+        "es": "Fiesta de Nochevieja en Antigua"
+      },
+      "text": {
+        "de": "Musik in der Silvesternacht mit Gente Nueva und New Banda Nuestra.",
+        "en": "Music into the new year with Gente Nueva and New Banda Nuestra.",
+        "es": "Música para empezar el año con Gente Nueva y New Banda Nuestra."
+      },
+      "url": "https://ayto-antigua.es/agenda/fiesta-de-noche-vieja-antigua/",
+      "source": "Ayuntamiento de Antigua",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "neujahrsbaden-caleta",
+      "kind": "fiesta",
+      "start": "2027-01-01",
+      "from": "11:30",
+      "venue": "Playa de Caleta de Fuste",
+      "town": "Caleta de Fuste",
+      "title": {
+        "de": "Neujahrsbaden in Caleta de Fuste",
+        "en": "New Year’s swim in Caleta de Fuste",
+        "es": "Feliz Baño Nuevo en Caleta de Fuste"
+      },
+      "text": {
+        "de": "Gemeinsam ins Meer und ins neue Jahr.",
+        "en": "Into the sea and into the new year together.",
+        "es": "Al mar todos juntos para empezar el año."
+      },
+      "url": "https://diariodefuerteventura.com/noticia/caleta-de-fuste-celebra-fin-de-a%C3%B1o-con-campanadas-cotill%C3%B3n-y-mucho-ritmo",
+      "source": "Diario de Fuerteventura",
+      "checked": "2026-12-31"
     },
     {
       "id": "reyes-lajita",
@@ -601,7 +693,7 @@
       },
       "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "reyes-sued",
@@ -626,7 +718,7 @@
       },
       "url": "https://www.canariasfiestas.es/2026/12/08/pajara-navidad-2026/",
       "source": "Ayuntamiento de Pájara",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "reyes-tuineje",
@@ -647,7 +739,7 @@
       },
       "url": "https://www.instagram.com/p/Dgu-4RJsf-Q/",
       "source": "Ayuntamiento de Tuineje",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "reyes-gran-tarajal",
@@ -668,7 +760,7 @@
       },
       "url": "https://www.instagram.com/p/Dgu-4RJsf-Q/",
       "source": "Ayuntamiento de Tuineje",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "reyes-betancuria",
@@ -693,7 +785,49 @@
       },
       "url": "https://www.instagram.com/p/DhLwlM-hnfZ/",
       "source": "Ayuntamiento de Betancuria",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "reyes-caleta",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "11:30",
+      "kids": true,
+      "town": "Caleta de Fuste",
+      "title": {
+        "de": "Die Heiligen Drei Könige in Caleta de Fuste",
+        "en": "The Three Kings in Caleta de Fuste",
+        "es": "Los Reyes Magos en Caleta de Fuste"
+      },
+      "text": {
+        "de": "Der Umzug geht vom Sporthafen zur Plaza de Caleta de Fuste.",
+        "en": "The parade goes from the marina to the Plaza de Caleta de Fuste.",
+        "es": "Cabalgata desde el Muelle Deportivo hasta la plaza de Caleta de Fuste."
+      },
+      "url": "https://ayto-antigua.es/wp-content/uploads/2026/12/Screenshot-2026-12-23-081610.png",
+      "source": "Ayuntamiento de Antigua",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "reyes-antigua",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "18:00",
+      "kids": true,
+      "town": "Antigua",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige in Antigua",
+        "en": "Three Kings parade in Antigua",
+        "es": "Cabalgata de Reyes en Antigua"
+      },
+      "text": {
+        "de": "Die Könige kommen von El Durazno zur Plaza de Antigua.",
+        "en": "The Kings come from El Durazno to the Plaza de Antigua.",
+        "es": "Los Reyes llegan desde El Durazno hasta la plaza de Antigua."
+      },
+      "url": "https://ayto-antigua.es/wp-content/uploads/2026/12/Screenshot-2026-12-23-081610.png",
+      "source": "Ayuntamiento de Antigua",
+      "checked": "2026-12-31"
     },
     {
       "id": "karneval-corralejo",
@@ -835,7 +969,7 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-27"
+      "checked": "2026-12-31"
     },
     {
       "id": "zirkus-puerto",
@@ -879,7 +1013,7 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-27",
+      "checked": "2026-12-31",
       "spanish": true
     }
   ],
