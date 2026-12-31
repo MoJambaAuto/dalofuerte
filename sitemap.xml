@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- <url><loc>https://dalofuerte.de/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/en/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/impressum/</loc><lastmod>2026-12-17</lastmod></url>
  <url><loc>https://dalofuerte.de/datenschutz/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/privacy/</loc><lastmod>2026-12-28</lastmod></url>
@@ -42,7 +42,7 @@
  <url><loc>https://dalofuerte.de/de/hilfe/wetter-nach-monat/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/hilfe/wind-strand/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/insel-schuetzen/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/de/karte/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/karte/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>
@@ -160,10 +160,10 @@
  <url><loc>https://dalofuerte.de/de/orte/tebeto/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/vallebron-weg/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/de/termine/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/termine/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/de/ueber-dalofuerte/</loc><lastmod>2026-12-24</lastmod></url>
  <url><loc>https://dalofuerte.de/en/about/</loc><lastmod>2026-12-24</lastmod></url>
- <url><loc>https://dalofuerte.de/en/events/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/events/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/airport-bus/</loc><lastmod>2026-12-25</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/airport-departure/</loc><lastmod>2026-12-26</lastmod></url>
@@ -188,7 +188,7 @@
  <url><loc>https://dalofuerte.de/en/help/weather-by-month/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/where-to-stay/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/without-a-car/</loc><lastmod>2026-12-26</lastmod></url>
- <url><loc>https://dalofuerte.de/en/map/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/map/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>
@@ -307,7 +307,7 @@
  <url><loc>https://dalofuerte.de/en/places/vallebron-weg/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/protect-the-island/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/agenda/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/agenda/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/aeropuerto-salida/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/autobus-aeropuerto/</loc><lastmod>2026-12-25</lastmod></url>
@@ -440,7 +440,7 @@
  <url><loc>https://dalofuerte.de/es/lugares/tebeto/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/vallebron-weg/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/mapa/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/mapa/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>
