@@ -1,6 +1,7 @@
 /* Reliefkarte von Fuerteventura für die Website (src/components/MapPage.astro) und für die App (apps/mobile/map/pack.js).
    Orte und Wörter kommen aus window.KARTE. Die App gibt dort außerdem mit:
      tile(schlüssel)     Adresse einer Höhenkachel, denn sie hat alle Kacheln in der Datei
+     clip(name), scene(id)  Adressen der Bewegtbilder im Meer und der Fotos in den Fenstern
      open                Ort, der gleich beim Öffnen gezeigt wird
      show(id), hide()    ein Ort ist gewählt oder abgewählt; die App zeigt dazu ihre eigene Ortskarte statt der hiesigen
      ready()             die Karte steht
@@ -17,7 +18,7 @@ const KINDS={beach:[S.kinds.beach[0],S.kinds.beach[1],'<path d="M3 9c2.200 0 2.2
   travel:[S.kinds.travel[0],S.kinds.travel[1],'<path d="M10.500 21l1.500-6-5 1.500-1 2.500H4l1-4-1-4h2l1 2.500 5 1.500-1.500-6h2.500l3.500 6h3.500a1.500 1.500 0 010 3H15.500L12 21z"/>']};
 /* Ein Ratgeber zeigt die Karte mit ?nur=<ids>: nur diese Orte, ohne Kopf, Filter und Leiste (siehe src/components/LiveMap.astro) */
 const NUR=new Set((new URLSearchParams(location.search).get('nur')||'').split(',').filter(Boolean)), EMBED=NUR.size>0;
-const hidden=p=>EMBED?!NUR.has(p.id):p.k==='shop'||p.k==='travel'||p.k==='events';
+const hidden=p=>EMBED?!NUR.has(p.id):p.k==='shop'||p.k==='travel'||(p.k==='events'&&!p.next);
 const RAY='<path d="M12 3.500l8.500 7.500-8.500 4.500L3.500 11z"/><path d="M12 15.500c0 2.500.500 4 2 5.500"/>';
 const SWIM='<circle cx="17.500" cy="6.500" r="2"/><path d="M4 13.500l5-3.500 4 3.500 4.500-1.500"/><path d="M3 18.500c2.200 0 2.200 1.500 4.500 1.500s2.300-1.500 4.500-1.500 2.200 1.500 4.500 1.500 2.300-1.500 4.500-1.500"/>';
 const NOSWIM=SWIM+'<path d="M4.500 3.500l15 17" stroke-width="2.400"/>';
@@ -121,7 +122,7 @@ function overview(ms){const P=pose(), held=map.getPadding(); map.setPadding(FREE
 
 map.on('load',()=>{
   map.setTerrain({source:'land3d',exaggeration:1.700});
-  addMarkers(); ready=true; addLife(); zoomClass(); declutter();
+  addMarkers(); ready=true; addLife(); zoomClass(); declutter(); if(!EMBED) soon(5200);
   /* Aufruf von einer Ort-Seite (?o=<id>) öffnet gleich diesen Ort */
   const open=K.open||new URLSearchParams(location.search).get('o'), want=PLACES.find(p=>p.id===open);
   if(want) setTimeout(()=>select(want),350); else setTimeout(()=>overview(2800),350);
@@ -205,7 +206,7 @@ function placeTowns(frame){
       if(ok) break; }
     if(!ok) l.classList.add('none'); }
   /* Die Zierde im Meer nimmt die erste ihrer Lagen, die weder Namen noch Punkte noch andere Zierde berührt; sonst bleibt sie aus */
-  const c0=map.getContainer().getBoundingClientRect(), set=[];
+  const c0=map.getContainer().getBoundingClientRect(), set=pane?[pane.rect]:[];
   for(const w of life){ if(w.film&&!w.on) continue; let free=null, fr=null;
     for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
       if(rs.some(r=>leaves(r,frame,4)||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2))||(w.film&&(knobs.some(q=>hits(r,q,3))||overLand(r))))) continue; free=[lon,lat]; fr=rs; break; }
@@ -282,6 +283,73 @@ function addClip({name,frames,cols,first,every,at,...size}){
     at.push(at.shift()); one.on=true; declutter(); if(el.classList.contains('cov')){ one.on=false; return again(); } film.style.visibility='visible';
     film.animate(steps,{duration:frames/12*1000}).onfinish=()=>{ film.style.visibility=''; one.on=false; again(); }; }
   const picture=new Image(); picture.onload=()=>{ film.style.backgroundImage='url("'+picture.src+'")'; setTimeout(play,first*1000); }; picture.src=clipUrl(name); }
+/* Fenster zur Insel: Damit man sieht, dass hinter jedem Punkt etwas steckt, läuft beim Öffnen einmal eine Welle von Norden nach Süden
+   durch die Punkte. Danach geht nacheinander an einem Punkt ein rundes Fenster auf, mit einem eigenen Foto des Orts oder mit dem
+   nächsten Termin (tools/karte-fenster.py, nextInTown). Es schwebt möglichst über dem Meer und führt zum Ort.
+   Sobald jemand die Karte anfasst, ist Ruhe; wer einmal einen Ort geöffnet hat, sieht keine Welle mehr und seltener ein Fenster. */
+const SCENES=['betancuria','faro-morro-jable','mn-ajuy','calderon-hondo','costa-calma','molinos-tiscamanita','faro-jandia','salinas-carmen','guise-ayose','pn-jandia','faro-entallada','castillo','sicasumbre'];
+const sceneUrl=K.scene||(id=>'/karte/fenster/'+id+'.webp');
+let pane=null, turn=0, shots=0, days=0, knows=false, touched=0, clock=0;
+const soon=ms=>{ clearTimeout(clock); clock=setTimeout(scene,ms); };
+function scene(){
+  if(document.hidden||root.matches('.still,.near')||current||map.isMoving()||Date.now()-touched<7000||$('src').classList.contains('open')) return soon(1500);
+  const wave=!knows&&!calm&&turn%5===0; if(wave) ripple(); turn++; clearTimeout(clock); clock=setTimeout(openPane,wave?1900:0); }
+/* Die Welle: Jeder Punkt hüpft einmal, von Norden nach Süden */
+function ripple(){ const top=28.760, span=0.720;
+  for(const p of PLACES){ const mark=marks.get(p.id); if(!mark||off(p)||p.k==='sea') continue;
+    mark.el.querySelector('.mk-d').animate([{transform:'none'},{transform:'translateY(-9px) scale(1.450)',offset:0.350},{transform:'translateY(1px) scale(0.940)',offset:0.700},{transform:'none'}],
+      {duration:620,delay:Math.max(0,(top-p.lat)/span)*1300,easing:'ease-in-out'}); } }
+/* Im Wechsel zwei Orte und ein Termin; ist ein Filter gewählt, nur was er zeigt */
+function nextPane(){ const dated=PLACES.filter(p=>p.next&&!off(p)), seen=SCENES.map(id=>PLACES.find(p=>p.id===id)).filter(p=>p&&!off(p));
+  if(dated.length&&(!seen.length||(shots+days)%3===1)) return dated[days++%dated.length];
+  return seen[shots++%seen.length]; }
+function openPane(){ const p=nextPane(); if(!p||current||map.isMoving()) return soon(3000);
+  if(p.next) return showPane(p); const picture=new Image(); picture.onload=()=>current||map.isMoving()?soon(1500):showPane(p,picture.src); picture.onerror=()=>soon(3000); picture.src=sceneUrl(p.id); }
+function showPane(p,photo){ closePane(true);
+  const el=document.createElement('div'), line=document.createElement('i'), button=document.createElement('button'), round=document.createElement('span'), name=document.createElement('span');
+  const add=(tag,text,to)=>{ const e=document.createElement(tag); e.textContent=text; to.append(e); };
+  /* Vorleser finden jeden Ort an seiner Marke; das Fenster kommt und geht und bliebe für sie nur Unruhe. */
+  el.className='pane'; el.setAttribute('aria-hidden','true'); button.type='button'; button.tabIndex=-1; round.className='pane-r'; name.className='pane-n';
+  if(photo){ const img=document.createElement('img'); img.src=photo; img.alt=''; round.append(img); add('b',p.t,name); }
+  else { round.classList.add('date'); p.next.when.forEach((w,i)=>add(i===1?'b':'small',w,round)); add('b',p.next.title,name); if(!p.next.title.includes(p.t)) add('small',p.t,name); }
+  button.append(round,name); el.append(line,button); el.style.setProperty('--c','var(--k-'+p.k+')');
+  const m=put(el,p.lat,p.lon), size=round.offsetWidth;
+  /* Bricht der Name um, bliebe das Schild sonst so breit wie eine volle Zeile. */
+  const zoom=round.getBoundingClientRect().width/size, text=document.createRange(), wide=[...name.children].map(line=>{ text.selectNodeContents(line); return text.getBoundingClientRect().width; });
+  name.style.width=Math.ceil(Math.max(...wide)/zoom)+26+'px';
+  const w=Math.max(size,name.offsetWidth), h=button.offsetHeight, spot=freeSpot(p,size,w,h,name.offsetWidth);
+  if(!spot){ m.remove(); return soon(1200); }
+  const {x,y,rect,under}=spot, far=Math.hypot(x,y);
+  button.style.cssText='left:'+(x-w/2)+'px;top:'+(y-size/2)+'px;width:'+w+'px;transform-origin:'+(w/2-x)+'px '+(size/2-y)+'px';
+  line.style.cssText='width:'+Math.max(0,far-size/2)+'px;transform:rotate('+Math.atan2(y,x)+'rad)';
+  under.forEach(e=>e.classList.add('under')); pane={m,el,rect,under}; marks.get(p.id).el.classList.add('from'); pane.from=marks.get(p.id).el;
+  void el.offsetWidth; el.classList.add('open'); placeTowns(visible());
+  const stay=()=>{ if(calm) return; clearTimeout(clock); clock=setTimeout(()=>{ closePane(); soon(knows?9000:1500); },5000); };
+  button.addEventListener('click',e=>{ e.stopPropagation(); select(p); });
+  button.addEventListener('mouseenter',()=>clearTimeout(clock)); button.addEventListener('mouseleave',()=>{ if(pane&&pane.el===el) stay(); });
+  stay(); }
+function closePane(now){ if(!pane) return; const {m,el,under,from}=pane; pane=null; under.forEach(e=>e.classList.remove('under')); from.classList.remove('from');
+  el.classList.remove('open'); if(now) m.remove(); else setTimeout(()=>m.remove(),450); }
+/* Der beste Platz für das Fenster rund um seinen Punkt: ganz im Bild, frei von Knöpfen, lieber über dem Meer als über Land und Namen */
+function freeSpot(p,size,w,h,tag){
+  const box=map.getContainer().getBoundingClientRect(), at=map.project([p.lon,p.lat]), px=box.left+at.x, py=box.top+at.y, frame=visible(), knobs=panels();
+  if(!hits({left:px,right:px,top:py,bottom:py},frame,-10)) return null;
+  const things=[...[...marks.entries()].filter(([id,{el}])=>id!==p.id&&el.offsetParent&&!el.matches('.off,.cov')).map(([,{el}])=>({el,r:el.querySelector('.mk-d').getBoundingClientRect(),n:1})),
+    ...towns.filter(t=>t.el.offsetParent&&!t.label.classList.contains('none')).map(t=>({el:t.el,r:t.label.getBoundingClientRect(),n:4}))];
+  const films=life.filter(q=>q.on).map(q=>q.film.getBoundingClientRect());
+  let best=null;
+  for(let far=size/2+22;far<=size/2+150;far+=16) for(let a=0;a<24;a++){
+    const x=Math.cos(a*Math.PI/12)*far, y=Math.sin(a*Math.PI/12)*far, rect={left:px+x-w/2,right:px+x+w/2,top:py+y-size/2,bottom:py+y-size/2+h};
+    if(leaves(rect,frame,8)||knobs.some(k=>hits(rect,k,8))||films.some(f=>hits(rect,f,4))||hits({left:px,right:px,top:py,bottom:py},rect,8)) continue;
+    const mid=px+x, parts=[{left:mid-size/2,right:mid+size/2,top:rect.top,bottom:rect.top+size},{left:mid-tag/2,right:mid+tag/2,top:rect.top+size,bottom:rect.bottom}];
+    const under=things.filter(t=>parts.some(r=>hits(r,t.r,2))); let land=0;
+    for(const u of [0.150,0.500,0.850]) for(const v of [0.100,0.500,0.900]) if(isLand(flat(rect.left-box.left+u*w,rect.top-box.top+v*h))) land++;
+    /* Die Linie zum Punkt läuft möglichst durch keinen Ortsnamen */
+    const crossed=things.filter(t=>t.n>1&&[0.100,0.200,0.300,0.400,0.500,0.600,0.700].some(s=>hits({left:px+x*s,right:px+x*s,top:py+y*s,bottom:py+y*s},t.r,2))).length;
+    const cost=under.reduce((n,t)=>n+t.n,0)*3+crossed*9+land*2.500+far/14; if(!best||cost<best.cost) best={x,y,rect,cost,under:under.map(t=>t.el)}; }
+  return best; }
+map.on('movestart',e=>{ if(e.originalEvent) touched=Date.now(); if(pane){ closePane(); soon(3000); } });
+
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist. Wer schon tippt, während die Karte noch lädt, bekommt seine Auswahl
    mit den Marken (addMark), deshalb darf hier eine Marke fehlen. */
 function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES){ const mark=marks.get(p.id); if(mark) mark.el.classList.toggle('off',off(p)); } root.classList.toggle('dated',filter==='events'); declutter(); }
@@ -292,6 +360,7 @@ const $=id=>document.getElementById(id);
 /* Die Quellen klappen über der Leiste auf. Ein Tipp auf die Karte, einen Ort oder einen Filter klappt sie wieder zu. */
 const sources=open=>{ $('src').classList.toggle('open',open); $('srcB').setAttribute('aria-expanded',open); };
 function select(p){
+  knows=true; closePane();
   if(current) marks.get(current.id).el.classList.remove('on');
   current=p; marks.get(p.id).el.classList.add('on'); applyFilter();
   if(!K.show) fillSheet(p);
@@ -327,11 +396,11 @@ function listDates(dates){ const add=(tag,text,to)=>{const e=document.createElem
     a.href=d.href; day.className='day '+d.tone+(d.span?' span':''); d.when.forEach((w,i)=>w&&add(d.week||i===1?'b':'span',w,day));
     const title=add('strong',d.title,txt); if(d.es) title.lang='es'; add('small',d.info,txt); a.append(day,txt); li.append(a); return li; }));
   $('sE').scrollTop=0; }
-const closeSheet=K.close=()=>{ sources(false); if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; if(waiting) K.setDates(waiting); applyFilter(); root.classList.remove('sel'); if(K.hide) K.hide(); };
+const closeSheet=K.close=()=>{ sources(false); if(!current)return; marks.get(current.id).el.classList.remove('on'); current=null; touched=Date.now(); soon(3000); if(waiting) K.setDates(waiting); applyFilter(); root.classList.remove('sel'); if(K.hide) K.hide(); };
 if(!K.show) $('sX').addEventListener('click',closeSheet);
 if(EMBED) $('sM').target='_top';
 $('north').addEventListener('click',()=>{map.easeTo({bearing:0,duration:calm?0:900});root.classList.add('moved');});
-map.on('click',closeSheet);
+map.on('click',()=>{ touched=Date.now(); if(pane){ closePane(); soon(3000); } closeSheet(); });
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
 $('home').addEventListener('click',()=>{closeSheet();overview(2200);});
 $('srcB').addEventListener('click',()=>sources(!$('src').classList.contains('open')));
@@ -340,7 +409,7 @@ $('srcB').addEventListener('click',()=>sources(!$('src').classList.contains('ope
 const chips=$('chips');
 function chip(label,k){const b=document.createElement('button');b.type='button';b.className='chip'+(k?'':' all')+(k==='events'?' events':'');b.setAttribute('aria-pressed',String(filter===k));
   if(k){b.style.setProperty('--c','var(--k-'+k+')');b.innerHTML='<i></i>';} b.append(label);
-  b.addEventListener('click',()=>{filter=k;sources(false);applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
+  b.addEventListener('click',()=>{filter=k;sources(false);closePane();soon(1800);applyFilter();chips.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));});
   chips.append(b);}
 chip(S.all,null); for(const k of ['events','beach','nature','view','sight','market','sea','travel','shop']) chip(KINDS[k][0],k);
 
