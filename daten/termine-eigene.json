@@ -1015,6 +1015,69 @@
       "source": "Ayuntamiento de Puerto del Rosario",
       "checked": "2026-12-31",
       "spanish": true
+    },
+    {
+      "id": "weihnachtsmarkt-tarajal-1",
+      "kind": "market",
+      "start": "2027-01-02",
+      "from": "17:00",
+      "kids": true,
+      "venue": "Plaza Tran Tran",
+      "town": "Gran Tarajal",
+      "title": {
+        "de": "Weihnachtsmarkt in Gran Tarajal",
+        "en": "Christmas market in Gran Tarajal",
+        "es": "Mercadillo navideño de Gran Tarajal"
+      },
+      "text": {
+        "de": "Ab 17 Uhr auf der Plaza Tran Tran, kurz vor dem Dreikönigsfest.",
+        "en": "From 5 pm on Plaza Tran Tran, just before Three Kings.",
+        "es": "Desde las 17 h en la plaza Tran Tran, en vísperas de Reyes."
+      },
+      "url": "https://www.teneriffa-news.com/es/agenda/agenda-fuerteventura/mercadillo-navideno-gran-tarajal",
+      "source": "Teneriffa News",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "weihnachtsmarkt-tarajal-2",
+      "kind": "market",
+      "start": "2027-01-03",
+      "from": "17:00",
+      "kids": true,
+      "venue": "Plaza Tran Tran",
+      "town": "Gran Tarajal",
+      "title": {
+        "de": "Weihnachtsmarkt in Gran Tarajal",
+        "en": "Christmas market in Gran Tarajal",
+        "es": "Mercadillo navideño de Gran Tarajal"
+      },
+      "text": {
+        "de": "Ab 17 Uhr auf der Plaza Tran Tran, kurz vor dem Dreikönigsfest.",
+        "en": "From 5 pm on Plaza Tran Tran, just before Three Kings.",
+        "es": "Desde las 17 h en la plaza Tran Tran, en vísperas de Reyes."
+      },
+      "url": "https://www.teneriffa-news.com/es/agenda/agenda-fuerteventura/mercadillo-navideno-gran-tarajal",
+      "source": "Teneriffa News",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "handpan-festival",
+      "kind": "music",
+      "start": "2027-02-04",
+      "end": "2027-02-08",
+      "title": {
+        "de": "Canarias Handpan Festival",
+        "en": "Canarias Handpan Festival",
+        "es": "Canarias Handpan Festival"
+      },
+      "text": {
+        "de": "Workshops und Konzerte rund um die Handpan, ein Klanginstrument aus Stahl, in der Nähe von Lajares. Tagespass 100 €, alle Tage ab 190 €.",
+        "en": "Workshops and concerts around the handpan, a melodic steel instrument, near Lajares. Day pass €100, all days from €190.",
+        "es": "Talleres y conciertos en torno al handpan, un instrumento melódico de acero, cerca de Lajares. Pase de día 100 €, todos los días desde 190 €."
+      },
+      "url": "https://canariashandpanfestival.com/",
+      "source": "Canarias Handpan Festival",
+      "checked": "2026-12-31"
     }
   ],
   "weekly": [

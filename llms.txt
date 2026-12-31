@@ -183,6 +183,10 @@
 - [Leuchtturm von Morro Jable](https://dalofuerte.de/de/orte/faro-morro-jable/): 60 Meter hoch, seit 1996 in Betrieb und von weit her zu sehen: Der Leuchtturm steht zwischen Salzwiese und Strand in Morro Jable.
 - [Centro de Arte Juan Ismael](https://dalofuerte.de/de/orte/juan-ismael/): Moderne Kunst in einem alten Kino in Puerto del Rosario, bei freiem Eintritt. Von oben hast du einen schönen Blick auf den Hafen.
 - [La Oliva, der Ort](https://dalofuerte.de/de/orte/la-oliva-ort/): Ein ruhiger Ort im Norden mit einer der größten Kirchen der Insel und vielen Cafés. Gut für eine Pause zwischen Strand und Bergen.
+- [Höhlen von Ajuy](https://dalofuerte.de/de/orte/hoehlen-ajuy/): Ein Weg vom schwarzen Strand über versteinerte Dünen zu zwei großen Meereshöhlen. Unterwegs liegt das älteste Gestein der Kanaren.
+- [Kapelle El Tanquito am Berg Cardón](https://dalofuerte.de/de/orte/tanquito/): Leichte Wanderung am Montaña Cardón zu einer kleinen Kapelle mit Quelle: 4,3 Kilometer, 175 Höhenmeter. Unterwegs siehst du beide Küsten.
+- [Palmenhain Buen Paso](https://dalofuerte.de/de/orte/buen-paso/): Rund 50 Kanarische Palmen am Weg durch die Schlucht Las Peñitas. Schon die Eroberer schrieben 1402 von diesem Hain.
+- [Küstenweg und alte Mauer bei La Pared](https://dalofuerte.de/de/orte/istmo-la-pared/): Ein Weg an der wilden Westküste und die Reste einer über 1.000 Jahre alten Mauer, die La Pared den Namen gab.
 
 ## Lugares de interés en Fuerteventura (es-ES)
 - [Corralejo Viejo](https://dalofuerte.de/es/lugares/corralejo-viejo/): Playa urbana de Corralejo de aguas turquesas, casi siempre con poco oleaje. Con rampas y pasarelas hasta la arena.
@@ -293,6 +297,10 @@
 - [Faro de Morro Jable](https://dalofuerte.de/es/lugares/faro-morro-jable/): 60 metros de altura, en servicio desde 1996 y visible desde lejos: el faro se levanta entre el saladar y la playa de Morro Jable.
 - [Centro de Arte Juan Ismael](https://dalofuerte.de/es/lugares/juan-ismael/): Arte contemporáneo en un antiguo cine de Puerto del Rosario, con entrada gratuita. Desde arriba hay una bonita vista del puerto.
 - [La Oliva, el pueblo](https://dalofuerte.de/es/lugares/la-oliva-ort/): Un pueblo tranquilo del norte, con una de las iglesias más grandes de la isla y muchas cafeterías. Ideal para una pausa.
+- [Cuevas de Ajuy](https://dalofuerte.de/es/lugares/hoehlen-ajuy/): Un sendero desde la playa negra, sobre dunas fósiles, hasta dos grandes cuevas marinas. En el camino, las rocas más antiguas de Canarias.
+- [Ermita de El Tanquito, Montaña de Cardón](https://dalofuerte.de/es/lugares/tanquito/): Ruta fácil en la Montaña de Cardón hasta una pequeña ermita con manantial: 4,3 kilómetros y 175 metros de desnivel. Por el camino se ven las dos costas.
+- [Palmeral de Buen Paso](https://dalofuerte.de/es/lugares/buen-paso/): Medio centenar de palmeras canarias en el sendero de Las Peñitas. Los conquistadores ya hablaban de este palmeral en 1402.
+- [Istmo de La Pared y muralla aborigen](https://dalofuerte.de/es/lugares/istmo-la-pared/): Un sendero por la costa salvaje de barlovento y los restos de una muralla de más de 1.000 años que dio nombre a La Pared.
 
 ## Places to see on Fuerteventura (en-GB)
 - [Corralejo Viejo](https://dalofuerte.de/en/places/corralejo-viejo/): Town beach in Corralejo with turquoise water, mostly with few waves. Ramps and walkways lead onto the sand.
@@ -403,6 +411,10 @@
 - [Morro Jable lighthouse](https://dalofuerte.de/en/places/faro-morro-jable/): 60 metres tall, in service since 1996 and visible from afar: the lighthouse stands between the salt marsh and the beach in Morro Jable.
 - [Centro de Arte Juan Ismael](https://dalofuerte.de/en/places/juan-ismael/): Contemporary art in a former cinema in Puerto del Rosario, with free admission. From upstairs you get a lovely view of the harbour.
 - [La Oliva, the village](https://dalofuerte.de/en/places/la-oliva-ort/): A quiet village in the north with one of the largest churches on the island and plenty of cafés. Good for a break from the beach.
+- [Ajuy Caves](https://dalofuerte.de/en/places/hoehlen-ajuy/): A path from the black beach over fossil dunes to two large sea caves. On the way you pass the oldest rocks in the Canaries.
+- [El Tanquito chapel on Montaña Cardón](https://dalofuerte.de/en/places/tanquito/): An easy walk on Montaña Cardón to a small chapel with a spring: 4.3 kilometres, 175 metres of ascent. On the way you see both coasts.
+- [Buen Paso palm grove](https://dalofuerte.de/en/places/buen-paso/): Around 50 Canary Island date palms on the path through the Las Peñitas gorge. The conquerors already wrote about this grove in 1402.
+- [Coastal path and ancient wall at La Pared](https://dalofuerte.de/en/places/istmo-la-pared/): A path along the wild west coast and the remains of a wall more than 1,000 years old that gave La Pared its name.
 
 ## Map of Fuerteventura
 - [Inselkarte Fuerteventura](https://dalofuerte.de/de/karte/): Fuerteventura als Reliefkarte: Strände, Aussichtspunkte, Natur, Kultur, Märkte, Tiere im Meer und Supermärkte. Jeden Ort kannst du antippen und als Route in Google Maps öffnen.
