@@ -206,10 +206,10 @@ function placeTowns(frame){
     if(!ok) l.classList.add('none'); }
   /* Die Zierde im Meer nimmt die erste ihrer Lagen, die weder Namen noch Punkte noch andere Zierde berührt; sonst bleibt sie aus */
   const c0=map.getContainer().getBoundingClientRect(), set=[];
-  for(const w of life){ let free=null, fr=null;
+  for(const w of life){ if(w.film&&!w.on) continue; let free=null, fr=null;
     for(const [lat,lon] of w.at){ const p=map.project([lon,lat]), rs=w.box.map(b=>({left:c0.left+p.x+b[0],right:c0.left+p.x+b[2],top:c0.top+p.y+b[1],bottom:c0.top+p.y+b[3]}));
-      if(rs.some(r=>leaves(r,frame,4)||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2)))) continue; free=[lon,lat]; fr=rs; break; }
-    w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
+      if(rs.some(r=>leaves(r,frame,4)||named.some(q=>hits(r,q.r,2))||busy.some(q=>!q.gone&&hits(r,q.r,1))||set.some(q=>hits(r,q,2))||(w.film&&(knobs.some(q=>hits(r,q,3))||overLand(r))))) continue; free=[lon,lat]; fr=rs; break; }
+    w.el.classList.toggle('cov',!free); if(free){ set.push(...fr); if(w.film) w.at.unshift(...w.at.splice(w.at.findIndex(p=>p[0]===free[1]&&p[1]===free[0]),1)); const n=w.m.getLngLat(); if(n.lng!==free[0]||n.lat!==free[1]) w.m.setLngLat(free); } } }
 function zoomClass(){const z=map.getZoom(); root.classList.toggle('wide',z>9.900); root.classList.toggle('near',z>10.300); root.classList.toggle('close',z>11.700);}
 
 /* Markierungen und Ortsnamen */
@@ -254,16 +254,34 @@ if(!EMBED) K.setDates=list=>{
   PLACES.push(...list);
   if(ready){ list.forEach(addMark); declutter(); }
 };
-/* Wellen vor den Surfstränden, reine Zierde und nicht antippbar (Quelle: visitfuerteventura.com, Lagen der Strände: OpenStreetMap).
+/* Wellen vor den Surfstränden, Wal und Delfin: reine Zierde und nicht antippbar (Wellen: Quelle: visitfuerteventura.com, Lagen der Strände: OpenStreetMap).
    Jede Stelle hat mehrere Lagen im Meer; placeTowns nimmt die erste, die weder Namen noch Punkte berührt. */
 const LIFE={ wv:[{a:0,at:[[28.762,-13.995],[28.77,-13.9514],[28.765,-14.02],[28.775,-13.93],[28.78,-13.99]]},{a:-90,at:[[28.7,-14.04],[28.7,-14.06],[28.652,-14.032],[28.68,-14.06],[28.62,-14.045],[28.72,-14.03]]},{a:-70,at:[[28.2165,-14.241],[28.24,-14.225]]}] };
 const LIFEBOX={wv:[[-13,-10,13,10]]};
 const LIFEHTML={
   wv:'<svg class="wv" viewBox="0 0 32 24"><path d="M4 6q4-3 8 0t8 0 8 0"/><path d="M2 12q4.500-3 9 0t9 0 9 0"/><path d="M5 18q4-3 8 0t8 0 6 0"/></svg>' };
+/* Wal und Delfin: echte Bewegtbilder als Bildfolge (12 Bilder je Sekunde, `cols` Bilder je Zeile, doppelt so groß gespeichert wie gezeigt).
+   first und every: Sekunden bis zum ersten Auftritt und zwischen zwei Auftritten. Jeder Auftritt beginnt an der nächsten freien Lage in `at`. */
+const CLIPS=[
+  {name:'delfin',w:95,h:49.500,frames:50,cols:8,first:2,every:17,at:[[28.34,-14.34],[28.02,-14.1],[28.7,-13.58],[28.46,-14.3],[28.06,-13.86],[28.9,-14.18]]},
+  {name:'wal',w:120,h:70,frames:59,cols:8,first:8,every:26,at:[[28.06,-14.06],[28.34,-14.5],[28.5,-14.26],[28.7,-13.54],[27.98,-14.1],[28.74,-14.58]]}];
+const clipUrl=K.clip||(name=>'/karte/meer/'+name+'.webp');
 const life=[];
 function addLife(){ for(const k in LIFE) for(const {a,at} of LIFE[k]){ const el=document.createElement('div'); el.className='life lf-'+k; el.setAttribute('aria-hidden','true'); el.innerHTML=LIFEHTML[k];
     const m=put(el,...at[0],{opacityWhenCovered:'1',...(k==='wv'?{rotation:a,rotationAlignment:'map'}:{})});
-    life.push({el,m,at,box:LIFEBOX[k]}); } }
+    life.push({el,m,at,box:LIFEBOX[k]}); }
+  if(!EMBED&&!calm) CLIPS.forEach(addClip); }
+function addClip({name,frames,cols,first,every,at,...size}){
+  const scale=innerWidth<760?0.840:1, w=size.w*scale, h=size.h*scale;
+  const el=document.createElement('div'), film=document.createElement('div'); el.className='life'; el.setAttribute('aria-hidden','true'); film.className='film'; el.append(film);
+  film.style.cssText='width:'+w+'px;height:'+h+'px;left:'+-w/2+'px;top:'+-h/2+'px;background-size:'+w*cols+'px auto';
+  const m=put(el,...at[0],{opacityWhenCovered:'1'}), one={el,m,at,film,box:[[-w/2,-h/2,w/2,h/2]]}; life.push(one);
+  const steps=Array.from({length:frames},(_,i)=>({backgroundPosition:-(i%cols)*w+'px '+-Math.floor(i/cols)*h+'px',easing:'step-end'}));
+  const again=()=>setTimeout(play,every*1000);
+  function play(){ if(document.hidden||root.classList.contains('still')||!el.offsetParent) return again();
+    at.push(at.shift()); one.on=true; declutter(); if(el.classList.contains('cov')){ one.on=false; return again(); } film.style.visibility='visible';
+    film.animate(steps,{duration:frames/12*1000}).onfinish=()=>{ film.style.visibility=''; one.on=false; again(); }; }
+  const picture=new Image(); picture.onload=()=>{ film.style.backgroundImage='url("'+picture.src+'")'; setTimeout(play,first*1000); }; picture.src=clipUrl(name); }
 /* Supermärkte erscheinen nur, solange ihr Filter gewählt ist. Wer schon tippt, während die Karte noch lädt, bekommt seine Auswahl
    mit den Marken (addMark), deshalb darf hier eine Marke fehlen. */
 function applyFilter(){ root.classList.toggle('nolife',!!filter&&filter!=='sea'&&filter!=='beach'); for(const p of PLACES){ const mark=marks.get(p.id); if(mark) mark.el.classList.toggle('off',off(p)); } root.classList.toggle('dated',filter==='events'); declutter(); }
