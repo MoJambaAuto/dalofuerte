@@ -183,6 +183,7 @@ function overLand(r){ try{ const c=map.getContainer().getBoundingClientRect();
 function placeTowns(frame){
   const knobs=[...document.querySelectorAll('.chip,#north,.bar .pill')].filter(e=>getComputedStyle(e).visibility!=='hidden').map(e=>e.getBoundingClientRect());
   const busy=[...document.querySelectorAll('.chips,.pill,#sheet')].map(e=>({r:e.getBoundingClientRect()})).filter(q=>q.r.width>0);
+  if(pane) busy.push(...pane.parts.map(r=>({r})));
   const labels=root.classList.contains('close');
   for(const {el} of marks.values()){ el.classList.remove('cov'); if(el.classList.contains('off'))continue;
     const sea=el.classList.contains('sea')&&!el.classList.contains('on');
@@ -319,17 +320,17 @@ function showPane(p,photo){ closePane(true);
   name.style.width=Math.ceil(Math.max(...wide)/zoom)+26+'px';
   const w=Math.max(size,name.offsetWidth), h=button.offsetHeight, spot=freeSpot(p,size,w,h,name.offsetWidth);
   if(!spot){ m.remove(); return soon(1200); }
-  const {x,y,rect,under}=spot, far=Math.hypot(x,y);
+  const {x,y,rect,parts,under}=spot, far=Math.hypot(x,y);
   button.style.cssText='left:'+(x-w/2)+'px;top:'+(y-size/2)+'px;width:'+w+'px;transform-origin:'+(w/2-x)+'px '+(size/2-y)+'px';
   line.style.cssText='width:'+Math.max(0,far-size/2)+'px;transform:rotate('+Math.atan2(y,x)+'rad)';
-  under.forEach(e=>e.classList.add('under')); pane={m,el,rect,under}; marks.get(p.id).el.classList.add('from'); pane.from=marks.get(p.id).el;
+  under.forEach(e=>e.classList.add('under')); pane={m,el,rect,parts,under}; marks.get(p.id).el.classList.add('from'); pane.from=marks.get(p.id).el;
   void el.offsetWidth; el.classList.add('open'); placeTowns(visible());
   const stay=()=>{ if(calm) return; clearTimeout(clock); clock=setTimeout(()=>{ closePane(); soon(knows?9000:1500); },5000); };
   button.addEventListener('click',e=>{ e.stopPropagation(); select(p); });
   button.addEventListener('mouseenter',()=>clearTimeout(clock)); button.addEventListener('mouseleave',()=>{ if(pane&&pane.el===el) stay(); });
   stay(); }
 function closePane(now){ if(!pane) return; const {m,el,under,from}=pane; pane=null; under.forEach(e=>e.classList.remove('under')); from.classList.remove('from');
-  el.classList.remove('open'); if(now) m.remove(); else setTimeout(()=>m.remove(),450); }
+  el.classList.remove('open'); if(now) m.remove(); else setTimeout(()=>{ m.remove(); if(!pane&&!map.isMoving()) placeTowns(visible()); },450); }
 /* Der beste Platz für das Fenster rund um seinen Punkt: ganz im Bild, frei von Knöpfen, lieber über dem Meer als über Land und Namen */
 function freeSpot(p,size,w,h,tag){
   const box=map.getContainer().getBoundingClientRect(), at=map.project([p.lon,p.lat]), px=box.left+at.x, py=box.top+at.y, frame=visible(), knobs=panels();
@@ -346,7 +347,7 @@ function freeSpot(p,size,w,h,tag){
     for(const u of [0.150,0.500,0.850]) for(const v of [0.100,0.500,0.900]) if(isLand(flat(rect.left-box.left+u*w,rect.top-box.top+v*h))) land++;
     /* Die Linie zum Punkt läuft möglichst durch keinen Ortsnamen */
     const crossed=things.filter(t=>t.n>1&&[0.100,0.200,0.300,0.400,0.500,0.600,0.700].some(s=>hits({left:px+x*s,right:px+x*s,top:py+y*s,bottom:py+y*s},t.r,2))).length;
-    const cost=under.reduce((n,t)=>n+t.n,0)*3+crossed*9+land*2.500+far/14; if(!best||cost<best.cost) best={x,y,rect,cost,under:under.map(t=>t.el)}; }
+    const cost=under.reduce((n,t)=>n+t.n,0)*3+crossed*9+land*2.500+far/14; if(!best||cost<best.cost) best={x,y,rect,parts,cost,under:under.map(t=>t.el)}; }
   return best; }
 map.on('movestart',e=>{ if(e.originalEvent) touched=Date.now(); if(pane){ closePane(); soon(3000); } });
 
