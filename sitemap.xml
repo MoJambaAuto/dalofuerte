@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- <url><loc>https://dalofuerte.de/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/en/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/es/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/</loc><lastmod>2027-01-01</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/</loc><lastmod>2027-01-01</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/impressum/</loc><lastmod>2026-12-17</lastmod></url>
  <url><loc>https://dalofuerte.de/datenschutz/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/privacy/</loc><lastmod>2026-12-28</lastmod></url>
@@ -42,7 +42,7 @@
  <url><loc>https://dalofuerte.de/de/hilfe/wetter-nach-monat/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/hilfe/wind-strand/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/insel-schuetzen/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/de/karte/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/karte/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/de/natur/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>
@@ -93,7 +93,7 @@
  <url><loc>https://dalofuerte.de/de/orte/gran-valle/</loc><lastmod>2026-12-24</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/guirra/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/guise-ayose/</loc><lastmod>2026-12-23</lastmod></url>
- <url><loc>https://dalofuerte.de/de/orte/hoehlen-ajuy/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/orte/hoehlen-ajuy/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/istmo-la-pared/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/jarugo/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/juan-gomez/</loc><lastmod>2026-12-28</lastmod></url>
@@ -136,7 +136,7 @@
  <url><loc>https://dalofuerte.de/de/orte/morro-jable/</loc><lastmod>2026-12-27</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/morro-velosa/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/museo-arqueologico/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/de/orte/museo-queso/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/orte/museo-queso/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/pajara/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/pico-zarza/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/playa-blanca/</loc><lastmod>2026-12-28</lastmod></url>
@@ -152,8 +152,8 @@
  <url><loc>https://dalofuerte.de/de/orte/puerto-lajas/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/risco-del-paso/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/roque-moro/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/de/orte/saladar-jandia/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/de/orte/salinas-carmen/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/orte/saladar-jandia/</loc><lastmod>2027-01-01</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/orte/salinas-carmen/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/salmo/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/shooting-gallery/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/sicasumbre/</loc><lastmod>2026-12-21</lastmod></url>
@@ -164,10 +164,10 @@
  <url><loc>https://dalofuerte.de/de/orte/tebeto/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/vallebron-weg/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/de/orte/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/de/termine/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/de/termine/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/de/ueber-dalofuerte/</loc><lastmod>2026-12-24</lastmod></url>
  <url><loc>https://dalofuerte.de/en/about/</loc><lastmod>2026-12-24</lastmod></url>
- <url><loc>https://dalofuerte.de/en/events/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/events/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/airport-bus/</loc><lastmod>2026-12-25</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/airport-departure/</loc><lastmod>2026-12-26</lastmod></url>
@@ -192,7 +192,7 @@
  <url><loc>https://dalofuerte.de/en/help/weather-by-month/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/where-to-stay/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/help/without-a-car/</loc><lastmod>2026-12-26</lastmod></url>
- <url><loc>https://dalofuerte.de/en/map/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/map/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/nature/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>
@@ -243,7 +243,7 @@
  <url><loc>https://dalofuerte.de/en/places/gran-valle/</loc><lastmod>2026-12-24</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/guirra/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/guise-ayose/</loc><lastmod>2026-12-23</lastmod></url>
- <url><loc>https://dalofuerte.de/en/places/hoehlen-ajuy/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/places/hoehlen-ajuy/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/istmo-la-pared/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/jarugo/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/juan-gomez/</loc><lastmod>2026-12-28</lastmod></url>
@@ -286,7 +286,7 @@
  <url><loc>https://dalofuerte.de/en/places/morro-jable/</loc><lastmod>2026-12-27</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/morro-velosa/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/museo-arqueologico/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/en/places/museo-queso/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/places/museo-queso/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/pajara/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/pico-zarza/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/playa-blanca/</loc><lastmod>2026-12-27</lastmod></url>
@@ -302,8 +302,8 @@
  <url><loc>https://dalofuerte.de/en/places/puerto-lajas/</loc><lastmod>2026-12-27</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/risco-del-paso/</loc><lastmod>2026-12-21</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/roque-moro/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/en/places/saladar-jandia/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/en/places/salinas-carmen/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/places/saladar-jandia/</loc><lastmod>2027-01-01</lastmod></url>
+ <url><loc>https://dalofuerte.de/en/places/salinas-carmen/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/salmo/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/shooting-gallery/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/sicasumbre/</loc><lastmod>2026-12-20</lastmod></url>
@@ -315,7 +315,7 @@
  <url><loc>https://dalofuerte.de/en/places/vallebron-weg/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/en/places/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/en/protect-the-island/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/es/agenda/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/agenda/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/aeropuerto-salida/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/ayuda/autobus-aeropuerto/</loc><lastmod>2026-12-25</lastmod></url>
@@ -381,7 +381,7 @@
  <url><loc>https://dalofuerte.de/es/lugares/gran-valle/</loc><lastmod>2026-12-24</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/guirra/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/guise-ayose/</loc><lastmod>2026-12-23</lastmod></url>
- <url><loc>https://dalofuerte.de/es/lugares/hoehlen-ajuy/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/lugares/hoehlen-ajuy/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/istmo-la-pared/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/jarugo/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/juan-gomez/</loc><lastmod>2026-12-28</lastmod></url>
@@ -424,7 +424,7 @@
  <url><loc>https://dalofuerte.de/es/lugares/morro-jable/</loc><lastmod>2026-12-27</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/morro-velosa/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/museo-arqueologico/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/lugares/museo-queso/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/lugares/museo-queso/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/pajara/</loc><lastmod>2026-12-28</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/pico-zarza/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/playa-blanca/</loc><lastmod>2026-12-27</lastmod></url>
@@ -440,8 +440,8 @@
  <url><loc>https://dalofuerte.de/es/lugares/puerto-lajas/</loc><lastmod>2026-12-27</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/risco-del-paso/</loc><lastmod>2026-12-21</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/roque-moro/</loc><lastmod>2026-12-31</lastmod></url>
- <url><loc>https://dalofuerte.de/es/lugares/saladar-jandia/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/lugares/salinas-carmen/</loc><lastmod>2026-12-28</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/lugares/saladar-jandia/</loc><lastmod>2027-01-01</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/lugares/salinas-carmen/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/salmo/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/shooting-gallery/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/sicasumbre/</loc><lastmod>2026-12-20</lastmod></url>
@@ -452,7 +452,7 @@
  <url><loc>https://dalofuerte.de/es/lugares/tebeto/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/vallebron-weg/</loc><lastmod>2026-12-31</lastmod></url>
  <url><loc>https://dalofuerte.de/es/lugares/villa-winter/</loc><lastmod>2026-12-28</lastmod></url>
- <url><loc>https://dalofuerte.de/es/mapa/</loc><lastmod>2026-12-31</lastmod></url>
+ <url><loc>https://dalofuerte.de/es/mapa/</loc><lastmod>2027-01-01</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/</loc><lastmod>2026-12-23</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/art-atlashoernchen/</loc><lastmod>2026-12-26</lastmod></url>
  <url><loc>https://dalofuerte.de/es/naturaleza/art-kanarenschmaetzer/</loc><lastmod>2026-12-23</lastmod></url>

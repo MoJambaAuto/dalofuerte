@@ -464,7 +464,7 @@
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
       "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "campanadas-pajara",
@@ -806,7 +806,7 @@
       },
       "url": "https://ayto-antigua.es/wp-content/uploads/2026/12/Screenshot-2026-12-23-081610.png",
       "source": "Ayuntamiento de Antigua",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "reyes-antigua",
@@ -827,7 +827,7 @@
       },
       "url": "https://ayto-antigua.es/wp-content/uploads/2026/12/Screenshot-2026-12-23-081610.png",
       "source": "Ayuntamiento de Antigua",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "id": "karneval-corralejo",
@@ -963,13 +963,13 @@
         "es": "Cabalgata de Reyes"
       },
       "text": {
-        "de": "Vom Palacio de Formación y Congresos durch die Calle Segundino Alonso bis zur Riesenkrippe.",
-        "en": "From the Palacio de Formación y Congresos along Calle Segundino Alonso to the giant nativity scene.",
-        "es": "Desde el Palacio de Formación y Congresos, por la calle Segundino Alonso, hasta el Belén Gigante."
+        "de": "Vom Palacio de Formación y Congresos durch die Calle Segundino Alonso bis zur Riesenkrippe. Der Bus 3 fährt danach noch bis Mitternacht nach Caleta de Fuste, der Bus 6 bis 23 Uhr nach Corralejo.",
+        "en": "From the Palacio de Formación y Congresos along Calle Segundino Alonso to the giant nativity scene. To get back, bus 3 leaves for Caleta de Fuste until midnight and bus 6 for Corralejo until 11 pm.",
+        "es": "Desde el Palacio de Formación y Congresos, por la calle Segundino Alonso, hasta el Belén Gigante. Para volver, la línea 3 sale hacia Caleta de Fuste hasta la medianoche y la línea 6 hacia Corralejo hasta las 23 h."
       },
       "url": "https://www.puertodelrosario.org/wp-content/uploads/PROGRAMA-ACTOS-NAVIDAD-PUERTO-DEL-ROSARIO.pdf",
-      "source": "Ayuntamiento de Puerto del Rosario",
-      "checked": "2026-12-31"
+      "source": "Ayuntamiento de Puerto del Rosario, Tiadhe",
+      "checked": "2027-01-01"
     },
     {
       "id": "zirkus-puerto",
@@ -1078,6 +1078,76 @@
       "url": "https://canariashandpanfestival.com/",
       "source": "Canarias Handpan Festival",
       "checked": "2026-12-31"
+    },
+    {
+      "id": "maxo-arte-market",
+      "kind": "market",
+      "start": "2027-01-02",
+      "end": "2027-01-05",
+      "daily": true,
+      "clock": {
+        "de": "10 bis 13 Uhr und ab 17 Uhr",
+        "en": "10 am to 1 pm and from 5 pm",
+        "es": "de 10 a 13 h y desde las 17 h"
+      },
+      "venue": "Centro Insular de Juventud",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Maxo Arte Market",
+        "en": "Maxo Arte Market",
+        "es": "Maxo Arte Market"
+      },
+      "text": {
+        "de": "Junge Leute von der Insel verkaufen, was sie selbst gemacht haben. Dazu gibt es jeden Abend Musik oder eine Lesung.",
+        "en": "Young islanders sell what they have made themselves, with music or a book reading every evening.",
+        "es": "Jóvenes de la isla venden sus propias creaciones, con música o literatura cada tarde."
+      },
+      "url": "https://diariodefuerteventura.com/noticia/maxo-arte-market-regresa-esta-navidad-para-seguir-dando-visibilidad-al-talento-joven-de",
+      "source": "Diario de Fuerteventura",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "juan-aroca",
+      "kind": "comedy",
+      "start": "2027-01-03",
+      "from": "20:00",
+      "price": 0,
+      "venue": "Recinto Ferial",
+      "town": "Puerto del Rosario",
+      "title": {
+        "de": "Comedy mit Juan Aroca",
+        "en": "Comedy with Juan Aroca",
+        "es": "Humor con Juan Aroca"
+      },
+      "text": {
+        "de": "Der Komiker tritt auf dem Mercado Puerto Mágico auf, neben der Riesenkrippe.",
+        "en": "The comedian performs at the Mercado Puerto Mágico, next to the giant nativity scene.",
+        "es": "El humorista actúa en el Mercado Puerto Mágico, junto al Belén Gigante."
+      },
+      "url": "https://puertoesnavidad.es/agenda",
+      "source": "Ayuntamiento de Puerto del Rosario",
+      "checked": "2027-01-01",
+      "spanish": true
+    },
+    {
+      "id": "virgen-regla-pajara",
+      "kind": "fiesta",
+      "start": "2027-01-31",
+      "from": "17:00",
+      "town": "Pájara",
+      "title": {
+        "de": "Besondere Prozession in Pájara",
+        "en": "Special procession in Pájara",
+        "es": "Procesión extraordinaria en Pájara"
+      },
+      "text": {
+        "de": "Die Marienfigur Virgen de Regla bekommt einen neuen Baldachin. Nach der Segnung wird sie durch das Dorf getragen, außerhalb der üblichen Festtage.",
+        "en": "The statue of the Virgen de Regla receives a new canopy. After the blessing it is carried through the village, outside the usual feast days.",
+        "es": "La Virgen de Regla estrena baldaquino. Tras la bendición recorre las calles del pueblo, fuera de sus fechas habituales."
+      },
+      "url": "https://radioinsular.es/pajara-estrenara-el-nuevo-baldaquino-de-la-virgen-de-regla-con-una-procesion-extraordinaria-presidida-y-bendecida-por-el-obispo-de-canarias",
+      "source": "Radio Insular",
+      "checked": "2027-01-01"
     }
   ],
   "weekly": [
