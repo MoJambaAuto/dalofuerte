@@ -1148,6 +1148,48 @@
       "url": "https://radioinsular.es/pajara-estrenara-el-nuevo-baldaquino-de-la-virgen-de-regla-con-una-procesion-extraordinaria-presidida-y-bendecida-por-el-obispo-de-canarias",
       "source": "Radio Insular",
       "checked": "2027-01-01"
+    },
+    {
+      "id": "reyes-la-oliva",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "09:00",
+      "kids": true,
+      "town": "La Oliva",
+      "title": {
+        "de": "Die Heiligen Drei Könige in La Oliva",
+        "en": "The Three Kings in La Oliva",
+        "es": "Los Reyes Magos en La Oliva"
+      },
+      "text": {
+        "de": "Empfang der Könige auf der Plaza de La Oliva. Danach fahren sie durch alle Dörfer der Gemeinde.",
+        "en": "The Kings are welcomed on the Plaza de La Oliva, then tour all the villages of the municipality.",
+        "es": "Recibimiento de los Reyes en la plaza de La Oliva. Después recorren todos los pueblos del municipio."
+      },
+      "url": "https://www.instagram.com/p/DhgKDFqsqXC/",
+      "source": "Ayuntamiento de La Oliva",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "reyes-corralejo",
+      "kind": "fiesta",
+      "start": "2027-01-05",
+      "from": "18:00",
+      "kids": true,
+      "town": "Corralejo",
+      "title": {
+        "de": "Umzug der Heiligen Drei Könige in Corralejo",
+        "en": "Three Kings parade in Corralejo",
+        "es": "Cabalgata de Reyes en Corralejo"
+      },
+      "text": {
+        "de": "Vom Einkaufszentrum Las Palmeras zur Plaza Patricio Calero, dort werden die Könige empfangen. Der Bus 6 fährt danach noch bis 23:30 Uhr nach Puerto del Rosario.",
+        "en": "From the Las Palmeras shopping centre to Plaza Patricio Calero, where the Kings are welcomed. To get back, bus 6 leaves for Puerto del Rosario until 11.30 pm.",
+        "es": "Desde el C.C. Las Palmeras hasta la plaza Patricio Calero, con recepción de los Reyes. Para volver, la línea 6 sale hacia Puerto del Rosario hasta las 23:30 h."
+      },
+      "url": "https://www.instagram.com/p/DhgKDFqsqXC/",
+      "source": "Ayuntamiento de La Oliva, Tiadhe",
+      "checked": "2027-01-02"
     }
   ],
   "weekly": [
