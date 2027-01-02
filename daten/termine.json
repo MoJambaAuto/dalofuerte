@@ -1,8 +1,7 @@
 {
- "stand": "2027-01-01T21:19Z",
+ "stand": "2027-01-02T12:10Z",
  "quelle": "https://culturafuerteventura.es/eventos/",
  "termine": [
-  {"id":"c25613","title":"Fuerteventura en texturas","start":"2026-11-20","end":"2027-01-01","venue":"Complejo Cultural Patrimonial de La Ampuyenta","town":"La Ampuyenta","price":0,"cat":["museos"],"url":"https://culturafuerteventura.es/evento/fuerteventura-en-texturas/"},
   {"id":"c25667","title":"Fragmentos de una colección","start":"2026-12-03","end":"2027-02-13","venue":"Centro de Arte Juan Ismael","town":"Puerto del Rosario","price":0,"cat":["museos"],"url":"https://culturafuerteventura.es/evento/fragmentos/"},
   {"id":"c25861","title":"Joven Orquesta de Canarias (JOCAN) – Concierto de Año Nuevo","start":"2027-01-03","from":"19:30","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":10,"cat":[],"url":"https://culturafuerteventura.es/evento/joven-orquesta-de-canarias-jocan-concierto-de-ano-nuevo/","tickets":"https://ecoentradas.com/elegirsesion/concierto-de-ano-nuevo-2027-01-03"},
   {"id":"c25783","title":"Camerata Iberia","start":"2027-01-11","from":"20:30","venue":"Palacio de Formacion y Congresos","town":"Puerto del Rosario","price":15,"cat":["musica"],"url":"https://culturafuerteventura.es/evento/camerata-iberia/","tickets":"https://ecoentradas.com/elegirsesion/camerata-iberia-2027-01-11"},
